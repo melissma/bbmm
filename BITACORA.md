@@ -57,3 +57,6 @@
 - Quiso usar Wan 2.2. Conectó Hugging Face, pero el conector no deja generar; pidió seguir con lo que se pueda hacer sin él.
 - 6 fotos macro nuevas de Unsplash (licencia libre): r-brocha 6ZXJFyTCZ_w, r-brochas 2ph_5F1J8dc, r-coral BuPHrr4rbR0, r-amarillo CEyeDnxCdf0, r-morado adHl0Gz5U68, r-gota C1BbXW_jBdA. Descartadas por marca visible o poco útiles: jTxfyS9ezpg, C0xP_0B0bEw.
 - Movimiento nuevo en los videos de textura real: polvo que vuela, brillo que titila y polvo flotando. Se rehicieron los pendientes.
+
+## 2026-12-29 (4:00 p. m., pedido por Miguel Ángel)
+- Pidió un panel con conteos, videos y edición de productos. Se creó el artefacto privado "Panel de Arrebol" (ver README) con panel.py y aplica.py. Lo que guarda ahí se publica a las 12:52, 18:52 y 21:52.

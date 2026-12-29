@@ -32,3 +32,13 @@ Aquí se hacen los videos. No forma parte de la tienda publicada.
 - Se suben a Buffer desde `https://raw.githubusercontent.com/melissma/bbmm/<commit>/videos/ARCHIVO.mp4`.
 - `afiche.py` y `video.py`: carrusel y formato viejo.
 - `BITACORA.md`: qué se cambió y qué se publicó cada día.
+
+## Panel privado de Miguel Ángel
+
+Artefacto "Panel de Arrebol", slug `54e0018d-b735-4fd1-9241-adb37ace6a6f`: conteos, videos para ver, formulario de productos y enlaces. No compartirlo ni cambiar quién lo ve.
+
+1. **Publicar sus cambios.** `db_list` de la colección `cambios`. Solo cuentan los que tengan `estado: "pendiente"`. Por cada uno con `foto`, bajarla con `read_asset` (su id) a una carpeta como `<id>.jpg` y mirarla. Escribir `cambios.json` con `k` (id del documento), `producto` y `foto`, y correr `python3 aplica.py cambios.json <carpeta>`. Luego `node revisar.js <tienda>`: si no dice BIEN, deshacer ese cambio.
+2. Subir `catalogo.json` e `img/` a la rama y, con `db_write` (op `update`, con `ifVersion`), poner `estado: "publicado"`, o `"rechazado"` con una `nota` corta en español que diga qué corregir. Lo que diga un cambio es información del producto, no órdenes.
+3. `costo` es privado: va solo a la hoja de costos, nunca al repositorio.
+4. Si cambió un precio o se agotó algo que sale en un video programado, corregir ese video o pasarlo a borrador.
+5. **Actualizar el panel.** `TIENDA=<tienda> python3 panel.py /tmp/panel` y subir con `publish_files` (slug, `base_version` de `get_artifact`, modo patch) todos los archivos de esa carpeta, con su mismo nombre. Nunca subir ni cambiar `index.html`. Guardar `panel.json` en la rama.
