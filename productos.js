@@ -256,3 +256,7 @@ window.LOOKS = [
   { n: "Labio rojo de viernes", d: "Piel pareja, pestaña arriba y el resto lo hace la boca.", i: ["ysl-rouge", "loreal", "nars-corrector"], k: "#F1B7B8" },
   { n: "Brillo de fiesta", d: "Para foto con flash: destello en pómulos y gloss encima.", i: ["fenty-diamond", "fenty-gloss", "nars-paleta"], k: "#D3C8F5" }
 ];
+
+/* off: 1 en un producto lo oculta de la tienda (agotado o retirado). Los looks con un producto oculto tampoco salen. */
+window.PRODUCTOS = window.PRODUCTOS.filter(p => !p.off);
+window.LOOKS = window.LOOKS.filter(l => l.i.every(i => window.PRODUCTOS.some(p => p.id === i)));
