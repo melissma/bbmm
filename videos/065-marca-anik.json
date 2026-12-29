@@ -1,0 +1,33 @@
+{
+ "bpm": 126,
+ "semilla": 810,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "i-compacto",
+   "txt": "Para arrancar con Ani-K"
+  },
+  {
+   "t": "producto",
+   "id": "ak-serum",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "ak-gloss",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "ak-brocorrector",
+   "b": 3
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "cierre",
+   "txt": "¿Cuál ya probaste de la marca?"
+  }
+ ]
+}

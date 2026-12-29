@@ -1,0 +1,33 @@
+{
+ "bpm": 122,
+ "semilla": 40,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "i-labio-brillo",
+   "txt": "Kit de 3 por menos de $75.000"
+  },
+  {
+   "t": "producto",
+   "id": "rr-lipoil",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "tr-magic",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "mo-glowrubor",
+   "b": 3
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "cierre",
+   "txt": "Arma tu bolsa y pide por WhatsApp"
+  }
+ ]
+}

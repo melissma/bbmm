@@ -1,0 +1,28 @@
+{
+ "bpm": 118,
+ "semilla": 7022,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "f-boca",
+   "txt": "¿Amiga secreta? Dos cosas por menos de $40.000"
+  },
+  {
+   "t": "producto",
+   "id": "at-cejas",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "bl-lipoil",
+   "b": 3
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "cierre",
+   "txt": "¿A quién se lo regalas?"
+  }
+ ]
+}

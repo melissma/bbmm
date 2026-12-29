@@ -1,0 +1,36 @@
+{
+ "bpm": 118,
+ "semilla": 3819,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "f-boca",
+   "txt": "Rojos fríos o cálidos: escoge"
+  },
+  {
+   "t": "tonos",
+   "tonos": [
+    [
+     "Tomate",
+     "#C93A26"
+    ],
+    [
+     "Escarlata",
+     "#C41E2A"
+    ],
+    [
+     "Rubí",
+     "#9B1238"
+    ],
+    [
+     "Borgoña",
+     "#66142A"
+    ]
+   ]
+  },
+  {
+   "t": "cierre",
+   "txt": "Comenta tu tono y pruébate más en la página"
+  }
+ ]
+}

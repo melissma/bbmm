@@ -1,0 +1,33 @@
+{
+ "bpm": 112,
+ "semilla": 431,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "f-cara",
+   "txt": "Para arrancar con Atenea"
+  },
+  {
+   "t": "producto",
+   "id": "at-polvo",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "at-pestana",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "at-ruborpolvo",
+   "b": 3
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "cierre",
+   "txt": "¿Cuál ya probaste de la marca?"
+  }
+ ]
+}

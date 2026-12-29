@@ -1,0 +1,36 @@
+{
+ "bpm": 122,
+ "semilla": 6903,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "f-liner",
+   "txt": "Los tonos de labios que suenan para 2027"
+  },
+  {
+   "t": "tonos",
+   "tonos": [
+    [
+     "Cereza",
+     "#97142C"
+    ],
+    [
+     "Frambuesa",
+     "#A92A55"
+    ],
+    [
+     "Burdeos",
+     "#64162A"
+    ],
+    [
+     "Chocolate",
+     "#5C2E22"
+    ]
+   ]
+  },
+  {
+   "t": "cierre",
+   "txt": "¿Con cuál empiezas el año?"
+  }
+ ]
+}

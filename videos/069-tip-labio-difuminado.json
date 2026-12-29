@@ -1,0 +1,39 @@
+{
+ "bpm": 118,
+ "semilla": 6802,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "f-boca",
+   "txt": "Labio difuminado: así se hace"
+  },
+  {
+   "t": "tip",
+   "foto": "i-balsamo",
+   "n": "1",
+   "txt": "Hidrata y retira",
+   "sub": "Bálsamo unos minutos y quita el exceso.",
+   "b": 4
+  },
+  {
+   "t": "tip",
+   "foto": "i-swatch-labio",
+   "n": "2",
+   "txt": "Color solo en el centro",
+   "sub": "Poquito labial o tinta, lejos del borde.",
+   "b": 4
+  },
+  {
+   "t": "tip",
+   "foto": "f-cara",
+   "n": "3",
+   "txt": "Difumina con el dedo",
+   "sub": "A toques hacia afuera, sin marcar la línea.",
+   "b": 4
+  },
+  {
+   "t": "cierre",
+   "txt": "¿Borde marcado o difuminado?"
+  }
+ ]
+}

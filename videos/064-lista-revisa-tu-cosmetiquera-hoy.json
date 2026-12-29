@@ -1,0 +1,26 @@
+{
+ "bpm": 120,
+ "semilla": 4245,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "i-polvo",
+   "txt": "Revisa tu cosmetiquera hoy"
+  },
+  {
+   "t": "lista",
+   "titulo": "Revisa tu cosmetiquera hoy",
+   "items": [
+    "Bota lo vencido",
+    "Lava las brochas",
+    "Tapa bien los labiales",
+    "Limpia el espejo",
+    "Anota lo que falta"
+   ]
+  },
+  {
+   "t": "cierre",
+   "txt": "Guárdalo. ¿Qué le agregas?"
+  }
+ ]
+}

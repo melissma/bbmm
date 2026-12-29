@@ -1,0 +1,21 @@
+{
+ "bpm": 126,
+ "semilla": 8849,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "f-carro",
+   "txt": "Contorno en barra por $30.000"
+  },
+  {
+   "t": "producto",
+   "id": "og-aurum",
+   "solo": 1,
+   "b": 6
+  },
+  {
+   "t": "cierre",
+   "txt": "¿Para ti o para regalar?"
+  }
+ ]
+}

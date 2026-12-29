@@ -1,0 +1,39 @@
+{
+ "bpm": 124,
+ "semilla": 6011,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "f-rizos",
+   "txt": "3 trucos para que la pestañina no se empaste"
+  },
+  {
+   "t": "tip",
+   "foto": "i-mascara",
+   "n": "1",
+   "txt": "Limpia la varilla",
+   "sub": "Pásala por el borde antes de aplicar.",
+   "b": 4
+  },
+  {
+   "t": "tip",
+   "foto": "f-ojo",
+   "n": "2",
+   "txt": "Capas delgadas",
+   "sub": "Dos finas se ven mejor que una gruesa.",
+   "b": 4
+  },
+  {
+   "t": "tip",
+   "foto": "i-mascara-uso",
+   "n": "3",
+   "txt": "Espera un momento",
+   "sub": "Deja secar antes de la segunda capa.",
+   "b": 4
+  },
+  {
+   "t": "cierre",
+   "txt": "Guárdalo para la próxima vez"
+  }
+ ]
+}
