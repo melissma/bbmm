@@ -13,6 +13,12 @@ Aquí se hacen los videos. No forma parte de la tienda publicada.
 
 ## Videos (uno por hora, de 8:00 a. m. a 9:00 p. m.)
 
+**Intercalados, pedido por Miguel Ángel: hora impar = 3D (`-3d-` en el nombre), hora par = con fotos.**
+
+- `tres.py`: motor 3D propio. Envases genéricos sin marca (labial, gloss, pestañina, compacto, frasco, lápiz, brocha, tarro) y escenas (agua, podio, orbita, ciudad con metrocable, trazo, duelo). `python3 tres.py` hace una hoja de prueba en /tmp/3d.jpg. Usa numba.
+- `python3 fabrica.py 7 --3d` llena horas impares; `python3 fabrica.py 7 --foto`, las pares. Sin opción, las dos.
+- Un video 3D tarda entre 2 y 10 minutos: correr `render.py` en segundo plano.
+
 - `python3 fabrica.py 14`: escribe 14 guiones distintos y los pone en `videos/calendario.json` en las horas libres que siguen.
 - `python3 render.py`: hace los .mp4 que falten.
 - `viral.py`: arma un reel. `python3 viral.py videos/NNN.json /tmp/x.mp4 --cuadros /tmp/c` saca solo los cuadros para mirarlos.

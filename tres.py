@@ -50,7 +50,10 @@ def modelo(m,a,x,y,z):
         if a>.02:
             e=cil(r,s,.75,1.4,.03,.01)
             if e<d:d=e;k=7
-            if r<.35 and -.1<s<.95:
+            bo=sqrt(r*r+max(abs(s-.42)-.36,0.)**2)-.17
+            if bo>.08:
+                if bo<d:d=bo
+            else:
                 an=atan2(z,x);pr=.125*(1-.35*((s-.42)/.42)**2);e=(sqrt(r*r+max(abs(s-.42)-.36,0.)**2)-pr-.020*sin(an*2+s*62)-.009*sin(an*9-s*30))*.5
                 if e<d:d=e;k=7
     elif m==3:

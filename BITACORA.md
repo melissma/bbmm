@@ -40,3 +40,7 @@
 - Miguel Ángel decidió: seguir con 14 videos al día y empezar a vender ya. No volver a preguntarle por el ritmo antes de ver los resultados del lunes.
 - Revisión completa de la página (celular, computador y respaldo): bien. Se quitaron promesas sin comprobar de 11 descripciones. Tiene una guía privada para cambiar precio, agotados y fotos a mano; esos cambios llevan `man:1` (ver README) y se respetan.
 - Pendiente de él: NIT y dirección para legal.html.
+
+## 2026-12-29 (12:50 p. m., pedido por Miguel Ángel)
+- Videos nuevos con el producto en 3D, intercalados con los de fotos: hora impar 3D, hora par fotos. No se quitó ninguno de los anteriores: los de fotos quedaron en las horas pares hasta el 7 de enero.
+- Ideas tomadas de los anuncios 3D virales de maquillaje (producto gigante en la ciudad, piezas que se abren, líquido), con escenas y envases propios. Nada copiado.
