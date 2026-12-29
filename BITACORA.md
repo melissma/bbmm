@@ -22,3 +22,5 @@
 - `fabrica.py` y `render.py` hacen los videos en serie. 35 nuevos (021 a 055).
 - La tienda ahora lee `catalogo.json` de esta rama: los productos se cambian aquí, sin volver a publicar en Netlify. `productos.js` quedó de respaldo.
 - Productos nuevos: entre 5 y 8 cada día, con el mismo análisis de siempre, hasta 300.
+- Agregados 8 productos: Minimi brocha para rubor (Montoc) $25.000, set de pinceles para ojos (Ani-K) $21.450, brocha para corrector (Ani-K) $20.000, 1st Scene rubor en polvo (Atenea) $28.500, Soft Powder 10 g (Montoc) $37.000, Mini Dixy Fix 30 ml (Montoc) $29.000, Magic Concealer 2 g (Trendy) $11.000, Eternal Lash pestañina (Ani-K) $24.000. Van 102 en la página, 66 disponibles.
+- Para leer y escribir la hoja: primero la guía `topic.sheets` de Claude_Docs (insertRows debajo de la última fila y writeCells en el mismo envío).
