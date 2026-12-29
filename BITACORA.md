@@ -6,3 +6,8 @@
 - Portada nueva y mención de Medellín.
 - Instagram conectado: angel_melguizoo. Carrusel c01 y videos 001, 002 y 004 programados desde el 29 de diciembre.
 - Quedaron 20 videos hechos (001 a 020). El calendario va hasta el 8 de enero de 2027, dos por día. Buffer gratis solo guarda 10 en cola por canal: la tarea diaria va llenando.
+
+## 2026-12-29 (2:40 a. m.)
+- Página: los 5 calendarios ya tienen foto ilustrativa (i-cal-*). Fotos más parecidas para sombra líquida, fijador, base en barra, los 2 correctores, cushion y polvo compacto. Todas de Unsplash con licencia libre.
+- revisar.js ahora exige foto también en los calendarios.
+- Tarea nueva "Arrebol: llenar cupos de Instagram": corre a las 12:52 y 18:52 y solo llena los cupos libres con videos/calendario.json. No duplicar lo que ella programe.

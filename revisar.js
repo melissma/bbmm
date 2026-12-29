@@ -6,7 +6,7 @@ for(const p of P){
   for(const k of ['id','b','n','c','d','x'])if(!p[k])m.push(`${p.id}: falta ${k}`);
   if(!p.z&&(!Number.isInteger(p.p)||p.p<3000||p.p>600000))m.push(`${p.id}: precio raro ${p.p}`);
   if(!['labios','rostro','mejillas','ojos','brochas','calendarios'].includes(p.c))m.push(`${p.id}: categoría ${p.c}`);
-  if(!p.f.length&&!p.z)m.push(`${p.id}: sin foto`);
+  if(!p.f.length)m.push(`${p.id}: sin foto`);
   for(const f of p.f)if(!fs.existsSync(`${r}/img/${f}.jpg`))m.push(`${p.id}: no existe img/${f}.jpg`);
   if(p.f.some(f=>f.startsWith('i-'))&&!p.il)m.push(`${p.id}: falta il: 1`);
 }
