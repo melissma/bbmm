@@ -1,0 +1,19 @@
+{
+ "bpm": 120,
+ "semilla": 7300,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "f-artista",
+   "txt": "¿Le atinas al precio?"
+  },
+  {
+   "t": "adivina",
+   "id": "tr-sombra"
+  },
+  {
+   "t": "cierre",
+   "txt": "¿Más caro o más barato de lo que creías?"
+  }
+ ]
+}

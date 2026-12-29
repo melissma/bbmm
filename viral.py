@@ -11,13 +11,13 @@ guion: {"bpm":120,"semilla":1,"escenas":[...]}  Escenas:
  {"t":"tonos","tonos":[["Rojo","#B3121F"]]}
  {"t":"total"}
  {"t":"cierre","txt":"...","pie":"Tienda de Medellín"}
-Fotos f-* en fotos/, las demás en img/ de la tienda (carpeta TIENDA). Precios de productos.js."""
+Fotos f-* en fotos/, las demás en img/ de la tienda (carpeta TIENDA). Precios de catalogo.json (los agotados u ocultos dan error a propósito)."""
 import sys,json,subprocess,os,tempfile,wave,shutil
 import numpy as np
 from PIL import Image,ImageDraw,ImageFont
 A=os.path.dirname(os.path.abspath(__file__));T=os.environ.get('TIENDA','/home/claude/arrebol-maquillaje');W,H,FPS=1080,1920,30
 g=json.load(open(sys.argv[1]));out=sys.argv[2];BPM=g.get('bpm',120);B=60/BPM
-P={p['id']:p for p in json.loads(subprocess.check_output(['node','-e','global.window={};require(process.argv[1]);console.log(JSON.stringify(window.PRODUCTOS))',os.path.abspath(T)+'/productos.js']))}
+P={p['id']:p for p in json.load(open(f'{A}/catalogo.json',encoding='utf8'))['productos'] if not p.get('ag') and not p.get('off')}
 def lora(s):
     f=ImageFont.truetype('/usr/share/fonts/truetype/google-fonts/Lora-Variable.ttf',s);f.set_variation_by_axes([700]);return f
 inter=lambda s,w='SemiBold':ImageFont.truetype(f'/usr/share/fonts/opentype/inter/InterDisplay-{w}.otf',s)
@@ -94,7 +94,7 @@ def tip(s):
         fr=Image.new('RGB',(W,H),fo);fr.paste(zoom(im,W,AL,t/n),(0,0));pega(fr,a,40*(1-ease(t/.3)));pega(fr,b,24*(1-ease((t-.35)/.3)),ease((t-.35)/.25));return fr
     E.append((n,q))
 def lista(s):
-    it=s['items'];n=(len(it)+s.get('b',5))*B;base=capa();d=ImageDraw.Draw(base);y0=texto(d,s['titulo'],80,220,ajusta(s['titulo'],92,860,2),VINO,860,1.08)+36
+    it=s['items'];n=(len(it)+s.get('b',5))*B;base=capa();d=ImageDraw.Draw(base);y0=texto(d,s['titulo'],80,220,ajusta(s['titulo'],92,860,2),VINO,860,1.08)+84
     alto=min(150,(1580-y0)//len(it));cs=[]
     for i,x in enumerate(it):
         c=capa();d=ImageDraw.Draw(c);y=y0+i*alto;r=min(38,alto//2-10);d.ellipse((80,y,80+2*r,y+2*r),fill=ROJO);d.text((80+r,y+r-1),str(i+1),font=inter(40,'Bold'),fill='white',anchor='mm')
@@ -203,7 +203,7 @@ def musica(dur,sem):
 tmp=tempfile.mkdtemp();cor=[0]
 for n,_ in E:cor.append(cor[-1]+n)
 N=round(cor[-1]*FPS);w=wave.open(tmp+'/m.wav','wb');w.setnchannels(2);w.setsampwidth(2);w.setframerate(44100);w.writeframes(musica(N/FPS,g.get('semilla',1)).tobytes());w.close()
-ff=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',tmp+'/m.wav','-c:v','libx264','-crf','20','-preset','veryfast','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart',tmp+'/v.mp4'],stdin=subprocess.PIPE)
+ff=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',tmp+'/m.wav','-c:v','libx264','-crf',os.environ.get('CRF','25'),'-preset','veryfast','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart',tmp+'/v.mp4'],stdin=subprocess.PIPE)
 i=0
 for k in range(N):
     t=k/FPS

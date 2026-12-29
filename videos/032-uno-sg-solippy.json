@@ -1,0 +1,21 @@
+{
+ "bpm": 120,
+ "semilla": 4495,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "i-swatch-labio",
+   "txt": "Para retocarte sin gastar mucho"
+  },
+  {
+   "t": "producto",
+   "id": "sg-solippy",
+   "solo": 1,
+   "b": 6
+  },
+  {
+   "t": "cierre",
+   "txt": "¿Para ti o para regalar?"
+  }
+ ]
+}

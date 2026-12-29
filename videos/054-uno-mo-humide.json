@@ -1,0 +1,21 @@
+{
+ "bpm": 120,
+ "semilla": 6212,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "f-polvos",
+   "txt": "Un antojo de menos de $60.000"
+  },
+  {
+   "t": "producto",
+   "id": "mo-humide",
+   "solo": 1,
+   "b": 6
+  },
+  {
+   "t": "cierre",
+   "txt": "¿Lo sumas a tu bolsa?"
+  }
+ ]
+}

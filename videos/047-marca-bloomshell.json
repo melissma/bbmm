@@ -1,0 +1,33 @@
+{
+ "bpm": 124,
+ "semilla": 5382,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "f-ojo",
+   "txt": "3 de Bloomshell para empezar"
+  },
+  {
+   "t": "producto",
+   "id": "bl-lapiz",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "bl-borla",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "bl-rizador",
+   "b": 3
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "cierre",
+   "txt": "¿Cuál ya probaste de la marca?"
+  }
+ ]
+}

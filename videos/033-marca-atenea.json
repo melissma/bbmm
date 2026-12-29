@@ -1,0 +1,33 @@
+{
+ "bpm": 116,
+ "semilla": 2448,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "f-rosado",
+   "txt": "Combo Atenea por $80.750"
+  },
+  {
+   "t": "producto",
+   "id": "at-lipoil",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "at-lapiz",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "at-polvo",
+   "b": 3
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "cierre",
+   "txt": "¿Cuál ya probaste de la marca?"
+  }
+ ]
+}

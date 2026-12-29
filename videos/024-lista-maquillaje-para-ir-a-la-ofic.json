@@ -1,0 +1,26 @@
+{
+ "bpm": 126,
+ "semilla": 284,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "i-lapiz-labio",
+   "txt": "Maquillaje para ir a la oficina"
+  },
+  {
+   "t": "lista",
+   "titulo": "Maquillaje para ir a la oficina",
+   "items": [
+    "Hidratante y base ligera",
+    "Corrector donde haga falta",
+    "Rubor suave",
+    "Pestañina",
+    "Labio nude"
+   ]
+  },
+  {
+   "t": "cierre",
+   "txt": "Guárdalo. ¿Qué le agregas?"
+  }
+ ]
+}

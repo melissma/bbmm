@@ -1,0 +1,33 @@
+{
+ "bpm": 112,
+ "semilla": 671,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "f-carro",
+   "txt": "¿Qué compras con $75.000? Mira"
+  },
+  {
+   "t": "producto",
+   "id": "mo-juicy",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "rr-blush",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "rr-tropico",
+   "b": 3
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "cierre",
+   "txt": "Arma tu bolsa y pide por WhatsApp"
+  }
+ ]
+}

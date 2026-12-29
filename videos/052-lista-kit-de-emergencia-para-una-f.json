@@ -1,0 +1,26 @@
+{
+ "bpm": 124,
+ "semilla": 683,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "f-ojo",
+   "txt": "Kit de emergencia para una fiesta"
+  },
+  {
+   "t": "lista",
+   "titulo": "Kit de emergencia para una fiesta",
+   "items": [
+    "Fijador",
+    "Pestañina",
+    "Rubor",
+    "Brillo de labios",
+    "Copitos"
+   ]
+  },
+  {
+   "t": "cierre",
+   "txt": "Guárdalo. ¿Qué le agregas?"
+  }
+ ]
+}

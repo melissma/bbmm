@@ -1,0 +1,21 @@
+{
+ "bpm": 120,
+ "semilla": 297,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "f-rosado",
+   "txt": "Si hoy compras solo uno, mira este"
+  },
+  {
+   "t": "producto",
+   "id": "rr-cherry",
+   "solo": 1,
+   "b": 6
+  },
+  {
+   "t": "cierre",
+   "txt": "¿Lo sumas a tu bolsa?"
+  }
+ ]
+}

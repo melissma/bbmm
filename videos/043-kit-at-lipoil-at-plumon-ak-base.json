@@ -1,0 +1,33 @@
+{
+ "bpm": 126,
+ "semilla": 7582,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "f-polvos",
+   "txt": "Con $100.000 te alcanza para esto"
+  },
+  {
+   "t": "producto",
+   "id": "at-lipoil",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "at-plumon",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "ak-base",
+   "b": 3
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "cierre",
+   "txt": "Arma tu bolsa y pide por WhatsApp"
+  }
+ ]
+}

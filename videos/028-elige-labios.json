@@ -1,0 +1,36 @@
+{
+ "bpm": 118,
+ "semilla": 2814,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "f-boca",
+   "txt": "¿Cuál te llevas? Labios"
+  },
+  {
+   "t": "elige",
+   "ids": [
+    "sg-tinta",
+    "sg-solippy"
+   ]
+  },
+  {
+   "t": "elige",
+   "ids": [
+    "rr-lipoil",
+    "rr-cherry"
+   ]
+  },
+  {
+   "t": "elige",
+   "ids": [
+    "ak-gloss",
+    "ak-serum"
+   ]
+  },
+  {
+   "t": "cierre",
+   "txt": "Comenta tus tres letras"
+  }
+ ]
+}

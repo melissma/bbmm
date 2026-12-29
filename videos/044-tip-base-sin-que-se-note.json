@@ -1,0 +1,39 @@
+{
+ "bpm": 124,
+ "semilla": 7276,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "f-cara",
+   "txt": "Base sin que se note"
+  },
+  {
+   "t": "tip",
+   "foto": "f-cara",
+   "n": "1",
+   "txt": "Prepara la piel",
+   "sub": "Hidratante y unos minutos de espera.",
+   "b": 4
+  },
+  {
+   "t": "tip",
+   "foto": "i-base",
+   "n": "2",
+   "txt": "Del centro hacia afuera",
+   "sub": "Pon menos producto en los bordes.",
+   "b": 4
+  },
+  {
+   "t": "tip",
+   "foto": "f-rosado",
+   "n": "3",
+   "txt": "Revisa el cuello",
+   "sub": "Que no se marque la línea.",
+   "b": 4
+  },
+  {
+   "t": "cierre",
+   "txt": "Guárdalo para la próxima vez"
+  }
+ ]
+}

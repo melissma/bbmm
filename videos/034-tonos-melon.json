@@ -1,0 +1,36 @@
+{
+ "bpm": 124,
+ "semilla": 3806,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "f-carro",
+   "txt": "Corales para el sol"
+  },
+  {
+   "t": "tonos",
+   "tonos": [
+    [
+     "Melón",
+     "#E88A6A"
+    ],
+    [
+     "Coral",
+     "#E0604F"
+    ],
+    [
+     "Papaya",
+     "#E2734A"
+    ],
+    [
+     "Sandía",
+     "#D8485A"
+    ]
+   ]
+  },
+  {
+   "t": "cierre",
+   "txt": "Comenta tu tono y pruébate más en la página"
+  }
+ ]
+}
