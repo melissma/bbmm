@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Arma guiones y textos distintos para los reels de cada hora, y los agrega a videos/calendario.json.
-Uso: python3 fabrica.py CUANTOS [--desde 2026-12-30T14:00] [--probar]
+Uso: python3 fabrica.py CUANTOS [--desde 2026-12-30T14:00] [--probar] [--3d | --foto]
+Horas impares: videos en 3D (tres.py). Horas pares: con fotos. --3d o --foto llena solo unas u otras.
 Lee catalogo.json (nunca usa agotados), revisa videos/*.json para no repetir la misma combinación y reparte
 las fechas cada hora de 8:00 a 21:00 de Bogotá, después de lo último del calendario. Después: python3 render.py"""
 import unicodedata,json,glob,random,re,sys,os,datetime as D
@@ -10,7 +11,7 @@ de={p['id']:p for p in P};plata=lambda n:'$'+f'{n:,}'.replace(',','.');nom=lambd
 usados=set();num=0;ganchos=[]
 for f in sorted(glob.glob(A+'/videos/[0-9]*.json')):
     g=json.load(open(f,encoding='utf8'));num=max(num,int(os.path.basename(f)[:3]))
-    e=g.get('escenas',[]);ids=sorted(x for s in e for x in ([s['id']] if 'id' in s else s.get('ids',[])));usados.add((e[1]['t'] if len(e)>1 else '')+':'+','.join(ids) if ids else 'x:'+json.dumps(e[1:-1],ensure_ascii=False,sort_keys=True))
+    e=g.get('escenas',[]);ids=sorted(x for s in e for x in ([s['id']] if 'id' in s else s.get('ids',[])));usados.add(((e[1]['t']+(e[0].get('esc') or '')) if len(e)>1 else '')+':'+','.join(ids) if ids else 'x:'+json.dumps(e[1:-1],ensure_ascii=False,sort_keys=True))
     if e and e[0].get('txt'):ganchos.append(e[0]['txt'])
 ult0=[json.load(open(f,encoding='utf8')) for f in sorted(glob.glob(A+'/videos/[0-9]*-marca-*.json'))[-3:]]
 R=random.Random(num*7919+N);F=['f-artista','f-boca','f-borla','f-cara','f-carro','f-liner','f-ojo','f-polvos','f-rizos','f-rosado','i-swatch-labio','i-compacto','i-lapiz-labio','i-polvo','i-labio-brillo']
@@ -73,22 +74,77 @@ def t_lista():
     g,l=R.choice(LISTAS);ganchos.append(g);return 'lista-'+re.sub(r'\W+','-',g.lower())[:28].strip('-'),guion({'t':'gancho','foto':foto(),'txt':g},{'t':'lista','titulo':g,'items':l},{'t':'cierre','txt':'Guárdalo. ¿Qué le agregas?'}),f"{g} 📝\n\nGuárdalo. ¿Qué le falta a la lista? 👇\n\nTienda de Medellín: {WEB}\n\n{TAG('#makeuptips','#Colombia')}"
 # De cada 14: 3 kits, 2 marcas, 2 para adivinar, 2 A o B, 2 de un producto, 1 regalo, y tonos, consejos o listas en el resto
 TURNO=[t_elige,t_kit,t_tip,t_adivina,t_uno,t_marca,t_tonos,t_kit,t_adivina,t_elige,t_lista,t_marca,t_uno,t_regalo]
+# ───── 3D: horas impares. Horas pares: con fotos ─────
+COL=dict(nude='#B9715F',durazno='#EE8263',fucsia='#CE3A78',rojo='#B3121F');I3='Ilustración 3D: el empaque real puede ser distinto.'
+def m3(p):
+    """modelo 3D genérico del producto, o None si no hay uno que le corresponda"""
+    n=p['n'].lower();ojo=re.search('ceja|carbón|plumón',n);c=COL.get(p.get('s'),'#EE8263')
+    if re.search('postizas|encrespador|papeletas|llavero|borla|set |kit|labial y|bb cream|dije|hidratante|fijador|encrespador',n):return None
+    if 'pestañina' in n:return 'pestanina','#17131A'
+    if re.search('lápiz|plumón',n):return 'lapiz','#5A3A2E' if 'ceja' in n else '#17131A' if ojo else c
+    if 'brocha' in n:return 'brocha','#7A4A3A'
+    if re.search('contorno en barra|bronzer|base en barra',n):return None
+    if re.search('cushion|compacto|rubor en polvo|satinado',n):return 'compacto','#E2B08E' if re.search('cushion|compacto',n) else c
+    if re.search('polvo suelto|en crema|en gelatina',n):return 'tarro','#F0D2BE' if 'traslúcido' in n or 'mini polvo' in n else '#F3B6BE' if 'rosado' in n else c
+    if 'labial en barra' in n:return 'labial',c
+    if re.search('base|foundation|foundation',n):return 'frasco','#DDAA85'
+    if re.search('corrector|contorno',n):return 'gloss','#D7A27C' if 'corrector' in n else '#9A5F42'
+    if re.search('brillo|aceite|sérum|tinta|líquid|iluminador',n):return 'gloss','#F2C39B' if 'iluminador' in n else c
+P3=[p for p in P if m3(p)];AB=[p for p in P3 if m3(p)[0] not in('lapiz','brocha')];CLAROS=['rosa','lila','coral'];TEM=['rosa','lila','coral','vino']
+def ob(p,osc=False):
+    m,c=m3(p);return {'modelo':m,'color':c,'estilo':R.choice([0,4,3] if osc else [0,1,2,4] if m not in('frasco','gloss') else [1,2,3])}
+def e3(esc,p=None,**k):
+    t=k.pop('tema',None) or R.choice(TEM if esc!='ciudad' else ['cielo','noche']);d={'t':'tres','esc':esc,'tema':t,'objs':k.pop('objs',None) or [ob(p,t in('vino',))]}
+    if p:d['id']=p['id']
+    d.update(k);return d
+def pide(p):return f"{p['b']}, {p['n']}: {plata(p['p'])}, más envío. Pide por WhatsApp desde {WEB}. {I3}"
+def d3_gigante():
+    p=esc([p for p in P3 if m3(p)[0] in('labial','pestanina','gloss','lapiz','frasco')]);q={'labial':'labial','pestanina':'pestañina','gloss':'maquillaje','lapiz':'lápiz','frasco':'base'}[m3(p)[0]];o=ob(p,True)
+    g=di(['¿Y si tu {q} fuera del tamaño de un edificio?' if q!='base' else '¿Y si tu base fuera del tamaño de un edificio?','Esto apareció en medio de la ciudad. En 3D, claro','Un antojo tan grande que se ve desde el metrocable','Medellín, pero con maquillaje gigante','Así de grande es tu obsesión por el maquillaje'],q=q)
+    a=e3('ciudad',txt=g,b=6,objs=[o]);return '3d-gigante-'+p['id'],guion(a,e3('podio',p,b=7,sale=.2,tema=R.choice(CLAROS),objs=[o]),{'t':'cierre','b':5,'txt':'¿Lo sumas a tu bolsa?'}),f"{g} 🌆\n\n{pide(p)}\n\n¿Qué producto quieres ver gigante? 👇\n\n{TAG('#3D','#Colombia')}"
+def d3_agua():
+    p=esc(AB);v=plata(p['p']);g=di(['Espera la caída','Mira hasta que se abra','Cae, flota y se abre','{v} y cae así de bonito','Un segundo de calma'],v=v)
+    return '3d-agua-'+p['id'],guion(e3('agua',p,txt=g,b=10),{'t':'cierre','b':5,'txt':R.choice(['¿Lo sumas a tu bolsa?','Pídelo por WhatsApp desde la página'])}),f"{g} 💧\n\n{pide(p)}\n\nEtiqueta a quien se quedaría mirándolo 👇\n\n{TAG('#3D','#satisfying')}"
+def d3_abre():
+    p=esc(AB);x=plata(techo(p['p']));g=di(['¿Qué hay adentro?','Ábrelo conmigo','Menos de {x} y se ve así','El sonido de abrir maquillaje nuevo','Guarda esto para tu próximo antojo'],x=x)
+    return '3d-abre-'+p['id'],guion(e3('podio',p,txt=g,b=10),{'t':'cierre','b':5,'txt':R.choice(['¿Para ti o para regalar?','¿Lo sumas a tu bolsa?'])}),f"{g} ✨\n\n{pide(p)}\n\n{TAG('#3D','#Colombia')}"
+def d3_adivina():
+    p=esc(P3);g=di(['¿Cuánto vale? Tienes 3 segundos','Adivina el precio mientras gira','Di un número ya','¿Le atinas antes del cero?']);return '3d-adivina-'+p['id'],guion(e3('orbita',p,txt=g,b=12,cuenta=1),{'t':'cierre','b':5,'txt':R.choice(['¿Le atinaste? Comenta qué precio pensaste','¿Más caro o más barato de lo que creías?'])}),f"{g} 👀\n\n{nom(p)}, de {p['b']}. Comenta sin trampa. Pide por WhatsApp desde {WEB}. {I3}\n\n{TAG('#AdivinaElPrecio','#3D')}"
+def d3_duelo():
+    l=[];n=0
+    while len(l)<2 and n<60:
+        n+=1;a,b=R.sample(P3,2)
+        if a['c']==b['c'] and abs(a['p']-b['p'])<=12000 and not {a['id'],b['id']}&{x['id'] for y in l for x in y}:l.append((a,b))
+    if len(l)<2:return None
+    g=di(['¿A o B? En 3D','Solo uno se va contigo','Escoge antes de que se abran','Una sola compra: ¿cuál?']);tm=R.sample(CLAROS,2);es=[{'t':'tres','esc':'duelo','tema':tm[i],'objs':[ob(a),ob(b)],'ids':[a['id'],b['id']],'b':7} for i,(a,b) in enumerate(l)];es[0]['txt']=g
+    return '3d-duelo-'+l[0][0]['c'],guion(*es,{'t':'cierre','b':5,'txt':'Comenta tus dos letras'}),f"{g} 💄\n\nEscribe tus dos letras y etiqueta a quien siempre escoge lo contrario. Pide por WhatsApp desde {WEB}. {I3}\n\n{TAG('#AoB','#3D')}"
+def d3_tonos():
+    g,l=R.choice(TONOS);l=R.sample(l,3);g=di(['Un trazo, tres tonos','¿Cuál trazo es el tuyo?','Tres colores en tres segundos','El sonido es relajante. ¿Y el color?'][:3]);tm=R.choice(CLAROS)
+    return '3d-tonos-'+re.sub(r'\W+','-',l[0][0].lower()),guion(*[dict(e3('trazo',objs=[{'modelo':'labial','color':x[1],'estilo':0}],tema=tm,b=5),tono=x[0],**({'txt':g} if i==0 else {})) for i,x in enumerate(l)],{'t':'cierre','b':5,'txt':'Comenta tu tono y pruébate más en la página'}),f"{g} 💋\n\nComenta el tuyo: {', '.join(x[0].lower() for x in l)}. En {WEB} te pruebas colores en pantalla. Tonos de referencia, hechos en 3D.\n\n{TAG('#labiales','#3D')}"
+def d3_kit():
+    cs=R.sample(['labios','rostro','ojos','mejillas'],3);ps=[esc([p for p in P3 if p['c']==c]) for c in cs]
+    if len({m3(p)[0] for p in ps})<2:return None
+    t=sum(p['p'] for p in ps);x=plata(techo(t));g=di(['3 cosas por menos de {x}','{x} dan para esto','Arma tu kit con {x}'],x=x);tm=R.sample(TEM,3);es=[e3(e,p,b=6,suma=1,tema=k) for e,p,k in zip(R.sample(['agua','podio','orbita'],3),ps,tm)]
+    es[0].pop('suma');es[0].update(txt=g,sale=.55,b=8);return '3d-kit-'+'-'.join(p['id'] for p in ps)[:40],guion(*es,{'t':'total'},{'t':'cierre','b':5,'txt':'¿Qué le cambiarías al kit?'}),f"{g} ✨\n\n{', '.join(tipo(p).lower() for p in ps)[:1].upper()+', '.join(tipo(p).lower() for p in ps)[1:]}. Los 3 por {plata(t)}, más envío. Pide por WhatsApp desde {WEB}. {I3}\n\n{TAG('#3D','#Colombia')}"
+TURNO3=[d3_gigante,d3_agua,d3_adivina,d3_tonos,d3_abre,d3_duelo,d3_kit]
 cal=json.load(open(A+'/videos/calendario.json',encoding='utf8'));Z=D.timezone(D.timedelta(hours=-5))
 if '--desde' in sys.argv:t=D.datetime.fromisoformat(sys.argv[sys.argv.index('--desde')+1]).replace(tzinfo=Z)-D.timedelta(hours=1)
 else:t=max([D.datetime.fromisoformat(c['cuando']) for c in cal]+[D.datetime.now(Z)])
-ocup={c['cuando'][:13] for c in cal};nuevos=[];i=len(cal);fallos=0
-while len(nuevos)<N and fallos<4000:
-    f=TURNO[i%len(TURNO)];r=f()
-    if r:
-        e=r[1]['escenas'];ids=sorted(x for s in e for x in ([s['id']] if 'id' in s else s.get('ids',[])));k=(e[1]['t']+':'+','.join(ids)) if ids else 'x:'+json.dumps(e[1:-1],ensure_ascii=False,sort_keys=True)
-    if not r or k in usados:
-        fallos+=1
-        if fallos%60==0:i+=1
-        continue
-    usados.add(k);i+=1;num+=1
+ocup={c['cuando'][:13] for c in cal};nuevos=[];i=sum('-3d-' not in c['video'] for c in cal);i3=sum('-3d-' in c['video'] for c in cal);fallos=0
+solo='3d' if '--3d' in sys.argv else 'foto' if '--foto' in sys.argv else ''
+def sigue(t):
     while True:
         t=(t+D.timedelta(hours=1)).replace(minute=0,second=0,microsecond=0)
-        if 8<=t.hour<=21 and t.isoformat()[:13] not in ocup:break
+        if 8<=t.hour<=21 and t.isoformat()[:13] not in ocup and (not solo or (t.hour%2==1)==(solo=='3d')):return t
+while len(nuevos)<N and fallos<4000:
+    ts=sigue(t);d3=ts.hour%2==1;f=TURNO3[i3%7] if d3 else TURNO[i%len(TURNO)];r=f()
+    if r:
+        e=r[1]['escenas'];ids=sorted(x for s in e for x in ([s['id']] if 'id' in s else s.get('ids',[])));k=(e[1]['t']+(e[0].get('esc') or '')+':'+','.join(ids)) if ids else 'x:'+json.dumps(e[1:-1],ensure_ascii=False,sort_keys=True)
+    if not r or k in usados:
+        fallos+=1
+        if fallos%60==0:i3+=d3;i+=not d3
+        continue
+    usados.add(k);i3+=d3;i+=not d3;num+=1;t=ts
     n=f'{num:03}-'+unicodedata.normalize('NFD',r[0]).encode('ascii','ignore').decode().strip('-');nuevos.append({'cuando':t.isoformat(),'video':n,'texto':r[2],'programado':False})
     if not probar:json.dump(r[1],open(f'{A}/videos/{n}.json','w',encoding='utf8'),ensure_ascii=False,indent=1)
 if not probar:

@@ -1,0 +1,26 @@
+{
+ "bpm": 118,
+ "semilla": 8198,
+ "escenas": [
+  {
+   "t": "tres",
+   "esc": "podio",
+   "tema": "rosa",
+   "objs": [
+    {
+     "modelo": "gloss",
+     "color": "#EE8263",
+     "estilo": 1
+    }
+   ],
+   "id": "mo-glowrubor",
+   "txt": "Ábrelo conmigo",
+   "b": 10
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "¿Para ti o para regalar?"
+  }
+ ]
+}

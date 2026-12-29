@@ -1,0 +1,56 @@
+{
+ "bpm": 118,
+ "semilla": 6583,
+ "escenas": [
+  {
+   "t": "tres",
+   "esc": "duelo",
+   "tema": "lila",
+   "objs": [
+    {
+     "modelo": "gloss",
+     "color": "#EE8263",
+     "estilo": 1
+    },
+    {
+     "modelo": "compacto",
+     "color": "#EE8263",
+     "estilo": 0
+    }
+   ],
+   "ids": [
+    "rr-blush",
+    "at-ruborpolvo"
+   ],
+   "b": 7,
+   "txt": "¿A o B? En 3D"
+  },
+  {
+   "t": "tres",
+   "esc": "duelo",
+   "tema": "coral",
+   "objs": [
+    {
+     "modelo": "gloss",
+     "color": "#D7A27C",
+     "estilo": 1
+    },
+    {
+     "modelo": "frasco",
+     "color": "#DDAA85",
+     "estilo": 1
+    }
+   ],
+   "ids": [
+    "bl-corrector",
+    "rr-base"
+   ],
+   "b": 7
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "Comenta tus dos letras"
+  }
+ ]
+}

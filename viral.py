@@ -9,6 +9,8 @@ guion: {"bpm":120,"semilla":1,"escenas":[...]}  Escenas:
  {"t":"elige","ids":["a","b"],"fotos":["",""]}
  {"t":"adivina","id":"..."}
  {"t":"tonos","tonos":[["Rojo","#B3121F"]]}
+ {"t":"tres","esc":"agua|podio|orbita|ciudad|trazo|duelo","objs":[{"modelo":"labial","color":"#B3121F","estilo":0}],"tema":"rosa","txt":"gancho","id":"producto","b":9}
+   (3D: ver tres.py. "id" pone la tarjeta con precio; "cuenta":1 hace cuenta regresiva; "suma":1 va sumando; "ids" en duelo pone A y B; "tono":"Coral" en trazo)
  {"t":"total"}
  {"t":"cierre","txt":"...","pie":"Tienda de Medellín"}
 Fotos f-* en fotos/, las demás en img/ de la tienda (carpeta TIENDA). Precios de catalogo.json (los agotados u ocultos dan error a propósito)."""
@@ -157,6 +159,46 @@ def tonos(s):
             for j in range(N):d.rounded_rectangle((80+j*96,1500,160+j*96,1512),6,fill=ROJO if j<=i else (235,197,197))
             return fr
         E.append((n,q))
+SON=[]
+def tres(s):
+    import tres as T3
+    global llevas,cuenta
+    esc=s['esc'];osc=s['tema'] in T3.OSCUROS;tinta='white' if osc else VINO;tinta2=(250,214,214) if osc else VINO2;n=s.get('b',9)*B;ini=sum(e[0] for e in E);w3,h3=(720,1280) if esc in('agua','orbita') else (540,960)
+    SON.append((ini+(.42 if esc=='agua' else .05),{'agua':'plop','ciudad':'viento'}.get(esc,'aire')));
+    if esc in('podio','orbita') and s.get('abre',1):SON.append((ini+n*(.2 if esc=='podio' else .42),'clic'))
+    a=capa();e0=capa();d=ImageDraw.Draw(a);p=P[s['id']] if s.get('id') else None
+    if s.get('txt'):texto(d,s['txt'],70,262,ajusta(s['txt'],112,900,3),tinta,900,1.08)
+    b=capa();d=ImageDraw.Draw(b);sale=.5
+    if s.get('ids'):
+        for i,k in enumerate(s['ids']):
+            q=P[k];x=W*(.285 if i==0 else .715);d.ellipse((x-62,1150,x+62,1274),fill=VINO);d.text((x,1210),'AB'[i],font=lora(76),fill='white',anchor='mm');f=inter(64,'Bold');tw=d.textlength(plata(q['p']),font=f);d.rounded_rectangle((x-tw/2-34,1296,x+tw/2+34,1396),50,fill=ROJO);d.text((x,1346),plata(q['p']),font=f,fill='white',anchor='mm')
+            y=texto(d,q['n'].split(',')[0],x,1416,ajusta(q['n'].split(',')[0],46,470,2),tinta,470,1.08,'ma');d.text((x,y+4),q['b'],font=inter(34,'Medium'),fill=tinta2,anchor='ma')
+        sale=.16
+    elif s.get('tono'):
+        c=s['objs'][0]['color'];d.ellipse((80,1290,210,1420),fill=c,outline='white',width=6);d.text((244,1353),s['tono'],font=lora(100),fill=tinta,anchor='lm');sale=.12
+    elif p and not s.get('cuenta'):
+        antes=llevas;llevas+=p['p'];cuenta+=1;f=inter(100,'Bold');tw=pastilla(d,70,1236,plata(p['p']),f,ROJO,'white')
+        if s.get('suma') and antes:pastilla(d,70+tw+22,1263,'Llevas '+plata(llevas),inter(44,'Bold'),(255,255,255),ROJO,28,96)
+        no=p['n'].split(',');y=texto(d,no[0],80,1412,ajusta(no[0],78,880,1),tinta,880);d.text((80,y),p['b']+(', '+no[1].strip() if len(no)>1 else ''),font=inter(42,'SemiBold'),fill=tinta);sale=.12 if s.get('suma') else s.get('sale',.5)
+    if s.get('cuenta'):
+        for z in(e0,):ImageDraw.Draw(z).text((W/2,1560),f"{p['b']}, {p['n'].split(',')[0]}",font=inter(46,'Medium'),fill=tinta,anchor='mm')
+        f=inter(160,'ExtraBold');w=d.textlength(plata(p['p']),font=f);d.rounded_rectangle((W/2-w/2-56,1270,W/2+w/2+56,1500),115,fill=ROJO);d.text((W/2,1383),plata(p['p']),font=f,fill='white',anchor='mm')
+    e=e0;pastilla(ImageDraw.Draw(e),60,170,'Ilustración 3D',inter(34,'Medium'),(255,255,255),VINO,24,58)
+    gr=np.clip(1-np.arange(H)/760,0,1)**1.3*.5;gm=Image.fromarray((np.repeat(gr[:,None],W,1)*255).astype('uint8'));gv=Image.new('RGB',(W,H),(40,10,50))
+    def q(t):
+        fr=Image.fromarray(T3.cuadro(esc,s['objs'],t,n,s['tema'],w3,h3,s.get('abre',1))).resize((W,H),Image.LANCZOS);x=t/n
+        if esc=='ciudad':fr.paste(gv,(0,0),gm)
+        pega(fr,e)
+        if s.get('cuenta'):
+            pega(fr,a,30*(1-ease(t/.35)),(.4+.6*ease(t/.25))*(1-ease((t-6*B)/.2)));i=int(t/(2*B))
+            if i<3:
+                u=(t-i*2*B)/(2*B);ImageDraw.Draw(fr).text((W/2,1385),str(3-i),font=inter(int(270-60*ease(u*2)),'ExtraBold'),fill=tinta,anchor='mm')
+            else:pega(fr,b,50*(1-ease((t-6*B)/.25)),ease((t-6*B)/.15))
+            return fr
+        ta=ease(t/.25)*.6+.4
+        if s.get('id') and s.get('txt'):ta*=1-ease((x-sale+.06)/.08)
+        pega(fr,a,30*(1-ease(t/.35)),ta);pega(fr,b,60*(1-ease((x-sale)/.08)),ease((x-sale)/.06));return fr
+    E.append((n,q))
 def total(s):
     tz=trazo.resize((1000,int(trazo.height*1000/trazo.width)),Image.LANCZOS).rotate(6,expand=True,resample=Image.BICUBIC);a=capa();d=ImageDraw.Draw(a);d.text((W/2,560),s.get('txt',f'{cuenta} productos'),font=lora(92),fill=VINO,anchor='ma');d.text((W/2,1300),'más el envío a tu ciudad',font=inter(48,'Medium'),fill=VINO,anchor='ma');v=llevas
     b=capa();ImageDraw.Draw(b).text((W/2,960),plata(v),font=inter(190,'ExtraBold'),fill='white',anchor='mm')
@@ -198,6 +240,11 @@ def musica(dur,sem):
         pon(t+(B/2 if dem!=1 else 0),nota(raiz/4*2**(ch[0]/12),B*.5,5),.4)
         for m in range(4):
             if pat[j%4][m]:pon(t+m*B/4,nota(raiz*2*2**(ch[(j+m*(1+dem))%4]/12),.35,9),.13)
+    for t0,q in SON:
+        if q=='plop':z=tt(.45);pon(t0,np.sin(2*np.pi*(260*z+420*z*z))*np.exp(-z*9)+.25*np.sin(2*np.pi*(520*z+900*z*z))*np.exp(-z*14),.7)
+        elif q=='clic':z=tt(.05);pon(t0,np.diff(r.normal(size=len(z)),prepend=0)*np.exp(-z*140)+np.sin(2*np.pi*1900*z)*np.exp(-z*160),.4)
+        else:
+            z=tt(.7 if q=='aire' else 1.4);ru=np.convolve(r.normal(size=len(z)),np.ones(9)/9,'same');pon(t0,ru*np.sin(np.pi*z/z[-1])**2,.35)
     f=int(.5*sr);x[-f:]*=np.linspace(1,0,f);x=np.tanh(x*1.1);x=x/np.abs(x).max()*.8
     return (np.repeat(x[:,None],2,1)*32767).astype('<i2')
 tmp=tempfile.mkdtemp();cor=[0]

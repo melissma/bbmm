@@ -1,0 +1,40 @@
+{
+ "bpm": 122,
+ "semilla": 2548,
+ "escenas": [
+  {
+   "t": "tres",
+   "esc": "ciudad",
+   "tema": "noche",
+   "objs": [
+    {
+     "modelo": "gloss",
+     "color": "#CE3A78",
+     "estilo": 0
+    }
+   ],
+   "txt": "Esto apareció en medio de la ciudad. En 3D, claro",
+   "b": 6
+  },
+  {
+   "t": "tres",
+   "esc": "podio",
+   "tema": "coral",
+   "objs": [
+    {
+     "modelo": "gloss",
+     "color": "#CE3A78",
+     "estilo": 0
+    }
+   ],
+   "id": "tr-sombra",
+   "b": 7,
+   "sale": 0.2
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "¿Lo sumas a tu bolsa?"
+  }
+ ]
+}

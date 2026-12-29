@@ -1,0 +1,54 @@
+{
+ "bpm": 120,
+ "semilla": 7298,
+ "escenas": [
+  {
+   "t": "tres",
+   "esc": "trazo",
+   "tema": "coral",
+   "objs": [
+    {
+     "modelo": "labial",
+     "color": "#9C3A2A",
+     "estilo": 0
+    }
+   ],
+   "b": 5,
+   "tono": "Ladrillo",
+   "txt": "¿Cuál trazo es el tuyo?"
+  },
+  {
+   "t": "tres",
+   "esc": "trazo",
+   "tema": "coral",
+   "objs": [
+    {
+     "modelo": "labial",
+     "color": "#6E1420",
+     "estilo": 0
+    }
+   ],
+   "b": 5,
+   "tono": "Granate"
+  },
+  {
+   "t": "tres",
+   "esc": "trazo",
+   "tema": "coral",
+   "objs": [
+    {
+     "modelo": "labial",
+     "color": "#A3122B",
+     "estilo": 0
+    }
+   ],
+   "b": 5,
+   "tono": "Cereza"
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "Comenta tu tono y pruébate más en la página"
+  }
+ ]
+}

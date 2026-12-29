@@ -1,0 +1,27 @@
+{
+ "bpm": 116,
+ "semilla": 5688,
+ "escenas": [
+  {
+   "t": "tres",
+   "esc": "orbita",
+   "tema": "rosa",
+   "objs": [
+    {
+     "modelo": "frasco",
+     "color": "#DDAA85",
+     "estilo": 3
+    }
+   ],
+   "id": "mo-glow",
+   "txt": "Adivina el precio mientras gira",
+   "b": 12,
+   "cuenta": 1
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "¿Más caro o más barato de lo que creías?"
+  }
+ ]
+}

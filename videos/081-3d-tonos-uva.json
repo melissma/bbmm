@@ -1,0 +1,54 @@
+{
+ "bpm": 122,
+ "semilla": 9980,
+ "escenas": [
+  {
+   "t": "tres",
+   "esc": "trazo",
+   "tema": "coral",
+   "objs": [
+    {
+     "modelo": "labial",
+     "color": "#5E2742",
+     "estilo": 0
+    }
+   ],
+   "b": 5,
+   "tono": "Uva",
+   "txt": "Tres colores en tres segundos"
+  },
+  {
+   "t": "tres",
+   "esc": "trazo",
+   "tema": "coral",
+   "objs": [
+    {
+     "modelo": "labial",
+     "color": "#7A2E4C",
+     "estilo": 0
+    }
+   ],
+   "b": 5,
+   "tono": "Ciruela"
+  },
+  {
+   "t": "tres",
+   "esc": "trazo",
+   "tema": "coral",
+   "objs": [
+    {
+     "modelo": "labial",
+     "color": "#6A1A2C",
+     "estilo": 0
+    }
+   ],
+   "b": 5,
+   "tono": "Vino"
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "Comenta tu tono y pruébate más en la página"
+  }
+ ]
+}
