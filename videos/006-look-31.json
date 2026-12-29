@@ -1,0 +1,42 @@
+{
+ "bpm": 116,
+ "semilla": 5,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "f-cara",
+   "txt": "El look del 31 en 4 pasos"
+  },
+  {
+   "t": "producto",
+   "id": "tr-sombra",
+   "paso": "1",
+   "tip": "Brillo en el párpado"
+  },
+  {
+   "t": "producto",
+   "id": "rr-tropico",
+   "paso": "2",
+   "tip": "Pestaña bien arriba"
+  },
+  {
+   "t": "producto",
+   "id": "rr-blush",
+   "paso": "3",
+   "tip": "Rubor en el pómulo"
+  },
+  {
+   "t": "producto",
+   "id": "tr-holo",
+   "paso": "4",
+   "tip": "Destello en los labios"
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "cierre",
+   "txt": "Arma tu look y pide por WhatsApp"
+  }
+ ]
+}

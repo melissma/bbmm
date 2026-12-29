@@ -1,0 +1,30 @@
+{
+ "bpm": 124,
+ "semilla": 6,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "f-rosado",
+   "txt": "¿Qué va primero: el corrector o la base?"
+  },
+  {
+   "t": "lista",
+   "titulo": "El orden para maquillarte",
+   "items": [
+    "Hidratante y protector solar",
+    "Base",
+    "Corrector",
+    "Contorno y rubor en crema",
+    "Polvo suelto",
+    "Cejas",
+    "Sombra y delineador",
+    "Pestañina",
+    "Labios"
+   ]
+  },
+  {
+   "t": "cierre",
+   "txt": "Guárdalo para mañana"
+  }
+ ]
+}

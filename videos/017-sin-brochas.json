@@ -1,0 +1,43 @@
+{
+ "bpm": 118,
+ "semilla": 16,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "f-boca",
+   "txt": "Maquíllate sin una sola brocha"
+  },
+  {
+   "t": "tip",
+   "n": "1",
+   "foto": "i-rubor-coral",
+   "txt": "Rubor líquido",
+   "sub": "Tres puntos y difumina con los dedos."
+  },
+  {
+   "t": "tip",
+   "n": "2",
+   "foto": "i-iluminador",
+   "txt": "Iluminador",
+   "sub": "A toquecitos con el dedo anular."
+  },
+  {
+   "t": "tip",
+   "n": "3",
+   "foto": "i-ceja",
+   "txt": "Sombra líquida",
+   "sub": "Una pasada y esfuma con la yema."
+  },
+  {
+   "t": "tip",
+   "n": "4",
+   "foto": "i-swatch-labio",
+   "txt": "Tinta",
+   "sub": "La misma para labios y mejillas."
+  },
+  {
+   "t": "cierre",
+   "txt": "Guárdalo y etiqueta a tu amiga"
+  }
+ ]
+}

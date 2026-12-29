@@ -8,3 +8,6 @@ Aquí se hacen los videos. No forma parte de la tienda publicada.
 - `revisar.js`: revisa `productos.js` antes de publicar. Uso: `node revisar.js /ruta/a/la/tienda`
 - Los `.mp4` se suben a Buffer desde su dirección `raw.githubusercontent.com/melissma/bbmm/taller/videos/...`
 - `afiche.py`: carrusel de Instagram de 3 imágenes. Uso: `python3 afiche.py videos/cNN.json videos/cNN`
+- `viral.py`: reels por escenas (gancho, producto, tip, lista, elige, adivina, tonos, total, cierre). Mira el encabezado del archivo y los guiones 005 a 020.
+- `fotos/`: fotos verticales de licencia libre (Unsplash) para los ganchos.
+- `videos/calendario.json`: fecha y texto de cada video. `programado: true` cuando ya está en Buffer.

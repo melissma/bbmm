@@ -1,0 +1,19 @@
+{
+ "bpm": 120,
+ "semilla": 8,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "f-rizos",
+   "txt": "Adivina el precio antes del cero"
+  },
+  {
+   "t": "adivina",
+   "id": "bl-rizador"
+  },
+  {
+   "t": "cierre",
+   "txt": "¿Le atinaste? Comenta qué precio pensaste"
+  }
+ ]
+}

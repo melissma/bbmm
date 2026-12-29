@@ -1,0 +1,40 @@
+{
+ "bpm": 120,
+ "semilla": 7,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "f-artista",
+   "txt": "¿Con cuál te quedas? Escribe A o B"
+  },
+  {
+   "t": "elige",
+   "ids": [
+    "bl-gloss",
+    "rr-lipoil"
+   ]
+  },
+  {
+   "t": "elige",
+   "ids": [
+    "at-lapiz",
+    "mo-lapiz"
+   ],
+   "fotos": [
+    "f-liner",
+    "i-lapiz-labio"
+   ]
+  },
+  {
+   "t": "elige",
+   "ids": [
+    "tr-holo",
+    "mo-cheeks"
+   ]
+  },
+  {
+   "t": "cierre",
+   "txt": "Comenta tus tres letras"
+  }
+ ]
+}

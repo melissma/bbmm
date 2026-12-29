@@ -1,0 +1,30 @@
+{
+ "bpm": 122,
+ "semilla": 12,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "f-polvos",
+   "txt": "3 básicos de maquillaje por menos de $40.000"
+  },
+  {
+   "t": "producto",
+   "id": "at-lapiz"
+  },
+  {
+   "t": "producto",
+   "id": "bl-lapiz"
+  },
+  {
+   "t": "producto",
+   "id": "bl-rizador"
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "cierre",
+   "txt": "Arma tu bolsa y pide por WhatsApp"
+  }
+ ]
+}

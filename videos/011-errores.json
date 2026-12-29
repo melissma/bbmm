@@ -1,0 +1,43 @@
+{
+ "bpm": 118,
+ "semilla": 10,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "f-espejo",
+   "txt": "4 errores que dañan tu maquillaje"
+  },
+  {
+   "t": "tip",
+   "n": "1",
+   "foto": "i-mascara",
+   "txt": "Bombear la pestañina",
+   "sub": "Le entra aire y se seca. Mejor gírala."
+  },
+  {
+   "t": "tip",
+   "n": "2",
+   "foto": "i-base",
+   "txt": "Mucha base de una vez",
+   "sub": "Pon poca y suma solo donde falte."
+  },
+  {
+   "t": "tip",
+   "n": "3",
+   "foto": "i-rubor-polvo",
+   "txt": "El rubor muy abajo",
+   "sub": "Súbelo al pómulo y hacia la sien."
+  },
+  {
+   "t": "tip",
+   "n": "4",
+   "foto": "i-esponja",
+   "txt": "Usar la esponja seca",
+   "sub": "Humedécela y escúrrela antes."
+  },
+  {
+   "t": "cierre",
+   "txt": "¿Cuál cometías tú? Comenta el número"
+  }
+ ]
+}

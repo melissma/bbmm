@@ -1,0 +1,42 @@
+{
+ "bpm": 124,
+ "semilla": 15,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "f-carro",
+   "txt": "Cara lista en 5 minutos"
+  },
+  {
+   "t": "producto",
+   "id": "tr-bb",
+   "paso": "1",
+   "tip": "BB Cream con los dedos"
+  },
+  {
+   "t": "producto",
+   "id": "rr-blush",
+   "paso": "2",
+   "tip": "Rubor a toquecitos"
+  },
+  {
+   "t": "producto",
+   "id": "rr-tropico",
+   "paso": "3",
+   "tip": "Dos capas de pestañina"
+  },
+  {
+   "t": "producto",
+   "id": "rr-lipoil",
+   "paso": "4",
+   "tip": "Brillo y saliste"
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "cierre",
+   "txt": "Arma tu kit y pide por WhatsApp"
+  }
+ ]
+}

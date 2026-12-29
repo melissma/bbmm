@@ -1,0 +1,40 @@
+{
+ "bpm": 120,
+ "semilla": 4,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "f-liner",
+   "txt": "¿Qué labial te pones para recibir el año?"
+  },
+  {
+   "t": "tonos",
+   "tonos": [
+    [
+     "Rojo",
+     "#B3121F"
+    ],
+    [
+     "Berry",
+     "#8E1F3A"
+    ],
+    [
+     "Nude",
+     "#B0705C"
+    ],
+    [
+     "Coral",
+     "#E0614A"
+    ],
+    [
+     "Cacao",
+     "#6B3626"
+    ]
+   ]
+  },
+  {
+   "t": "cierre",
+   "txt": "Comenta tu tono y pruébatelo en la página"
+  }
+ ]
+}

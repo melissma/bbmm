@@ -1,0 +1,33 @@
+{
+ "bpm": 120,
+ "semilla": 13,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "i-pestana",
+   "txt": "¿Pestañina o pestañas postizas? Escribe A o B"
+  },
+  {
+   "t": "elige",
+   "ids": [
+    "rr-tropico",
+    "at-pestana"
+   ]
+  },
+  {
+   "t": "elige",
+   "ids": [
+    "at-plumon",
+    "bl-lapiz"
+   ],
+   "fotos": [
+    "f-ojo",
+    ""
+   ]
+  },
+  {
+   "t": "cierre",
+   "txt": "Comenta tus dos letras"
+  }
+ ]
+}
