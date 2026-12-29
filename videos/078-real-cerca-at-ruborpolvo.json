@@ -1,0 +1,66 @@
+{
+ "bpm": 122,
+ "semilla": 4423,
+ "escenas": [
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-mezcla",
+     [
+      0.75,
+      0.72,
+      0.5
+     ],
+     [
+      0.62,
+      0.45,
+      0.55
+     ],
+     2
+    ],
+    [
+     "r-mezcla",
+     [
+      0.62,
+      0.5,
+      0.72
+     ],
+     [
+      0.7,
+      0.6,
+      0.5
+     ],
+     3
+    ]
+   ],
+   "txt": "Textura primero, precio después"
+  },
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-trazos",
+     [
+      0.52,
+      0.42,
+      0.7
+     ],
+     [
+      0.5,
+      0.42,
+      0.48
+     ],
+     4
+    ]
+   ],
+   "id": "at-ruborpolvo",
+   "sale": 0.08
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "Pídelo por WhatsApp desde la página"
+  }
+ ]
+}

@@ -11,6 +11,8 @@ guion: {"bpm":120,"semilla":1,"escenas":[...]}  Escenas:
  {"t":"tonos","tonos":[["Rojo","#B3121F"]]}
  {"t":"tres","esc":"agua|podio|orbita|ciudad|trazo|duelo","objs":[{"modelo":"labial","color":"#B3121F","estilo":0}],"tema":"rosa","txt":"gancho","id":"producto","b":9}
    (3D: ver tres.py. "id" pone la tarjeta con precio; "cuenta":1 hace cuenta regresiva; "suma":1 va sumando; "ids" en duelo pone A y B; "tono":"Coral" en trazo)
+ {"t":"real","tomas":[["r-labial",[.5,.2,.8],[.5,.17,.5],3]],"txt":"gancho","id":"producto","suma":1,"cuenta":1,"num":"1"}
+   (fotos macro reales con cámara de comercial, ver real.py: [foto, inicio, fin, tiempos]. "num" pone un número grande)
  {"t":"total"}
  {"t":"cierre","txt":"...","pie":"Tienda de Medellín"}
 Fotos f-* en fotos/, las demás en img/ de la tienda (carpeta TIENDA). Precios de catalogo.json (los agotados u ocultos dan error a propósito)."""
@@ -26,7 +28,7 @@ inter=lambda s,w='SemiBold':ImageFont.truetype(f'/usr/share/fonts/opentype/inter
 VINO,VINO2,ROJO,ROSA,CLARO,LILA=(74,14,34),(122,68,82),(201,16,43),(248,213,211),(252,236,234),(211,200,245)
 FONDOS=[CLARO,LILA,ROSA]
 plata=lambda n:'$'+f'{n:,}'.replace(',','.')
-ruta=lambda f:f'{A}/fotos/{f}.jpg' if f.startswith('f-') else f'{A}/img/{f}.jpg' if f.startswith('n-') else f'{T}/img/{f}.jpg'
+ruta=lambda f:f'{A}/fotos/{f}.jpg' if f[:2] in('f-','r-') else f'{A}/img/{f}.jpg' if f.startswith('n-') else f'{T}/img/{f}.jpg'
 def cubre(f,w,h,z=1.12):
     im=Image.open(ruta(f)).convert('RGB');k=max(w/im.width,h/im.height)*z
     return im.resize((round(im.width*k),round(im.height*k)),Image.LANCZOS)
@@ -198,6 +200,40 @@ def tres(s):
         ta=ease(t/.25)*.6+.4
         if s.get('id') and s.get('txt'):ta*=1-ease((x-sale+.06)/.08)
         pega(fr,a,30*(1-ease(t/.35)),ta);pega(fr,b,60*(1-ease((x-sale)/.08)),ease((x-sale)/.06));return fr
+    E.append((n,q))
+def real(s):
+    import real as RL
+    global llevas,cuenta
+    T=s['tomas'];n=sum(x[3] for x in T)*B;ini=sum(e[0] for e in E);ac=[0]
+    for x in T:ac.append(ac[-1]+x[3]*B)
+    for x in ac[:-1]:SON.append((ini+x,'aire'))
+    p=P[s['id']] if s.get('id') else None;a=capa();b=capa();e0=capa();d=ImageDraw.Draw(a)
+    # sombras suaves solo donde va texto
+    bajo=bool(s.get('txt')) and not p and T[0][0]=='r-labial';top=np.clip(1-np.arange(H)/860,0,1)**1.4*(.60 if s.get('txt') and not bajo else .18);z=np.clip((np.arange(H)-960)/760,0,1);bot=z*z*(3-2*z)*(.72 if p or s.get('num') or bajo else .18)
+    ma=lambda g:Image.fromarray((np.repeat(g[:,None],W,1)*255).astype('uint8'));mt,mb=ma(top),ma(bot);vino=Image.new('RGB',(W,H),(46,6,20))
+    if s.get('txt'):texto(d,s['txt'],70,1190 if bajo else 262,ajusta(s['txt'],116,900,3),'white',900,1.08)
+    d=ImageDraw.Draw(b);sale=s.get('sale',.12)
+    if s.get('num'):
+        d.ellipse((74,1250,254,1430),fill=ROJO);d.text((164,1336),s['num'],font=lora(112),fill='white',anchor='mm')
+        if s.get('nom'):d.text((290,1340),s['nom'],font=ajusta(s['nom'],84,700,1),fill='white',anchor='lm')
+    elif s.get('cuenta'):
+        ImageDraw.Draw(e0).text((W/2,1572),f"{p['b']}, {p['n'].split(',')[0]}",font=inter(48,'SemiBold'),fill='white',anchor='mm');f=inter(164,'ExtraBold');w=d.textlength(plata(p['p']),font=f);d.rounded_rectangle((W/2-w/2-56,1270,W/2+w/2+56,1504),117,fill=ROJO);d.text((W/2,1385),plata(p['p']),font=f,fill='white',anchor='mm')
+    elif p:
+        antes=llevas;llevas+=p['p'];cuenta+=1;tw=pastilla(d,70,1236,plata(p['p']),inter(100,'Bold'),ROJO,'white')
+        if s.get('suma') and antes:pastilla(d,70+tw+22,1263,'Llevas '+plata(llevas),inter(44,'Bold'),(255,255,255),ROJO,28,96)
+        no=p['n'].split(',');y=texto(d,no[0],80,1412,ajusta(no[0],80,880,1),'white',880);d.text((80,y+2),p['b']+(', '+no[1].strip() if len(no)>1 else ''),font=inter(44,'SemiBold'),fill='white')
+    pastilla(ImageDraw.Draw(e0),60,170,'Fotos ilustrativas' if len({x[0] for x in T})>1 else 'Foto ilustrativa',inter(34,'Medium'),(255,255,255),VINO,24,58)
+    def q(t):
+        i=0
+        while i<len(T)-1 and t>=ac[i+1]-1e-6:i+=1
+        x=T[i];fr=Image.fromarray(RL.toma(x[0],x[1],x[2],(t-ac[i])/(ac[i+1]-ac[i]),t-ac[i],i));fr.paste(vino,(0,0),mt);fr.paste(vino,(0,0),mb);pega(fr,e0)
+        if s.get('cuenta'):
+            pega(fr,a,30*(1-ease(t/.35)),(.5+.5*ease(t/.2))*(1-ease((t-6*B)/.2)));j=int(t/(2*B))
+            if j<3:
+                u=(t-j*2*B)/(2*B);ImageDraw.Draw(fr).text((W/2,1385),str(3-j),font=inter(int(280-60*ease(u*2)),'ExtraBold'),fill='white',anchor='mm')
+            else:pega(fr,b,50*(1-ease((t-6*B)/.25)),ease((t-6*B)/.15))
+            return fr
+        pega(fr,a,30*(1-ease(t/.35)),.5+.5*ease(t/.2));pega(fr,b,60*(1-ease((t-sale*n)/.3)),ease((t-sale*n)/.2));return fr
     E.append((n,q))
 def total(s):
     tz=trazo.resize((1000,int(trazo.height*1000/trazo.width)),Image.LANCZOS).rotate(6,expand=True,resample=Image.BICUBIC);a=capa();d=ImageDraw.Draw(a);d.text((W/2,560),s.get('txt',f'{cuenta} productos'),font=lora(92),fill=VINO,anchor='ma');d.text((W/2,1300),'más el envío a tu ciudad',font=inter(48,'Medium'),fill=VINO,anchor='ma');v=llevas

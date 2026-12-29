@@ -1,0 +1,33 @@
+{
+ "bpm": 118,
+ "semilla": 6731,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "f-boca",
+   "txt": "Con $55.000 te alcanza para esto"
+  },
+  {
+   "t": "producto",
+   "id": "at-cejas",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "tr-sun",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "mo-lapiz",
+   "b": 3
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "cierre",
+   "txt": "¿Qué le cambiarías al kit?"
+  }
+ ]
+}

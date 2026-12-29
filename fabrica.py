@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Arma guiones y textos distintos para los reels de cada hora, y los agrega a videos/calendario.json.
-Uso: python3 fabrica.py CUANTOS [--desde 2026-12-30T14:00] [--probar] [--3d | --foto]
-Horas impares: videos en 3D (tres.py). Horas pares: con fotos. --3d o --foto llena solo unas u otras.
+Uso: python3 fabrica.py CUANTOS [--desde 2026-12-30T14:00] [--probar] [--real | --foto]
+Horas impares: textura real (real.py). Horas pares: los de siempre. --real o --foto llena solo unas u otras.
 Lee catalogo.json (nunca usa agotados), revisa videos/*.json para no repetir la misma combinación y reparte
 las fechas cada hora de 8:00 a 21:00 de Bogotá, después de lo último del calendario. Después: python3 render.py"""
 import unicodedata,json,glob,random,re,sys,os,datetime as D
@@ -11,7 +11,7 @@ de={p['id']:p for p in P};plata=lambda n:'$'+f'{n:,}'.replace(',','.');nom=lambd
 usados=set();num=0;ganchos=[]
 for f in sorted(glob.glob(A+'/videos/[0-9]*.json')):
     g=json.load(open(f,encoding='utf8'));num=max(num,int(os.path.basename(f)[:3]))
-    e=g.get('escenas',[]);ids=sorted(x for s in e for x in ([s['id']] if 'id' in s else s.get('ids',[])));usados.add(((e[1]['t']+(e[0].get('esc') or '')) if len(e)>1 else '')+':'+','.join(ids) if ids else 'x:'+json.dumps(e[1:-1],ensure_ascii=False,sort_keys=True))
+    e=g.get('escenas',[]);ids=sorted({x for s in e for x in ([s['id']] if 'id' in s else s.get('ids',[]))});usados.add(((e[1]['t']+('cuenta' if e[0].get('cuenta') else '')) if len(e)>1 else '')+':'+','.join(ids) if ids else 'x:'+json.dumps(e[1:-1],ensure_ascii=False,sort_keys=True))
     if e and e[0].get('txt'):ganchos.append(e[0]['txt'])
 ult0=[json.load(open(f,encoding='utf8')) for f in sorted(glob.glob(A+'/videos/[0-9]*-marca-*.json'))[-3:]]
 R=random.Random(num*7919+N);F=['f-artista','f-boca','f-borla','f-cara','f-carro','f-liner','f-ojo','f-polvos','f-rizos','f-rosado','i-swatch-labio','i-compacto','i-lapiz-labio','i-polvo','i-labio-brillo']
@@ -74,72 +74,64 @@ def t_lista():
     g,l=R.choice(LISTAS);ganchos.append(g);return 'lista-'+re.sub(r'\W+','-',g.lower())[:28].strip('-'),guion({'t':'gancho','foto':foto(),'txt':g},{'t':'lista','titulo':g,'items':l},{'t':'cierre','txt':'Guárdalo. ¿Qué le agregas?'}),f"{g} 📝\n\nGuárdalo. ¿Qué le falta a la lista? 👇\n\nTienda de Medellín: {WEB}\n\n{TAG('#makeuptips','#Colombia')}"
 # De cada 14: 3 kits, 2 marcas, 2 para adivinar, 2 A o B, 2 de un producto, 1 regalo, y tonos, consejos o listas en el resto
 TURNO=[t_elige,t_kit,t_tip,t_adivina,t_uno,t_marca,t_tonos,t_kit,t_adivina,t_elige,t_lista,t_marca,t_uno,t_regalo]
-# ───── 3D: horas impares. Horas pares: con fotos ─────
-COL=dict(nude='#B9715F',durazno='#EE8263',fucsia='#CE3A78',rojo='#B3121F');I3='Ilustración 3D: el empaque real puede ser distinto.'
-def m3(p):
-    """modelo 3D genérico del producto, o None si no hay uno que le corresponda"""
-    n=p['n'].lower();ojo=re.search('ceja|carbón|plumón',n);c=COL.get(p.get('s'),'#EE8263')
-    if re.search('postizas|encrespador|papeletas|llavero|borla|set |kit|labial y|bb cream|dije|hidratante|fijador|encrespador',n):return None
-    if 'pestañina' in n:return 'pestanina','#17131A'
-    if re.search('lápiz|plumón',n):return 'lapiz','#5A3A2E' if 'ceja' in n else '#17131A' if ojo else c
-    if 'brocha' in n:return 'brocha','#7A4A3A'
-    if re.search('contorno en barra|bronzer|base en barra',n):return None
-    if re.search('cushion|compacto|rubor en polvo|satinado',n):return 'compacto','#E2B08E' if re.search('cushion|compacto',n) else c
-    if re.search('polvo suelto|en crema|en gelatina',n):return 'tarro','#F0D2BE' if 'traslúcido' in n or 'mini polvo' in n else '#F3B6BE' if 'rosado' in n else c
-    if 'labial en barra' in n:return 'labial',c
-    if re.search('base|foundation|foundation',n):return 'frasco','#DDAA85'
-    if re.search('corrector|contorno',n):return 'gloss','#D7A27C' if 'corrector' in n else '#9A5F42'
-    if re.search('brillo|aceite|sérum|tinta|líquid|iluminador',n):return 'gloss','#F2C39B' if 'iluminador' in n else c
-P3=[p for p in P if m3(p)];AB=[p for p in P3 if m3(p)[0] not in('lapiz','brocha')];CLAROS=['rosa','lila','coral'];TEM=['rosa','lila','coral','vino']
-def ob(p,osc=False):
-    m,c=m3(p);return {'modelo':m,'color':c,'estilo':R.choice([0,4,3] if osc else [0,1,2,4] if m not in('frasco','gloss') else [1,2,3])}
-def e3(esc,p=None,**k):
-    t=k.pop('tema',None) or R.choice(TEM if esc!='ciudad' else ['cielo','noche']);d={'t':'tres','esc':esc,'tema':t,'objs':k.pop('objs',None) or [ob(p,t in('vino',))]}
-    if p:d['id']=p['id']
-    d.update(k);return d
-def pide(p):return f"{p['b']}, {p['n']}: {plata(p['p'])}, más envío. Pide por WhatsApp desde {WEB}. {I3}"
-def d3_gigante():
-    p=esc([p for p in P3 if m3(p)[0] in('labial','pestanina','gloss','lapiz','frasco')]);q={'labial':'labial','pestanina':'pestañina','gloss':'maquillaje','lapiz':'lápiz','frasco':'base'}[m3(p)[0]];o=ob(p,True)
-    g=di(['¿Y si tu {q} fuera del tamaño de un edificio?' if q!='base' else '¿Y si tu base fuera del tamaño de un edificio?','Esto apareció en medio de la ciudad. En 3D, claro','Un antojo tan grande que se ve desde el metrocable','Medellín, pero con maquillaje gigante','Así de grande es tu obsesión por el maquillaje'],q=q)
-    a=e3('ciudad',txt=g,b=6,objs=[o]);return '3d-gigante-'+p['id'],guion(a,e3('podio',p,b=7,sale=.2,tema=R.choice(CLAROS),objs=[o]),{'t':'cierre','b':5,'txt':'¿Lo sumas a tu bolsa?'}),f"{g} 🌆\n\n{pide(p)}\n\n¿Qué producto quieres ver gigante? 👇\n\n{TAG('#3D','#Colombia')}"
-def d3_agua():
-    p=esc(AB);v=plata(p['p']);g=di(['Espera la caída','Mira hasta que se abra','Cae, flota y se abre','{v} y cae así de bonito','Un segundo de calma'],v=v)
-    return '3d-agua-'+p['id'],guion(e3('agua',p,txt=g,b=10),{'t':'cierre','b':5,'txt':R.choice(['¿Lo sumas a tu bolsa?','Pídelo por WhatsApp desde la página'])}),f"{g} 💧\n\n{pide(p)}\n\nEtiqueta a quien se quedaría mirándolo 👇\n\n{TAG('#3D','#satisfying')}"
-def d3_abre():
-    p=esc(AB);x=plata(techo(p['p']));g=di(['¿Qué hay adentro?','Ábrelo conmigo','Menos de {x} y se ve así','El sonido de abrir maquillaje nuevo','Guarda esto para tu próximo antojo'],x=x)
-    return '3d-abre-'+p['id'],guion(e3('podio',p,txt=g,b=10),{'t':'cierre','b':5,'txt':R.choice(['¿Para ti o para regalar?','¿Lo sumas a tu bolsa?'])}),f"{g} ✨\n\n{pide(p)}\n\n{TAG('#3D','#Colombia')}"
-def d3_adivina():
-    p=esc(P3);g=di(['¿Cuánto vale? Tienes 3 segundos','Adivina el precio mientras gira','Di un número ya','¿Le atinas antes del cero?']);return '3d-adivina-'+p['id'],guion(e3('orbita',p,txt=g,b=12,cuenta=1),{'t':'cierre','b':5,'txt':R.choice(['¿Le atinaste? Comenta qué precio pensaste','¿Más caro o más barato de lo que creías?'])}),f"{g} 👀\n\n{nom(p)}, de {p['b']}. Comenta sin trampa. Pide por WhatsApp desde {WEB}. {I3}\n\n{TAG('#AdivinaElPrecio','#3D')}"
-def d3_duelo():
-    l=[];n=0
-    while len(l)<2 and n<60:
-        n+=1;a,b=R.sample(P3,2)
-        if a['c']==b['c'] and abs(a['p']-b['p'])<=12000 and not {a['id'],b['id']}&{x['id'] for y in l for x in y}:l.append((a,b))
-    if len(l)<2:return None
-    g=di(['¿A o B? En 3D','Solo uno se va contigo','Escoge antes de que se abran','Una sola compra: ¿cuál?']);tm=R.sample(CLAROS,2);es=[{'t':'tres','esc':'duelo','tema':tm[i],'objs':[ob(a),ob(b)],'ids':[a['id'],b['id']],'b':7} for i,(a,b) in enumerate(l)];es[0]['txt']=g
-    return '3d-duelo-'+l[0][0]['c'],guion(*es,{'t':'cierre','b':5,'txt':'Comenta tus dos letras'}),f"{g} 💄\n\nEscribe tus dos letras y etiqueta a quien siempre escoge lo contrario. Pide por WhatsApp desde {WEB}. {I3}\n\n{TAG('#AoB','#3D')}"
-def d3_tonos():
-    g,l=R.choice(TONOS);l=R.sample(l,3);g=di(['Un trazo, tres tonos','¿Cuál trazo es el tuyo?','Tres colores en tres segundos','El sonido es relajante. ¿Y el color?'][:3]);tm=R.choice(CLAROS)
-    return '3d-tonos-'+re.sub(r'\W+','-',l[0][0].lower()),guion(*[dict(e3('trazo',objs=[{'modelo':'labial','color':x[1],'estilo':0}],tema=tm,b=5),tono=x[0],**({'txt':g} if i==0 else {})) for i,x in enumerate(l)],{'t':'cierre','b':5,'txt':'Comenta tu tono y pruébate más en la página'}),f"{g} 💋\n\nComenta el tuyo: {', '.join(x[0].lower() for x in l)}. En {WEB} te pruebas colores en pantalla. Tonos de referencia, hechos en 3D.\n\n{TAG('#labiales','#3D')}"
-def d3_kit():
-    cs=R.sample(['labios','rostro','ojos','mejillas'],3);ps=[esc([p for p in P3 if p['c']==c]) for c in cs]
-    if len({m3(p)[0] for p in ps})<2:return None
-    t=sum(p['p'] for p in ps);x=plata(techo(t));g=di(['3 cosas por menos de {x}','{x} dan para esto','Arma tu kit con {x}'],x=x);tm=R.sample(TEM,3);es=[e3(e,p,b=6,suma=1,tema=k) for e,p,k in zip(R.sample(['agua','podio','orbita'],3),ps,tm)]
-    es[0].pop('suma');es[0].update(txt=g,sale=.55,b=8);return '3d-kit-'+'-'.join(p['id'] for p in ps)[:40],guion(*es,{'t':'total'},{'t':'cierre','b':5,'txt':'¿Qué le cambiarías al kit?'}),f"{g} ✨\n\n{', '.join(tipo(p).lower() for p in ps)[:1].upper()+', '.join(tipo(p).lower() for p in ps)[1:]}. Los 3 por {plata(t)}, más envío. Pide por WhatsApp desde {WEB}. {I3}\n\n{TAG('#3D','#Colombia')}"
-TURNO3=[d3_gigante,d3_agua,d3_adivina,d3_tonos,d3_abre,d3_duelo,d3_kit]
+# ───── Textura real: horas impares. Horas pares: los de siempre ─────
+# Tomas de fotos macro reales (fotos/r-*.jpg): foto, inicio y fin de la cámara [x, y, ancho]
+TM=dict(
+ labial=[['r-labial',[.5,.36,.95],[.5,.27,.62]],['r-naranja',[.55,.42,.75],[.45,.5,.55]],['r-rojo',[.45,.28,.9],[.55,.62,.62]],['r-trazos',[.5,.62,.62],[.56,.58,.45]],['r-mezcla',[.3,.5,.55],[.45,.72,.55]]],
+ gloss=[['r-gloss',[.48,.36,.92],[.46,.33,.55]],['r-labios',[.6,.36,.8],[.64,.33,.55]],['r-trazos',[.5,.52,.7],[.45,.5,.48]],['r-labios',[.35,.4,.62],[.32,.34,.5]]],
+ rubor=[['r-mezcla',[.62,.5,.72],[.7,.6,.5]],['r-trazos',[.52,.42,.7],[.5,.42,.48]],['r-polvos',[.42,.3,.6],[.36,.27,.45]],['r-mezcla',[.75,.72,.5],[.62,.45,.55]]],
+ pestana=[['r-mascara',[.55,.42,.92],[.52,.42,.55]],['r-pestana',[.55,.36,.85],[.6,.3,.55]],['r-mascara',[.68,.36,.6],[.5,.46,.5]]],
+ ojos=[['r-mascara',[.62,.38,.75],[.66,.36,.5]],['r-sombra',[.5,.42,.9],[.5,.42,.52]],['r-mascara',[.5,.44,.6],[.6,.38,.55]]],
+ sombra=[['r-sombra',[.5,.42,.92],[.52,.42,.5]],['r-polvos',[.35,.55,.62],[.3,.6,.46]],['r-polvos',[.7,.4,.6],[.75,.43,.45]],['r-polvos',[.6,.7,.62],[.66,.74,.46]]],
+ brillo=[['r-mezcla',[.5,.3,.7],[.48,.26,.5]],['r-polvos',[.32,.55,.6],[.28,.6,.45]],['r-sombra',[.5,.42,.7],[.5,.44,.46]]],
+ polvo=[['r-polvos',[.42,.3,.72],[.38,.27,.46]],['r-mezcla',[.6,.42,.62],[.62,.44,.44]],['r-polvos',[.35,.55,.6],[.3,.6,.46]]],
+ ceja=[['r-sombra',[.52,.32,.8],[.55,.28,.52]],['r-mascara',[.55,.3,.7],[.55,.28,.52]]],
+ brocha=[['r-sombra',[.4,.5,.85],[.32,.5,.52]],['r-polvos',[.6,.7,.7],[.65,.74,.48]],['r-sombra',[.5,.42,.6],[.5,.43,.45]]])
+def tr(p):
+    """textura real que corresponde al tipo de producto, o None"""
+    n=p['n'].lower()
+    if re.search('postizas|encrespador|papeletas|llavero|borla|fijador de maquillaje|bb cream|base|foundation|cushion|corrector|contorno|bronzer|traslúcido|translúcido|hidratante|bálsamo',n):return None
+    for k,r in [('ceja','ceja'),('pestañina','pestana'),('labial|lápiz de labios|delineador de labios|labial y','labial'),('plumón|carbón','ojos'),('sombra','sombra'),('iluminador','brillo'),('rubor','rubor' ),('brocha|pinceles','brocha'),('polvo','polvo'),('brillo|aceite|sérum|tinta|glitter','gloss')]:
+        if re.search(k,n):return 'brocha' if re.search('brocha|pinceles',n) else r
+PR=[p for p in P if tr(p)]
+def tomas(k,b,n=9):
+    l=TM[k];o=R.sample(l,min(n,len(b),len(l)));o=[x for i,x in enumerate(o) if i==0 or x!=o[i-1]];return [[*o[i%len(o)],b[i]] for i in range(len(b))]
+def sig(p):return f"{p['b']}, {p['n']}: {plata(p['p'])}, más envío. Pide por WhatsApp desde {WEB}. {ILU}"
+def r_cerca():
+    p=esc(PR);g=di(['De cerca todo cambia','Acércate más','Sube el brillo de tu pantalla','El color se entiende así, de cerca','Textura primero, precio después','Para verlo dos veces']);x=R.choice([[3,3,4],[2,3,4],[2,2,2,4]]);t=tomas(tr(p),x);k=len(t)-1
+    return 'real-cerca-'+p['id'],guion({'t':'real','tomas':t[:k],'txt':g},{'t':'real','tomas':t[k:],'id':p['id'],'sale':.08},{'t':'cierre','b':5,'txt':R.choice(['¿Lo sumas a tu bolsa?','¿Para ti o para regalar?','Pídelo por WhatsApp desde la página'])}),f"{g} 👀\n\n{sig(p)}\n\n{TAG('#'+(QUE.get(p['c']) or 'accesorios'),'#Colombia')}"
+def r_adivina():
+    p=esc(PR);tt=tomas(tr(p),[2,2,2,5]);tt=[[*tt[(i+1)%4][:3],x[3]] for i,x in enumerate(tt)] if tt[0][0]=='r-labial' else tt;g=di(['Adivina el precio en 3 segundos','¿Cuánto pagarías?','Di un número antes del cero','¿Más o menos de $30.000?']);return 'real-adivina-'+p['id'],guion({'t':'real','tomas':tt,'txt':g,'id':p['id'],'cuenta':1},{'t':'cierre','b':5,'txt':R.choice(['¿Le atinaste? Comenta qué precio pensaste','¿Más caro o más barato de lo que creías?'])}),f"{g} 👀\n\n{nom(p)}, de {p['b']}. Comenta sin trampa. Pide por WhatsApp desde {WEB}. {ILU}\n\n{TAG('#AdivinaElPrecio','#Colombia')}"
+def r_kit():
+    cs=R.sample(['labios','ojos','mejillas','rostro','brochas'],3);ps=[[p for p in PR if p['c']==c] for c in cs]
+    if not all(ps):return None
+    ps=[esc(x) for x in ps];ks=[tr(p) for p in ps]
+    if len(set(ks))<3:return None
+    t=sum(p['p'] for p in ps);x=plata(techo(t));g=di(['3 cosas por menos de {x}','Con {x} armas esto','Tu kit por menos de {x}','Labios, ojos y piel: menos de {x}' if set(cs)=={'labios','ojos','mejillas'} else 'Arma tu kit con {x}'],x=x);a=tomas(ks[0],[3])
+    return 'real-kit-'+'-'.join(p['id'] for p in ps)[:36],guion({'t':'real','tomas':a,'txt':g},*[{'t':'real','tomas':tomas(k,[2,3]),'id':p['id'],'suma':1} for k,p in zip(ks,ps)],{'t':'total'},{'t':'cierre','b':5,'txt':R.choice(['¿Qué le cambiarías al kit?','Arma tu bolsa y pide por WhatsApp'])}),f"{g} ✨\n\n{'; '.join(p['b']+' '+nom(p)+' '+plata(p['p']) for p in ps)}. Los 3 por {plata(t)}, más envío. Pide por WhatsApp desde {WEB}. {ILU}\n\n{TAG('#MaquillajeEconomico','#Colombia')}"
+VOTO=[('¿Cuál textura te tienta más?',[('Cremosa','r-trazos',[.5,.6,.6],[.55,.56,.45]),('Polvo','r-polvos',[.42,.3,.62],[.38,.27,.45]),('Con brillo','r-mezcla',[.5,.3,.7],[.48,.26,.5])]),('¿Qué te maquillas primero?',[('Ojos','r-sombra',[.5,.42,.9],[.5,.42,.55]),('Labios','r-gloss',[.48,.36,.9],[.46,.33,.6]),('Mejillas','r-mezcla',[.65,.5,.7],[.7,.58,.5])]),('Si solo pudieras llevar uno',[('Labial','r-labial',[.5,.36,.95],[.5,.27,.62]),('Pestañina','r-mascara',[.55,.42,.9],[.52,.42,.58]),('Sombra','r-polvos',[.33,.55,.62],[.3,.6,.46])]),('¿Qué labios usas hoy?',[('Rojo mate','r-rojo',[.45,.3,.9],[.5,.5,.6]),('Con brillo','r-labios',[.6,.36,.8],[.64,.33,.55]),('Naranja vivo','r-naranja',[.6,.36,.75],[.5,.42,.55])]),('¿Cuál color de sombra?',[('Dorado','r-polvos',[.35,.55,.62],[.3,.6,.44]),('Rosado','r-polvos',[.42,.3,.62],[.38,.27,.44]),('Ciruela','r-polvos',[.6,.7,.62],[.66,.74,.44])]),('¿Cuál pones en tu 2027?',[('Labio rojo','r-labial',[.5,.32,.8],[.5,.25,.55]),('Ojo dorado','r-sombra',[.5,.42,.85],[.5,.43,.5]),('Labio jugoso','r-gloss',[.48,.36,.85],[.46,.33,.55])])]
+def r_voto():
+    g,l=R.choice(VOTO);ganchos.append(g);return 'real-voto-'+re.sub(r'\W+','-',l[0][0].lower()),guion({'t':'real','tomas':[[l[0][1],l[0][2],l[0][3],3]],'txt':g},*[{'t':'real','tomas':[[f,a,b,4]],'num':str(i+1),'nom':x,'sale':.04} for i,(x,f,a,b) in enumerate(l)],{'t':'cierre','b':5,'txt':'Comenta 1, 2 o 3'}),f"{g} 💄\n\n1. {l[0][0]}\n2. {l[1][0]}\n3. {l[2][0]}\n\nComenta tu número. Tienda de Medellín: {WEB}. {ILU}\n\n{TAG('#makeup','#Colombia')}"
+def r_marca():
+    b=R.choice(sorted({p['b'] for p in PR}));l=[p for p in PR if p['b']==b]
+    if len({tr(p) for p in l})<3:return None
+    ps=R.sample(l,3)
+    if len({tr(p) for p in ps})<3:return None
+    t=sum(p['p'] for p in ps);g=di(['3 de {b} por {t}','Empieza con {b} por {t}','{b}: 3 que van juntos','Tu primer pedido de {b} por {t}'],b=b,t=plata(t));return 'real-marca-'+re.sub(r'\W','',b.lower()),guion({'t':'real','tomas':tomas(tr(ps[0]),[3]),'txt':g},*[{'t':'real','tomas':tomas(tr(p),[2,3]),'id':p['id'],'suma':1} for p in ps],{'t':'total'},{'t':'cierre','b':5,'txt':'¿Cuál ya probaste de la marca?'}),f"{g} 💕\n\n{'; '.join(nom(p)+' '+plata(p['p']) for p in ps)}. Los 3 por {plata(t)}, más envío. Pide por WhatsApp desde {WEB}. {ILU}\n\n{TAG('#'+re.sub('[^A-Za-z0-9]','',b),'#Colombia')}"
+TURNO3=[r_cerca,r_kit,r_voto,r_adivina,r_cerca,r_marca,r_adivina]
 cal=json.load(open(A+'/videos/calendario.json',encoding='utf8'));Z=D.timezone(D.timedelta(hours=-5))
 if '--desde' in sys.argv:t=D.datetime.fromisoformat(sys.argv[sys.argv.index('--desde')+1]).replace(tzinfo=Z)-D.timedelta(hours=1)
 else:t=max([D.datetime.fromisoformat(c['cuando']) for c in cal]+[D.datetime.now(Z)])
-ocup={c['cuando'][:13] for c in cal};nuevos=[];i=sum('-3d-' not in c['video'] for c in cal);i3=sum('-3d-' in c['video'] for c in cal);fallos=0
-solo='3d' if '--3d' in sys.argv else 'foto' if '--foto' in sys.argv else ''
+ocup={c['cuando'][:13] for c in cal};nuevos=[];i=sum('-real-' not in c['video'] for c in cal);i3=sum('-real-' in c['video'] for c in cal);fallos=0
+solo='real' if '--real' in sys.argv else 'foto' if '--foto' in sys.argv else ''
 def sigue(t):
     while True:
         t=(t+D.timedelta(hours=1)).replace(minute=0,second=0,microsecond=0)
-        if 8<=t.hour<=21 and t.isoformat()[:13] not in ocup and (not solo or (t.hour%2==1)==(solo=='3d')):return t
+        if 8<=t.hour<=21 and t.isoformat()[:13] not in ocup and (not solo or (t.hour%2==1)==(solo=='real')):return t
 while len(nuevos)<N and fallos<4000:
     ts=sigue(t);d3=ts.hour%2==1;f=TURNO3[i3%7] if d3 else TURNO[i%len(TURNO)];r=f()
     if r:
-        e=r[1]['escenas'];ids=sorted(x for s in e for x in ([s['id']] if 'id' in s else s.get('ids',[])));k=(e[1]['t']+(e[0].get('esc') or '')+':'+','.join(ids)) if ids else 'x:'+json.dumps(e[1:-1],ensure_ascii=False,sort_keys=True)
+        e=r[1]['escenas'];ids=sorted({x for s in e for x in ([s['id']] if 'id' in s else s.get('ids',[]))});k=(e[1]['t']+('cuenta' if e[0].get('cuenta') else '')+':'+','.join(ids)) if ids else 'x:'+json.dumps(e[1:-1],ensure_ascii=False,sort_keys=True)
     if not r or k in usados:
         fallos+=1
         if fallos%60==0:i3+=d3;i+=not d3

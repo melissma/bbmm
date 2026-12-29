@@ -13,11 +13,13 @@ Aquí se hacen los videos. No forma parte de la tienda publicada.
 
 ## Videos (uno por hora, de 8:00 a. m. a 9:00 p. m.)
 
-**Intercalados, pedido por Miguel Ángel: hora impar = 3D (`-3d-` en el nombre), hora par = con fotos.**
+**Intercalados, pedido por Miguel Ángel: hora impar = textura real (`-real-` en el nombre), hora par = los de siempre.** Los de 3D dibujado los rechazó por poco realistas (29 de diciembre): no volver a hacerlos.
 
-- `tres.py`: motor 3D propio. Envases genéricos sin marca (labial, gloss, pestañina, compacto, frasco, lápiz, brocha, tarro) y escenas (agua, podio, orbita, ciudad con metrocable, trazo, duelo). `python3 tres.py` hace una hoja de prueba en /tmp/3d.jpg. Usa numba.
-- `python3 fabrica.py 7 --3d` llena horas impares; `python3 fabrica.py 7 --foto`, las pares. Sin opción, las dos.
-- Un video 3D tarda entre 2 y 10 minutos: correr `render.py` en segundo plano.
+- `real.py`: cámara de comercial sobre fotos macro reales (`fotos/r-*.jpg`): acercamiento, enfoque, profundidad y luz que recorre la textura. La escena en el guion se llama `real`.
+- `python3 fabrica.py 7 --real` llena horas impares; `python3 fabrica.py 7 --foto`, las pares. Sin opción, las dos. Cada tipo de producto tiene sus tomas en `TM` y su regla en `tr()`: la foto tiene que corresponder al tipo de producto.
+- Las fotos son ilustrativas (Unsplash), no del producto exacto: siempre llevan la etiqueta. Si Miguel Ángel manda fotos o videos reales de sus productos, usarlos primero.
+- Un video de estos tarda cerca de 1 minuto.
+- TikTok (angellunatico, compartido con Rematador): Miguel Ángel autorizó el 29 de diciembre publicar ahí también los videos de Arrebol. En el calendario, `"tiktok"` guarda la fecha en que quedó programado ahí. Nunca tocar las publicaciones de Rematador y dejarle siempre 8 de los 10 cupos.
 
 - `python3 fabrica.py 14`: escribe 14 guiones distintos y los pone en `videos/calendario.json` en las horas libres que siguen.
 - `python3 render.py`: hace los .mp4 que falten.

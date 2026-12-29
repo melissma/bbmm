@@ -44,3 +44,9 @@
 ## 2026-12-29 (12:50 p. m., pedido por Miguel Ángel)
 - Videos nuevos con el producto en 3D, intercalados con los de fotos: hora impar 3D, hora par fotos. No se quitó ninguno de los anteriores: los de fotos quedaron en las horas pares hasta el 7 de enero.
 - Ideas tomadas de los anuncios 3D virales de maquillaje (producto gigante en la ciudad, piezas que se abren, líquido), con escenas y envases propios. Nada copiado.
+
+## 2026-12-29 (2:30 p. m., pedido por Miguel Ángel)
+- Rechazó los videos en 3D dibujado por poco realistas: se quitaron de la cola y del calendario. No salió ninguno.
+- En su lugar, videos con textura real: fotos macro verdaderas de labiales, polvos, piel y pestañas con movimiento de cámara. Horas impares; los de siempre siguen en las pares.
+- Autorizó publicar los videos de Arrebol también en el TikTok angellunatico, aunque tenga otro nombre. Cupos compartidos con Rematador (dejarle 8).
+- Fotos de Unsplash (licencia libre): r-trazos Ashley Piszek, r-mezcla Vlada Guzeva, r-rojo Madison Oren, r-naranja Igor Rand, r-labial Qasim Malick; r-polvos t6_7p9U3PEE, r-mascara R2cJITzExWM, r-pestana EeVOgK2x0E4, r-gloss CXaYzTYVAxg, r-sombra I3y-aJ4DWng, r-labios JNA3YYZrQro (código de la foto).

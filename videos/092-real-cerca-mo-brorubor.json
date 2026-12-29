@@ -1,0 +1,66 @@
+{
+ "bpm": 118,
+ "semilla": 9504,
+ "escenas": [
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-sombra",
+     [
+      0.5,
+      0.42,
+      0.6
+     ],
+     [
+      0.5,
+      0.43,
+      0.45
+     ],
+     3
+    ],
+    [
+     "r-polvos",
+     [
+      0.6,
+      0.7,
+      0.7
+     ],
+     [
+      0.65,
+      0.74,
+      0.48
+     ],
+     3
+    ]
+   ],
+   "txt": "Sube el brillo de tu pantalla"
+  },
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-sombra",
+     [
+      0.4,
+      0.5,
+      0.85
+     ],
+     [
+      0.32,
+      0.5,
+      0.52
+     ],
+     4
+    ]
+   ],
+   "id": "mo-brorubor",
+   "sale": 0.08
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "Pídelo por WhatsApp desde la página"
+  }
+ ]
+}
