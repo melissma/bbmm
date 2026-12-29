@@ -60,3 +60,7 @@
 
 ## 2026-12-29 (4:00 p. m., pedido por Miguel Ángel)
 - Pidió un panel con conteos, videos y edición de productos. Se creó el artefacto privado "Panel de Arrebol" (ver README) con panel.py y aplica.py. Lo que guarda ahí se publica a las 12:52, 18:52 y 21:52.
+
+## 2026-12-29 (6:40 p. m., pedido por Miguel Ángel)
+- Misma cantidad de videos en TikTok que en Instagram, hasta donde deja Buffer (13 de Arrebol al día). Sube poco a poco mientras salen las publicaciones que Rematador ya tenía adelantadas.
+- No quiso contador de visitas en la página. Su panel ahora muestra los surtidores y el conteo por red.
