@@ -52,3 +52,8 @@
 - Fotos de Unsplash (licencia libre): r-trazos Ashley Piszek, r-mezcla Vlada Guzeva, r-rojo Madison Oren, r-naranja Igor Rand, r-labial Qasim Malick; r-polvos t6_7p9U3PEE, r-mascara R2cJITzExWM, r-pestana EeVOgK2x0E4, r-gloss CXaYzTYVAxg, r-sombra I3y-aJ4DWng, r-labios JNA3YYZrQro (código de la foto).
 - Le gustaron los de textura real y pidió música más enganchadora. Se hizo música propia (musica.py) con lo que está pegando en TikTok y se cambió en todos los videos pendientes, los nuevos y los de siempre. Esperando su opinión de cuál estilo prefiere.
 - Corregido: lápiz de cejas y rubor en polvo ya no salen con fotos de pestañina o labial.
+
+## 2026-12-29 (3:15 p. m., pedido por Miguel Ángel)
+- Quiso usar Wan 2.2. Conectó Hugging Face, pero el conector no deja generar; pidió seguir con lo que se pueda hacer sin él.
+- 6 fotos macro nuevas de Unsplash (licencia libre): r-brocha 6ZXJFyTCZ_w, r-brochas 2ph_5F1J8dc, r-coral BuPHrr4rbR0, r-amarillo CEyeDnxCdf0, r-morado adHl0Gz5U68, r-gota C1BbXW_jBdA. Descartadas por marca visible o poco útiles: jTxfyS9ezpg, C0xP_0B0bEw.
+- Movimiento nuevo en los videos de textura real: polvo que vuela, brillo que titila y polvo flotando. Se rehicieron los pendientes.

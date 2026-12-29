@@ -15,10 +15,11 @@ Aquí se hacen los videos. No forma parte de la tienda publicada.
 
 **Intercalados, pedido por Miguel Ángel: hora impar = textura real (`-real-` en el nombre), hora par = los de siempre.** Los de 3D dibujado los rechazó por poco realistas (29 de diciembre): no volver a hacerlos.
 
-- `real.py`: cámara de comercial sobre fotos macro reales (`fotos/r-*.jpg`): acercamiento, enfoque, profundidad y luz que recorre la textura. La escena en el guion se llama `real`.
+- `real.py`: cámara de comercial sobre fotos macro reales (`fotos/r-*.jpg`): acercamiento, enfoque, profundidad y luz que recorre la textura. La escena en el guion se llama `real`. Además el brillo titila, flota polvo fino en las fotos de `POLVO` y en `r-brocha` el polvo vuela mientras la brocha queda quieta. Con una foto nueva de polvo, agregarla a `POLVO` con su color (azul, verde, rojo).
 - `python3 fabrica.py 7 --real` llena horas impares; `python3 fabrica.py 7 --foto`, las pares. Sin opción, las dos. Cada tipo de producto tiene sus tomas en `TM` y su regla en `tr()`: la foto tiene que corresponder al tipo de producto.
 - Las fotos son ilustrativas (Unsplash), no del producto exacto: siempre llevan la etiqueta. Si Miguel Ángel manda fotos o videos reales de sus productos, usarlos primero.
 - Un video de estos tarda cerca de 1 minuto.
+- Wan 2.2 (video con inteligencia artificial): el conector de Hugging Face no deja generar (operación invoke apagada) y no se compran créditos. Si Miguel Ángel manda clips hechos por él, se usan marcados como hechos con IA (isAiGenerated true) y sin mostrar empaques ni resultados en la piel.
 - TikTok (angellunatico, compartido con Rematador): Miguel Ángel autorizó el 29 de diciembre publicar ahí también los videos de Arrebol. En el calendario, `"tiktok"` guarda la fecha en que quedó programado ahí. Nunca tocar las publicaciones de Rematador y dejarle siempre 8 de los 10 cupos.
 
 - `musica.py`: música propia, sin canciones ajenas (las famosas no tienen permiso para publicaciones que venden). Cuatro estilos que rotan: funk brasileño, pop con palmas, reguetón y el Nocturno op. 9 n.º 2 de Chopin (dominio público) con ritmo. Un silencio corto antes de cada revelación, golpe justo cuando sale el precio y las mismas 4 notas al final de todos: el sello de Arrebol.
