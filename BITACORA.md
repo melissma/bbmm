@@ -11,3 +11,5 @@
 - Página: los 5 calendarios ya tienen foto ilustrativa (i-cal-*). Fotos más parecidas para sombra líquida, fijador, base en barra, los 2 correctores, cushion y polvo compacto. Todas de Unsplash con licencia libre.
 - revisar.js ahora exige foto también en los calendarios.
 - Tarea nueva "Arrebol: llenar cupos de Instagram": corre a las 12:52 y 18:52 y solo llena los cupos libres con videos/calendario.json. No duplicar lo que ella programe.
+- Ritmo nuevo pedido por Miguel Ángel: tres publicaciones por día (12:30, 18:30 y 21:00). Cola y calendario ya movidos; los 20 videos terminan el 4 de enero.
+- Página: legal.html con términos, cambios, datos y reclamos. Falta que él dé nombre del RUT, NIT, dirección de notificaciones y correo: van en TIENDA.legal de productos.js.
