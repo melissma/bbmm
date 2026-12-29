@@ -36,4 +36,7 @@
 
 ## 2026-12-29 (7:26 a. m., pedido por Miguel Ángel)
 - Publicado en Instagram el 069 (labio difuminado) a las 7:27 a. m., sin error: es el primer video que sale. Su hora del 2 de enero la toma el 070.
-- Pidió la mayor cantidad de contenido posible. Se mantiene un video por hora; se le preguntó si amplía el horario a 6:00 a. m. - 11:00 p. m. (18 al día). No cambiar hasta que responda.
+- Pidió la mayor cantidad de contenido posible. Se mantiene un video por hora.
+- Miguel Ángel decidió: seguir con 14 videos al día y empezar a vender ya. No volver a preguntarle por el ritmo antes de ver los resultados del lunes.
+- Revisión completa de la página (celular, computador y respaldo): bien. Se quitaron promesas sin comprobar de 11 descripciones. Tiene una guía privada para cambiar precio, agotados y fotos a mano; esos cambios llevan `man:1` (ver README) y se respetan.
+- Pendiente de él: NIT y dirección para legal.html.
