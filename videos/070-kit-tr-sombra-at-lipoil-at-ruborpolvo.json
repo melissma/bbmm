@@ -1,0 +1,33 @@
+{
+ "bpm": 120,
+ "semilla": 6336,
+ "escenas": [
+  {
+   "t": "gancho",
+   "foto": "f-artista",
+   "txt": "Tu cosmetiquera por menos de $80.000"
+  },
+  {
+   "t": "producto",
+   "id": "tr-sombra",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "at-lipoil",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "at-ruborpolvo",
+   "b": 3
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "cierre",
+   "txt": "Arma tu bolsa y pide por WhatsApp"
+  }
+ ]
+}

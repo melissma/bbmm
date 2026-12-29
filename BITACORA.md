@@ -33,3 +33,7 @@
 - fabrica.py: 3 consejos, 3 listas y 3 grupos de tonos más, ganchos nuevos, los productos recién agregados salen más, la foto del gancho va con el consejo y A o B rota de categoría. Textos pendientes corregidos (mayúscula inicial, #AniK, nombre completo en "Adivina").
 - Fotos nuevas de Unsplash: no se pudo, la red de la tarea no deja entrar a unsplash.com. Quedan pendientes 3 para esta semana.
 - Instagram: cola llena (10 de 10), sin fallas ni publicaciones de Arrebol todavía; la primera sale hoy a las 8:00.
+
+## 2026-12-29 (7:26 a. m., pedido por Miguel Ángel)
+- Publicado en Instagram el 069 (labio difuminado) a las 7:27 a. m., sin error: es el primer video que sale. Su hora del 2 de enero la toma el 070.
+- Pidió la mayor cantidad de contenido posible. Se mantiene un video por hora; se le preguntó si amplía el horario a 6:00 a. m. - 11:00 p. m. (18 al día). No cambiar hasta que responda.
