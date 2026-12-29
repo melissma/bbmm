@@ -31,7 +31,10 @@ def techo(n):
         if t-n<=4500:return t
     return (n//5000+1)*5000
 TAG=lambda *x:' '.join(['#maquillaje','#Medellin']+list(x))
-def guion(*e):return {'bpm':R.choice([112,116,118,120,122,124,126]),'semilla':R.randrange(1,9999),'escenas':list(e)}
+ESTILOS=['funk','palmas','nocturno','regueton'];_m=R.randrange(4)
+def guion(*e):
+    # la música rota para que dos seguidos no suenen igual (ver musica.py)
+    global _m;_m+=1;m=ESTILOS[_m%4];return {'bpm':R.choice({'funk':[122,124,126],'palmas':[122,124,126],'nocturno':[112,116,118],'regueton':[108,112,114]}[m]),'semilla':R.randrange(1,9999),'musica':m,'escenas':list(e)}
 def t_adivina():
     p=esc(P);g=di(['Adivina el precio antes del cero','¿Cuánto crees que vale?','Di un precio antes de que se acabe el tiempo','¿Le atinas al precio?','Tienes 3 segundos: ¿cuánto vale?','¿Cuánto pagarías por este?','Pon tu precio antes del cero'])
     return 'adivina-'+p['id'],guion({'t':'gancho','foto':foto(p['c']),'txt':g},{'t':'adivina','id':p['id']},{'t':'cierre','txt':R.choice(['¿Le atinaste? Comenta qué precio pensaste','¿Más caro o más barato de lo que creías?','Comenta el número que dijiste'])}),f"{g} 👀\n\n{p['b']}, {p['n']}. Comenta sin trampa. Pide por WhatsApp desde {WEB}. {ILU}\n\n{TAG('#AdivinaElPrecio','#Colombia')}"
@@ -79,13 +82,13 @@ TURNO=[t_elige,t_kit,t_tip,t_adivina,t_uno,t_marca,t_tonos,t_kit,t_adivina,t_eli
 TM=dict(
  labial=[['r-labial',[.5,.36,.95],[.5,.27,.62]],['r-naranja',[.55,.42,.75],[.45,.5,.55]],['r-rojo',[.45,.28,.9],[.55,.62,.62]],['r-trazos',[.5,.62,.62],[.56,.58,.45]],['r-mezcla',[.3,.5,.55],[.45,.72,.55]]],
  gloss=[['r-gloss',[.48,.36,.92],[.46,.33,.55]],['r-labios',[.6,.36,.8],[.64,.33,.55]],['r-trazos',[.5,.52,.7],[.45,.5,.48]],['r-labios',[.35,.4,.62],[.32,.34,.5]]],
- rubor=[['r-mezcla',[.62,.5,.72],[.7,.6,.5]],['r-trazos',[.52,.42,.7],[.5,.42,.48]],['r-polvos',[.42,.3,.6],[.36,.27,.45]],['r-mezcla',[.75,.72,.5],[.62,.45,.55]]],
+ rubor=[['r-mezcla',[.62,.5,.72],[.7,.6,.5]],['r-mezcla',[.6,.42,.6],[.66,.42,.45]],['r-polvos',[.42,.3,.6],[.36,.27,.45]],['r-mezcla',[.75,.72,.5],[.62,.45,.55]]],
  pestana=[['r-mascara',[.55,.42,.92],[.52,.42,.55]],['r-pestana',[.55,.36,.85],[.6,.3,.55]],['r-mascara',[.68,.36,.6],[.5,.46,.5]]],
  ojos=[['r-mascara',[.62,.38,.75],[.66,.36,.5]],['r-sombra',[.5,.42,.9],[.5,.42,.52]],['r-mascara',[.5,.44,.6],[.6,.38,.55]]],
  sombra=[['r-sombra',[.5,.42,.92],[.52,.42,.5]],['r-polvos',[.35,.55,.62],[.3,.6,.46]],['r-polvos',[.7,.4,.6],[.75,.43,.45]],['r-polvos',[.6,.7,.62],[.66,.74,.46]]],
  brillo=[['r-mezcla',[.5,.3,.7],[.48,.26,.5]],['r-polvos',[.32,.55,.6],[.28,.6,.45]],['r-sombra',[.5,.42,.7],[.5,.44,.46]]],
  polvo=[['r-polvos',[.42,.3,.72],[.38,.27,.46]],['r-mezcla',[.6,.42,.62],[.62,.44,.44]],['r-polvos',[.35,.55,.6],[.3,.6,.46]]],
- ceja=[['r-sombra',[.52,.32,.8],[.55,.28,.52]],['r-mascara',[.55,.3,.7],[.55,.28,.52]]],
+ ceja=[['r-sombra',[.52,.32,.8],[.55,.28,.52]],['r-sombra',[.62,.26,.52],[.5,.24,.45]]],
  brocha=[['r-sombra',[.4,.5,.85],[.32,.5,.52]],['r-polvos',[.6,.7,.7],[.65,.74,.48]],['r-sombra',[.5,.42,.6],[.5,.43,.45]]])
 def tr(p):
     """textura real que corresponde al tipo de producto, o None"""

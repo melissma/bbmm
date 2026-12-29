@@ -50,3 +50,5 @@
 - En su lugar, videos con textura real: fotos macro verdaderas de labiales, polvos, piel y pestañas con movimiento de cámara. Horas impares; los de siempre siguen en las pares.
 - Autorizó publicar los videos de Arrebol también en el TikTok angellunatico, aunque tenga otro nombre. Cupos compartidos con Rematador (dejarle 8).
 - Fotos de Unsplash (licencia libre): r-trazos Ashley Piszek, r-mezcla Vlada Guzeva, r-rojo Madison Oren, r-naranja Igor Rand, r-labial Qasim Malick; r-polvos t6_7p9U3PEE, r-mascara R2cJITzExWM, r-pestana EeVOgK2x0E4, r-gloss CXaYzTYVAxg, r-sombra I3y-aJ4DWng, r-labios JNA3YYZrQro (código de la foto).
+- Le gustaron los de textura real y pidió música más enganchadora. Se hizo música propia (musica.py) con lo que está pegando en TikTok y se cambió en todos los videos pendientes, los nuevos y los de siempre. Esperando su opinión de cuál estilo prefiere.
+- Corregido: lápiz de cejas y rubor en polvo ya no salen con fotos de pestañina o labial.

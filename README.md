@@ -21,6 +21,8 @@ Aquí se hacen los videos. No forma parte de la tienda publicada.
 - Un video de estos tarda cerca de 1 minuto.
 - TikTok (angellunatico, compartido con Rematador): Miguel Ángel autorizó el 29 de diciembre publicar ahí también los videos de Arrebol. En el calendario, `"tiktok"` guarda la fecha en que quedó programado ahí. Nunca tocar las publicaciones de Rematador y dejarle siempre 8 de los 10 cupos.
 
+- `musica.py`: música propia, sin canciones ajenas (las famosas no tienen permiso para publicaciones que venden). Cuatro estilos que rotan: funk brasileño, pop con palmas, reguetón y el Nocturno op. 9 n.º 2 de Chopin (dominio público) con ritmo. Un silencio corto antes de cada revelación, golpe justo cuando sale el precio y las mismas 4 notas al final de todos: el sello de Arrebol.
+- `python3 sonido.py 2026-12-30T08:00`: cambia solo la música de los videos ya hechos desde esa fecha, sin dibujarlos otra vez.
 - `python3 fabrica.py 14`: escribe 14 guiones distintos y los pone en `videos/calendario.json` en las horas libres que siguen.
 - `python3 render.py`: hace los .mp4 que falten.
 - `viral.py`: arma un reel. `python3 viral.py videos/NNN.json /tmp/x.mp4 --cuadros /tmp/c` saca solo los cuadros para mirarlos.

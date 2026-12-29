@@ -253,40 +253,33 @@ if '--cuadros' in sys.argv:
     d=sys.argv[sys.argv.index('--cuadros')+1];shutil.rmtree(d,ignore_errors=True);os.makedirs(d)
     for i,(n,q) in enumerate(E):q(n*.92).save(f'{d}/{i:02}.png')
     sys.exit()
-def musica(dur,sem):
-    sr=44100;n=int(dur*sr);x=np.zeros(n);r=np.random.default_rng(sem);tt=lambda d:np.arange(int(d*sr))/sr
-    def pon(t,s,v):
-        i=int(t*sr)
-        if i<n:m=min(len(s),n-i);x[i:i+m]+=s[:m]*v
-    k=tt(.28);bom=np.sin(2*np.pi*(48*k+9*(1-np.exp(-k*28))))*np.exp(-k*13);c=tt(.16);pal=np.diff(r.normal(size=len(c)),prepend=0)*np.exp(-c*26);h=tt(.05);pla=np.diff(r.normal(size=len(h)),prepend=0)*np.exp(-h*90)
-    ac=[[[0,4,7,11],[-3,0,4,7],[5,9,12,16],[7,11,14,17]],[[0,3,7,10],[-4,0,3,7],[3,7,10,14],[-2,2,5,9]],[[0,4,7,14],[5,9,12,16],[-3,0,4,7],[5,9,12,16]],[[0,3,7,12],[5,8,12,15],[-2,2,5,10],[3,7,10,15]]][sem%4];raiz=220*2**([0,2,-2,3,-4][sem%5]/12);dem=sem%3
-    nota=lambda f,d,a:(np.sin(2*np.pi*f*tt(d))+.35*np.sin(4*np.pi*f*tt(d))+.12*np.sin(6*np.pi*f*tt(d)))*np.exp(-tt(d)*a)
-    pat=r.random((4,4))<.72
-    for j in range(int(dur/B)+1):
-        t=j*B;ch=ac[(j//4)%4]
-        if dem==1:
-            # aire de reguetón
-            pon(t,bom,.72);pon(t+.75*B,pal,.13)
-            if j%2:pon(t+.5*B,pal,.2)
-        else:
-            pon(t,bom,.75)
-            if j%2:pon(t,pal,.2)
-        pon(t+B/2,pla,.16);pon(t+B/4,pla,.07)
-        if dem==2:pon(t+.75*B,pla,.1)
-        pon(t+(B/2 if dem!=1 else 0),nota(raiz/4*2**(ch[0]/12),B*.5,5),.4)
-        for m in range(4):
-            if pat[j%4][m]:pon(t+m*B/4,nota(raiz*2*2**(ch[(j+m*(1+dem))%4]/12),.35,9),.13)
-    for t0,q in SON:
-        if q=='plop':z=tt(.45);pon(t0,np.sin(2*np.pi*(260*z+420*z*z))*np.exp(-z*9)+.25*np.sin(2*np.pi*(520*z+900*z*z))*np.exp(-z*14),.7)
-        elif q=='clic':z=tt(.05);pon(t0,np.diff(r.normal(size=len(z)),prepend=0)*np.exp(-z*140)+np.sin(2*np.pi*1900*z)*np.exp(-z*160),.4)
-        else:
-            z=tt(.7 if q=='aire' else 1.4);ru=np.convolve(r.normal(size=len(z)),np.ones(9)/9,'same');pon(t0,ru*np.sin(np.pi*z/z[-1])**2,.35)
-    f=int(.5*sr);x[-f:]*=np.linspace(1,0,f);x=np.tanh(x*1.1);x=x/np.abs(x).max()*.8
-    return (np.repeat(x[:,None],2,1)*32767).astype('<i2')
 tmp=tempfile.mkdtemp();cor=[0]
 for n,_ in E:cor.append(cor[-1]+n)
-N=round(cor[-1]*FPS);w=wave.open(tmp+'/m.wav','wb');w.setnchannels(2);w.setsampwidth(2);w.setframerate(44100);w.writeframes(musica(N/FPS,g.get('semilla',1)).tobytes());w.close()
-ff=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',tmp+'/m.wav','-c:v','libx264','-crf',os.environ.get('CRF','25'),'-preset','veryfast','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart',tmp+'/v.mp4'],stdin=subprocess.PIPE)
+def eventos():
+    # qué pasa en cada segundo, para que la música lo acompañe (ver musica.py)
+    ev=[];S=g['escenas'];tot=any(s['t']=='total' for s in S);prim=True
+    for i,s in enumerate(S):
+        t0=cor[i];k=s['t']
+        if i:ev.append((t0,'corte'))
+        if k=='real':
+            q=t0
+            for x in s['tomas'][:-1]:q+=x[3]*B;ev.append((q,'corte'))
+        if k=='adivina' or s.get('cuenta'):ev+=[(t0+j*2*B,'tic') for j in range(3)];ev.append((t0+6*B,'golpe'))
+        elif k=='total':ev.append((t0,'golpe'))
+        elif k=='cierre':ev.append((t0,'cierre'))
+        elif k in('real','producto','uno') and s.get('id'):
+            t1=t0+s.get('sale',.12)*E[i][0] if k=='real' else t0
+            if not tot and prim and t0>0:ev.append((t0,'golpe'))
+            ev.append((t1,'caja'));prim=False
+        elif i==1 and not tot and not any(x['t']=='adivina' or x.get('cuenta') for x in S):ev.append((t0,'golpe'));prim=False
+    return ev
+def musica(dur):
+    import musica as MU
+    sem=g.get('semilla',1);e=g.get('musica') or MU.ESTILOS[sem%4];print('música:',e);return MU.hacer(dur,B,e,sem//4,eventos())
+N=round(cor[-1]*FPS);w=wave.open(tmp+'/m.wav','wb');w.setnchannels(2);w.setsampwidth(2);w.setframerate(44100);w.writeframes(musica(N/FPS).tobytes());w.close()
+if '--solo-musica' in sys.argv:  # cambia el sonido de un video ya hecho, sin volver a dibujarlo
+    subprocess.run(['ffmpeg','-y','-loglevel','error','-i',out,'-i',tmp+'/m.wav','-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',tmp+'/v.mp4'],check=True);shutil.move(tmp+'/v.mp4',out);print(out,round(N/FPS,1),'s');sys.exit()
+ff=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',tmp+'/m.wav','-c:v','libx264','-crf',os.environ.get('CRF','25'),'-preset','veryfast','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',tmp+'/v.mp4'],stdin=subprocess.PIPE)
 i=0
 for k in range(N):
     t=k/FPS
