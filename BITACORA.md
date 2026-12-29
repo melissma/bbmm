@@ -16,3 +16,9 @@
 - Agotados (pedido por Miguel Ángel): `ag: 1` en productos.js muestra el producto como Agotado, sin precio y sin botón de compra. Lo tienen 36 productos sin surtidor confirmado (importados, L'Oréal, set de brochas y los 5 calendarios). No quitarlo hasta tener surtidor, costo y notificación sanitaria. Desde hoy, cuando un producto de Magna se agote usa `ag: 1` en vez de `off: 1`, para que se vea como Agotado; un producto con `ag: 1` tampoco va en videos.
 - Secciones "Por encargo" y "Por tono" ocultas hasta tener distribuidor autorizado de importados. La portada usa img/portada.jpg.
 - Publicaciones de la página del 29 de diciembre: 5 (unos 75 créditos). Juntar cambios y no volver a subir hasta el miércoles, salvo error grave.
+
+## 2026-12-29 (3:20 a. m.)
+- Ritmo nuevo pedido por Miguel Ángel: **un video por hora, de 8:00 a. m. a 9:00 p. m. (14 al día)**. Cola de hoy movida (8:00 a 16:00) y calendario lleno hasta el 1 de enero a las 21:00. El 006 se queda el 31 a las 11:00.
+- `fabrica.py` y `render.py` hacen los videos en serie. 35 nuevos (021 a 055).
+- La tienda ahora lee `catalogo.json` de esta rama: los productos se cambian aquí, sin volver a publicar en Netlify. `productos.js` quedó de respaldo.
+- Productos nuevos: entre 5 y 8 cada día, con el mismo análisis de siempre, hasta 300.

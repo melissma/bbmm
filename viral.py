@@ -24,7 +24,7 @@ inter=lambda s,w='SemiBold':ImageFont.truetype(f'/usr/share/fonts/opentype/inter
 VINO,VINO2,ROJO,ROSA,CLARO,LILA=(74,14,34),(122,68,82),(201,16,43),(248,213,211),(252,236,234),(211,200,245)
 FONDOS=[CLARO,LILA,ROSA]
 plata=lambda n:'$'+f'{n:,}'.replace(',','.')
-ruta=lambda f:f'{A}/fotos/{f}.jpg' if f.startswith('f-') else f'{T}/img/{f}.jpg'
+ruta=lambda f:f'{A}/fotos/{f}.jpg' if f.startswith('f-') else f'{A}/img/{f}.jpg' if f.startswith('n-') else f'{T}/img/{f}.jpg'
 def cubre(f,w,h,z=1.12):
     im=Image.open(ruta(f)).convert('RGB');k=max(w/im.width,h/im.height)*z
     return im.resize((round(im.width*k),round(im.height*k)),Image.LANCZOS)
