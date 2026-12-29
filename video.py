@@ -6,7 +6,7 @@ Lee precios y fotos de productos.js (carpeta TIENDA). Suma sola el total."""
 import sys,json,subprocess,os,math,tempfile
 import numpy as np
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
-T=os.environ.get('TIENDA','/home/claude/bbmm');W,H,FPS=1080,1920,30
+T=os.environ.get('TIENDA','/home/claude/arrebol-maquillaje');W,H,FPS=1080,1920,30
 g=json.load(open(sys.argv[1]));out=sys.argv[2]
 P=json.loads(subprocess.check_output(['node','-e','global.window={};require(process.argv[1]);console.log(JSON.stringify(window.PRODUCTOS))',os.path.abspath(T)+'/productos.js']))
 P={p['id']:p for p in P};L=[P[i] for i in g['ids']]
@@ -83,6 +83,7 @@ def cierre():
     a=capa();a.paste(tz,((W-760)//2,430),tz);d=ImageDraw.Draw(a);d.text((W/2-20,430+tz.height/2),'Arrebol',font=lora(150),fill='white',anchor='mm')
     f=lora(82);ls=parte(d,g['cierre'],f,820);y=880
     for l in ls:d.text((W/2,y),l,font=f,fill=VINO,anchor='ma');y+=96
+    d.text((W/2,y+210),g.get('pie','Tienda de Medellín'),font=inter(46,'Medium'),fill=(122,68,82),anchor='ma')
     b=capa();d=ImageDraw.Draw(b);t0='arrebol-maquillaje.netlify.app';f=inter(50,'SemiBold');w=d.textlength(t0,font=f)
     d.rounded_rectangle((W/2-w/2-46,y+60,W/2+w/2+46,y+170),55,fill=VINO);d.text((W/2,y+115),t0,font=f,fill='white',anchor='mm')
     def q(t):
