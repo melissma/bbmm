@@ -5,6 +5,7 @@ Aquí se hacen los videos. No forma parte de la tienda publicada.
 ## Productos (lo lee la tienda en vivo)
 
 - `catalogo.json`: la lista de productos y looks que muestra la tienda. Al subirlo a la rama `taller` la página cambia sola en unos 5 minutos, **sin gastar créditos de Netlify**. Nunca escribir aquí costos, ganancias ni surtidores: es público.
+- `"man":1` en un producto: Miguel Ángel lo cambió a mano. La tarea diaria NO le cambia precio, foto, textos ni agotado; si el precio público del surtidor quedó distinto o la ganancia muy baja, solo lo avisa en el reporte. Si la historia de git muestra un cambio hecho por él sin `man`, también se respeta: se le pone `man:1`, se actualiza la hoja y se rehacen los videos con ese producto.
 - `img/n-*.jpg`: fotos de productos nuevos (640x800, menos de 200 KB, licencia libre). Las `i-*` viejas viven en la tienda. Todas llevan `il: 1`.
 - `node revisar.js /ruta/a/la/tienda`: tiene que decir BIEN antes de subir.
 - `node sincroniza.js /ruta/a/la/tienda`: copia el catálogo a `productos.js` (el respaldo). Solo los domingos: subir la tienda gasta 15 créditos.
