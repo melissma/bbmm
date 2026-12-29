@@ -13,3 +13,6 @@
 - Tarea nueva "Arrebol: llenar cupos de Instagram": corre a las 12:52 y 18:52 y solo llena los cupos libres con videos/calendario.json. No duplicar lo que ella programe.
 - Ritmo nuevo pedido por Miguel Ángel: tres publicaciones por día (12:30, 18:30 y 21:00). Cola y calendario ya movidos; los 20 videos terminan el 4 de enero.
 - Página: legal.html con términos, cambios, datos y reclamos. Falta que él dé nombre del RUT, NIT, dirección de notificaciones y correo: van en TIENDA.legal de productos.js.
+- Agotados (pedido por Miguel Ángel): `ag: 1` en productos.js muestra el producto como Agotado, sin precio y sin botón de compra. Lo tienen 36 productos sin surtidor confirmado (importados, L'Oréal, set de brochas y los 5 calendarios). No quitarlo hasta tener surtidor, costo y notificación sanitaria. Desde hoy, cuando un producto de Magna se agote usa `ag: 1` en vez de `off: 1`, para que se vea como Agotado; un producto con `ag: 1` tampoco va en videos.
+- Secciones "Por encargo" y "Por tono" ocultas hasta tener distribuidor autorizado de importados. La portada usa img/portada.jpg.
+- Publicaciones de la página del 29 de diciembre: 5 (unos 75 créditos). Juntar cambios y no volver a subir hasta el miércoles, salvo error grave.
