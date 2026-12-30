@@ -50,4 +50,4 @@ Artefacto "Panel de Arrebol", slug `54e0018d-b735-4fd1-9241-adb37ace6a6f`: conte
 - Los tonos reales están en `tonos.py`: referencia del fabricante, lista de tonos con su número y nombre de la opción (por ejemplo, Aroma).
 - Cada producto nuevo entra con sus tonos reales y, si la marca la publica, su referencia (`r`). Se sacan de la página de la marca o de una tienda que la venda. Nunca inventar un tono, un número ni una referencia.
 - Faltan por completar: sg-tinta, sg-dazzler, mo-balm, mo-glow, og-gloss, bl-cushion, bl-gloss, lu-rubor, sg-instafill, og-aurum, bl-filter, mo-primer. Mientras tanto dicen "Tono a elegir por WhatsApp" y la clienta lo escribe.
-- No cambiar los títulos `PRODUCTOS`, `DATOS DE ENTREGA` ni los nombres de los datos en el mensaje de la tienda: la pestaña Pedidos del panel los lee.
+- El mensaje de WhatsApp llega listo para reenviarlo al surtidor: productos y datos de entrega, sin precios, pago, saludo ni textos legales. No cambiar el título `ENTREGAR A` ni los nombres de los datos: la pestaña Pedidos del panel los lee y saca de ahí cuánto cobrar.
