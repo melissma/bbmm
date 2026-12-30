@@ -1,1 +1,54 @@
-{"bpm": 112, "semilla": 8031, "escenas": [{"t": "gancho", "foto": "f-polvos", "txt": "Un antojo de menos de $20.000"}, {"t": "producto", "id": "tr-sun", "solo": 1, "b": 6}, {"t": "cierre", "txt": "¿Lo sumas a tu bolsa?"}], "musica": "nocturno"}
+{
+ "bpm": 118,
+ "semilla": 56220,
+ "musica": "bossa",
+ "mesa": "madera_clara",
+ "mesa2": "saten_vino",
+ "escenas": [
+  {
+   "t": "puerta",
+   "txt": "Lo pediste para ti y se siente rico",
+   "b": 5
+  },
+  {
+   "t": "producto",
+   "id": "tr-sun",
+   "b": 5,
+   "solo": 1
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "tr-sun"
+   ],
+   "pasos": [
+    "ficha",
+    "datos",
+    "enviar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "ruta",
+   "b": 5,
+   "ciudades": [
+    "MANIZALES",
+    "CÚCUTA",
+    "MONTERÍA",
+    "TU CIUDAD"
+   ]
+  },
+  {
+   "t": "abre",
+   "txt": "Hoy la sorpresa es para ti",
+   "b": 5
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "¿Lo sumas a tu bolsa?"
+  }
+ ],
+ "campana": 1,
+ "firma": "producto:tr-sun"
+}

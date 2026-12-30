@@ -1,1 +1,61 @@
-{"bpm": 118, "semilla": 7022, "escenas": [{"t": "gancho", "foto": "f-boca", "txt": "¿Amiga secreta? Dos cosas por menos de $40.000"}, {"t": "producto", "id": "at-cejas", "b": 3}, {"t": "producto", "id": "bl-lipoil", "b": 3}, {"t": "total"}, {"t": "cierre", "txt": "¿A quién se lo regalas?"}], "musica": "regueton"}
+{
+ "bpm": 118,
+ "semilla": 49157,
+ "musica": "bossa",
+ "mesa": "madera_clara",
+ "mesa2": "saten_vino",
+ "escenas": [
+  {
+   "t": "gancho",
+   "modo": "celular",
+   "foto": "r-mascara",
+   "txt": "Sorpréndela sin salir de la casa",
+   "b": 4
+  },
+  {
+   "t": "producto",
+   "id": "at-cejas",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "bl-lipoil",
+   "b": 3
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "at-cejas",
+    "bl-lipoil"
+   ],
+   "pasos": [
+    "bolsa",
+    "enviar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "puerta",
+   "txt": "Tu antojo tocó la puerta",
+   "b": 5,
+   "para": "ELLA",
+   "ciudad": "SU CASA"
+  },
+  {
+   "t": "abre",
+   "txt": "El mejor momento: destaparlo",
+   "b": 5,
+   "tarjeta": "Para ti, amiga"
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "¿A quién se lo mandas?"
+  }
+ ],
+ "campana": 1,
+ "firma": "producto:at-cejas,bl-lipoil"
+}

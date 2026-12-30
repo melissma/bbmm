@@ -1,1 +1,57 @@
-{"bpm": 122, "semilla": 40, "escenas": [{"t": "gancho", "foto": "i-labio-brillo", "txt": "Kit de 3 por menos de $75.000"}, {"t": "producto", "id": "rr-lipoil", "b": 3}, {"t": "producto", "id": "tr-magic", "b": 3}, {"t": "producto", "id": "mo-glowrubor", "b": 3}, {"t": "total"}, {"t": "cierre", "txt": "Arma tu bolsa y pide por WhatsApp"}], "musica": "nocturno"}
+{
+ "bpm": 116,
+ "semilla": 285,
+ "musica": "nocturno",
+ "mesa": "marmol",
+ "mesa2": "madera_clara",
+ "escenas": [
+  {
+   "t": "puerta",
+   "txt": "Mira todo lo que cabe en $74.500",
+   "b": 5
+  },
+  {
+   "t": "producto",
+   "id": "rr-lipoil",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "tr-magic",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "mo-glowrubor",
+   "b": 3
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "rr-lipoil",
+    "tr-magic",
+    "mo-glowrubor"
+   ],
+   "pasos": [
+    "datos",
+    "enviar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "abre",
+   "txt": "El mejor momento: destaparlo",
+   "b": 5
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "Entra, escoge y pide"
+  }
+ ],
+ "campana": 1,
+ "firma": "producto:mo-glowrubor,rr-lipoil,tr-magic"
+}

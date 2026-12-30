@@ -10,7 +10,8 @@ C=json.load(open(A+'/catalogo.json',encoding='utf8'))['productos'];P=[p for p in
 de={p['id']:p for p in P};plata=lambda n:'$'+f'{n:,}'.replace(',','.');nom=lambda p:p['n'].split(',')[0];tipo=lambda p:(p['n'].split(',')+[''])[1].strip() or nom(p)
 usados=set();num=0;ganchos=[]
 for f in sorted(glob.glob(A+'/videos/[0-9]*.json')):
-    g=json.load(open(f,encoding='utf8'));num=max(num,int(os.path.basename(f)[:3]))
+    g=json.load(open(f,encoding='utf8'));num=max(num,int(os.path.basename(f)[:3]));ho=os.path.basename(f)[4:-5]
+    if g.get('firma'):usados.add(g['firma']);ganchos.append(g['escenas'][0].get('txt',''));continue
     e=g.get('escenas',[]);ids=sorted({x for s in e for x in ([s['id']] if 'id' in s else s.get('ids',[]))});usados.add(((e[1]['t']+('cuenta' if e[0].get('cuenta') else '')) if len(e)>1 else '')+':'+','.join(ids) if ids else 'x:'+json.dumps(e[1:-1],ensure_ascii=False,sort_keys=True))
     if e and e[0].get('txt'):ganchos.append(e[0]['txt'])
 ult0=[json.load(open(f,encoding='utf8')) for f in sorted(glob.glob(A+'/videos/[0-9]*-marca-*.json'))[-3:]]
@@ -124,6 +125,7 @@ def r_marca():
     if len({tr(p) for p in ps})<3:return None
     t=sum(p['p'] for p in ps);g=di(['3 de {b} por {t}','Empieza con {b} por {t}','{b}: 3 que van juntos','Tu primer pedido de {b} por {t}'],b=b,t=plata(t));return 'real-marca-'+re.sub(r'\W','',b.lower()),guion({'t':'real','tomas':tomas(tr(ps[0]),[3]),'txt':g},*[{'t':'real','tomas':tomas(tr(p),[2,3]),'id':p['id'],'suma':1} for p in ps],{'t':'total'},{'t':'cierre','b':5,'txt':'¿Cuál ya probaste de la marca?'}),f"{g} 💕\n\n{'; '.join(nom(p)+' '+plata(p['p']) for p in ps)}. Los 3 por {plata(t)}, más envío. Pide por WhatsApp desde {WEB}. {ILU}\n\n{TAG('#'+re.sub('[^A-Za-z0-9]','',b),'#Colombia')}"
 TURNO3=[r_cerca,r_kit,r_voto,r_adivina,r_cerca,r_marca,r_adivina]
+sys.path.insert(0,A);import campana;gus=set()  # cada guion se vuelve historia: emoción, precio, la página en el celular y la caja en la puerta
 cal=json.load(open(A+'/videos/calendario.json',encoding='utf8'));Z=D.timezone(D.timedelta(hours=-5))
 if '--desde' in sys.argv:t=D.datetime.fromisoformat(sys.argv[sys.argv.index('--desde')+1]).replace(tzinfo=Z)-D.timedelta(hours=1)
 elif '--real' in sys.argv or '--foto' in sys.argv:t=D.datetime.now(Z)+D.timedelta(hours=6)  # llena primero las horas libres de su tipo, sin dejar huecos
@@ -143,7 +145,7 @@ while len(nuevos)<N and fallos<4000:
         if fallos%60==0:i3+=d3;i+=not d3
         continue
     usados.add(k);i3+=d3;i+=not d3;num+=1;t=ts
-    n=f'{num:03}-'+unicodedata.normalize('NFD',r[0]).encode('ascii','ignore').decode().strip('-');nuevos.append({'cuando':t.isoformat(),'video':n,'texto':r[2],'programado':False})
+    n=f'{num:03}-'+unicodedata.normalize('NFD',r[0]).encode('ascii','ignore').decode().strip('-');q_,tx_=campana.historia(n,r[1],num,gus);q_['campana']=1;q_['firma']=k;r=(r[0],q_,tx_);nuevos.append({'cuando':t.isoformat(),'video':n,'texto':r[2],'programado':False})
     if not probar:json.dump(r[1],open(f'{A}/videos/{n}.json','w',encoding='utf8'),ensure_ascii=False,indent=1)
 if not probar:
     cal=sorted(cal+nuevos,key=lambda c:c['cuando']);json.dump(cal,open(A+'/videos/calendario.json','w',encoding='utf8'),ensure_ascii=False,indent=1)

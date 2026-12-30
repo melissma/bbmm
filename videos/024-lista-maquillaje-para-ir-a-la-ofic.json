@@ -1,1 +1,53 @@
-{"bpm": 126, "semilla": 284, "escenas": [{"t": "gancho", "foto": "i-lapiz-labio", "txt": "Maquillaje para ir a la oficina"}, {"t": "lista", "titulo": "Maquillaje para ir a la oficina", "items": ["Hidratante y base ligera", "Corrector donde haga falta", "Rubor suave", "Pestañina", "Labio nude"]}, {"t": "cierre", "txt": "Guárdalo. ¿Qué le agregas?"}], "musica": "palmas"}
+{
+ "bpm": 122,
+ "semilla": 1990,
+ "musica": "palmas",
+ "mesa": "madera",
+ "mesa2": "saten_rosa",
+ "escenas": [
+  {
+   "t": "gancho",
+   "modo": "revista",
+   "foto": "f-carro",
+   "txt": "Lo que pasa cuando pides en Arrebol",
+   "b": 4
+  },
+  {
+   "t": "lista",
+   "titulo": "Tu pedido, paso a paso",
+   "items": [
+    "Llenas tu bolsa",
+    "Pones tu dirección",
+    "Envías el mensaje",
+    "Te confirmamos todo",
+    "Suena el timbre"
+   ],
+   "b": 3
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "mo-lapiz",
+    "at-cejas"
+   ],
+   "pasos": [
+    "bolsa",
+    "enviar"
+   ],
+   "b": 3,
+   "num": null
+  },
+  {
+   "t": "abre",
+   "txt": "Esa emoción de abrir la caja",
+   "b": 6
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "¿A qué ciudad te lo enviamos?"
+  }
+ ],
+ "campana": 1,
+ "firma": "x:[{\"items\": [\"Hidratante y base ligera\", \"Corrector donde haga falta\", \"Rubor suave\", \"Pestañina\", \"Labio nude\"], \"t\": \"lista\", \"titulo\": \"Maquillaje para ir a la oficina\"}]"
+}

@@ -1,1 +1,42 @@
-{"bpm": 116, "semilla": 8560, "escenas": [{"t": "gancho", "foto": "f-cara", "txt": "Di un precio antes de que se acabe el tiempo"}, {"t": "adivina", "id": "bl-jelly"}, {"t": "cierre", "txt": "Comenta el número que dijiste"}], "musica": "palmas"}
+{
+ "bpm": 112,
+ "semilla": 59925,
+ "musica": "nocturno",
+ "mesa": "marmol",
+ "mesa2": "madera_clara",
+ "escenas": [
+  {
+   "t": "puerta",
+   "txt": "¿Cuánto vale este antojo?",
+   "b": 5
+  },
+  {
+   "t": "adivina",
+   "id": "bl-jelly",
+   "modo": "raspa"
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "bl-jelly"
+   ],
+   "pasos": [
+    "ficha",
+    "enviar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "abre",
+   "txt": "Hoy la sorpresa es para ti",
+   "b": 5
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "Entra, escoge y pide"
+  }
+ ],
+ "campana": 1,
+ "firma": "adivina:bl-jelly"
+}

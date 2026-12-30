@@ -1,1 +1,123 @@
-{"bpm": 122, "semilla": 7819, "escenas": [{"t": "real", "tomas": [["r-coral", [0.5, 0.42, 0.95], [0.5, 0.36, 0.6], 3]], "txt": "Tu kit por menos de $85.000"}, {"t": "real", "tomas": [["r-polvos", [0.42, 0.3, 0.6], [0.36, 0.27, 0.45], 2], ["r-mezcla", [0.75, 0.72, 0.5], [0.62, 0.45, 0.55], 3]], "id": "at-ruborpolvo", "suma": 1}, {"t": "real", "tomas": [["r-labios", [0.6, 0.36, 0.8], [0.64, 0.33, 0.55], 2], ["r-gota", [0.4, 0.35, 0.75], [0.42, 0.37, 0.48], 3]], "id": "ak-serum", "suma": 1}, {"t": "real", "tomas": [["r-brocha", [0.55, 0.4, 0.95], [0.55, 0.36, 0.74], 2], ["r-polvos", [0.42, 0.3, 0.72], [0.38, 0.27, 0.46], 3]], "id": "bl-filter", "suma": 1}, {"t": "total"}, {"t": "cierre", "b": 5, "txt": "Arma tu bolsa y pide por WhatsApp"}], "musica": "nocturno"}
+{
+ "bpm": 108,
+ "semilla": 54739,
+ "musica": "regueton",
+ "mesa": "lino_rosa",
+ "mesa2": "lino",
+ "escenas": [
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-coral",
+     [
+      0.5,
+      0.42,
+      0.95
+     ],
+     [
+      0.5,
+      0.36,
+      0.6
+     ],
+     3
+    ]
+   ],
+   "txt": "Escoge, pide y destapa: $84.000"
+  },
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-mezcla",
+     [
+      0.75,
+      0.72,
+      0.5
+     ],
+     [
+      0.62,
+      0.45,
+      0.55
+     ],
+     3
+    ]
+   ],
+   "id": "at-ruborpolvo",
+   "suma": 1,
+   "sale": 0.1
+  },
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-gota",
+     [
+      0.4,
+      0.35,
+      0.75
+     ],
+     [
+      0.42,
+      0.37,
+      0.48
+     ],
+     3
+    ]
+   ],
+   "id": "ak-serum",
+   "suma": 1,
+   "sale": 0.1
+  },
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-polvos",
+     [
+      0.42,
+      0.3,
+      0.72
+     ],
+     [
+      0.38,
+      0.27,
+      0.46
+     ],
+     3
+    ]
+   ],
+   "id": "bl-filter",
+   "suma": 1,
+   "sale": 0.1
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "at-ruborpolvo",
+    "ak-serum",
+    "bl-filter"
+   ],
+   "pasos": [
+    "bolsa",
+    "enviar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "abre",
+   "txt": "El mejor momento: destaparlo",
+   "b": 6
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "Tu maquillaje, en tu puerta"
+  }
+ ],
+ "campana": 1,
+ "firma": "real:ak-serum,at-ruborpolvo,bl-filter"
+}

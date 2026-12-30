@@ -1,1 +1,58 @@
-{"bpm": 120, "semilla": 8526, "escenas": [{"t": "gancho", "foto": "i-polvo", "txt": "Tu amiga escoge A. ¿Y tú?"}, {"t": "elige", "ids": ["at-bronzer", "bl-pocket"]}, {"t": "elige", "ids": ["bl-corrector", "bl-papeletas"]}, {"t": "elige", "ids": ["rr-barra", "tr-sun"]}, {"t": "cierre", "txt": "Comenta tus tres letras"}], "musica": "nocturno"}
+{
+ "bpm": 106,
+ "semilla": 59688,
+ "musica": "regueton",
+ "mesa": "lino_rosa",
+ "mesa2": "lino",
+ "escenas": [
+  {
+   "t": "gancho",
+   "modo": "revista",
+   "foto": "f-boca",
+   "txt": "¿Cuál pides primero: A o B?",
+   "b": 4
+  },
+  {
+   "t": "elige",
+   "ids": [
+    "at-bronzer",
+    "bl-pocket"
+   ],
+   "b": 5
+  },
+  {
+   "t": "elige",
+   "ids": [
+    "bl-corrector",
+    "bl-papeletas"
+   ],
+   "b": 5
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "at-bronzer",
+    "bl-pocket",
+    "bl-corrector",
+    "bl-papeletas"
+   ],
+   "pasos": [
+    "ficha",
+    "enviar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "puerta",
+   "txt": "Lo pediste tú. Llegó a tu casa",
+   "b": 5
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "Comenta tus letras y arma tu bolsa"
+  }
+ ],
+ "campana": 1,
+ "firma": "elige:at-bronzer,bl-corrector,bl-papeletas,bl-pocket,rr-barra,tr-sun"
+}

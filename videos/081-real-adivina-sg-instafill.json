@@ -1,1 +1,97 @@
-{"bpm": 116, "semilla": 9537, "escenas": [{"t": "real", "tomas": [["r-sombra", [0.52, 0.32, 0.8], [0.55, 0.28, 0.52], 2], ["r-sombra", [0.62, 0.26, 0.52], [0.5, 0.24, 0.45], 2], ["r-sombra", [0.52, 0.32, 0.8], [0.55, 0.28, 0.52], 2], ["r-sombra", [0.62, 0.26, 0.52], [0.5, 0.24, 0.45], 5]], "txt": "¿Más o menos de $30.000?", "id": "sg-instafill", "cuenta": 1}, {"t": "cierre", "b": 5, "txt": "¿Le atinaste? Comenta qué precio pensaste"}], "musica": "palmas"}
+{
+ "bpm": 116,
+ "semilla": 66762,
+ "musica": "bossa",
+ "mesa": "madera_clara",
+ "mesa2": "saten_vino",
+ "escenas": [
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-sombra",
+     [
+      0.52,
+      0.32,
+      0.8
+     ],
+     [
+      0.55,
+      0.28,
+      0.52
+     ],
+     2
+    ],
+    [
+     "r-sombra",
+     [
+      0.62,
+      0.26,
+      0.52
+     ],
+     [
+      0.5,
+      0.24,
+      0.45
+     ],
+     2
+    ],
+    [
+     "r-sombra",
+     [
+      0.52,
+      0.32,
+      0.8
+     ],
+     [
+      0.55,
+      0.28,
+      0.52
+     ],
+     2
+    ],
+    [
+     "r-sombra",
+     [
+      0.62,
+      0.26,
+      0.52
+     ],
+     [
+      0.5,
+      0.24,
+      0.45
+     ],
+     5
+    ]
+   ],
+   "txt": "¿Más barato de lo que crees?",
+   "id": "sg-instafill",
+   "cuenta": 1,
+   "modo": "normal"
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "sg-instafill"
+   ],
+   "pasos": [
+    "ficha",
+    "enviar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "puerta",
+   "txt": "Tu antojo tocó la puerta",
+   "b": 6
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "¿Lo sumas a tu bolsa?"
+  }
+ ],
+ "campana": 1,
+ "firma": "cierrecuenta:sg-instafill"
+}

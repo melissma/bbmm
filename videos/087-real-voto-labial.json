@@ -1,1 +1,119 @@
-{"bpm": 116, "semilla": 9745, "escenas": [{"t": "real", "tomas": [["r-labial", [0.5, 0.36, 0.95], [0.5, 0.27, 0.62], 3]], "txt": "Si solo pudieras llevar uno"}, {"t": "real", "tomas": [["r-labial", [0.5, 0.36, 0.95], [0.5, 0.27, 0.62], 4]], "num": "1", "nom": "Labial", "sale": 0.04}, {"t": "real", "tomas": [["r-mascara", [0.55, 0.42, 0.9], [0.52, 0.42, 0.58], 4]], "num": "2", "nom": "Pestañina", "sale": 0.04}, {"t": "real", "tomas": [["r-polvos", [0.33, 0.55, 0.62], [0.3, 0.6, 0.46], 4]], "num": "3", "nom": "Sombra", "sale": 0.04}, {"t": "cierre", "b": 5, "txt": "Comenta 1, 2 o 3"}], "musica": "funk"}
+{
+ "bpm": 104,
+ "semilla": 68216,
+ "musica": "guitarra",
+ "mesa": "saten_vino",
+ "mesa2": "lino_rosa",
+ "escenas": [
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-labial",
+     [
+      0.5,
+      0.36,
+      0.95
+     ],
+     [
+      0.5,
+      0.27,
+      0.62
+     ],
+     3
+    ]
+   ],
+   "txt": "¿Cuál metes primero en la bolsa?"
+  },
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-labial",
+     [
+      0.5,
+      0.36,
+      0.95
+     ],
+     [
+      0.5,
+      0.27,
+      0.62
+     ],
+     3
+    ]
+   ],
+   "num": "1",
+   "nom": "Labial",
+   "sale": 0.04
+  },
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-mascara",
+     [
+      0.55,
+      0.42,
+      0.9
+     ],
+     [
+      0.52,
+      0.42,
+      0.58
+     ],
+     3
+    ]
+   ],
+   "num": "2",
+   "nom": "Pestañina",
+   "sale": 0.04
+  },
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-polvos",
+     [
+      0.33,
+      0.55,
+      0.62
+     ],
+     [
+      0.3,
+      0.6,
+      0.46
+     ],
+     3
+    ]
+   ],
+   "num": "3",
+   "nom": "Sombra",
+   "sale": 0.04
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "rr-cherry",
+    "mo-glowrubor"
+   ],
+   "pasos": [
+    "portada"
+   ],
+   "b": 4,
+   "num": null
+  },
+  {
+   "t": "puerta",
+   "txt": "Ding, dong. Es para ti",
+   "b": 6
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "Comenta 1, 2 o 3"
+  }
+ ],
+ "campana": 1,
+ "firma": "x:[{\"nom\": \"Labial\", \"num\": \"1\", \"sale\": 0.04, \"t\": \"real\", \"tomas\": [[\"r-labial\", [0.5, 0.36, 0.95], [0.5, 0.27, 0.62], 4]]}, {\"nom\": \"Pestañina\", \"num\": \"2\", \"sale\": 0.04, \"t\": \"real\", \"tomas\": [[\"r-mascara\", [0.55, 0.42, 0.9], [0.52, 0.42, 0.58], 4]]}, {\"nom\": \"Sombra\", \"num\": \"3\", \"sale\": 0.04, \"t\": \"real\", \"tomas\": [[\"r-polvos\", [0.33, 0.55, 0.62], [0.3, 0.6, 0.46], 4]]}]"
+}

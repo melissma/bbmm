@@ -1,1 +1,52 @@
-{"bpm": 120, "semilla": 19, "escenas": [{"t": "gancho", "foto": "i-labio-brillo", "txt": "Haz que el labial te dure más"}, {"t": "lista", "titulo": "Para que el labial dure más", "items": ["Hidrata y retira el exceso", "Delinea y rellena con lápiz", "Aplica la primera capa", "Presiona con una servilleta", "Aplica la segunda capa", "Sella con polvo sobre la servilleta"]}, {"t": "cierre", "txt": "Guárdalo para la próxima fiesta"}], "musica": "funk"}
+{
+ "bpm": 106,
+ "semilla": 139,
+ "musica": "regueton",
+ "mesa": "lino_rosa",
+ "mesa2": "lino",
+ "escenas": [
+  {
+   "t": "emocion",
+   "foto": "f-ojo",
+   "txt": "5 razones para pedir desde la casa",
+   "b": 4
+  },
+  {
+   "t": "lista",
+   "titulo": "Lo que no tienes que hacer",
+   "items": [
+    "Salir de la casa",
+    "Hacer filas",
+    "Cargar bolsas",
+    "Adivinar tu tono",
+    "Pagar sin confirmar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "at-daphne",
+    "rr-blush"
+   ],
+   "pasos": [
+    "bolsa",
+    "enviar"
+   ],
+   "b": 3,
+   "num": null
+  },
+  {
+   "t": "puerta",
+   "txt": "Lo pediste tú. Llegó a tu casa",
+   "b": 6
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "Tu maquillaje, en tu puerta"
+  }
+ ],
+ "campana": 1,
+ "firma": "x:[{\"items\": [\"Hidrata y retira el exceso\", \"Delinea y rellena con lápiz\", \"Aplica la primera capa\", \"Presiona con una servilleta\", \"Aplica la segunda capa\", \"Sella con polvo sobre la servilleta\"], \"t\": \"lista\", \"titulo\": \"Para que el labial dure más\"}]"
+}

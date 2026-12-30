@@ -1,1 +1,59 @@
-{"bpm": 126, "semilla": 7582, "escenas": [{"t": "gancho", "foto": "f-polvos", "txt": "Con $100.000 te alcanza para esto"}, {"t": "producto", "id": "at-lipoil", "b": 3}, {"t": "producto", "id": "at-plumon", "b": 3}, {"t": "producto", "id": "ak-base", "b": 3}, {"t": "total"}, {"t": "cierre", "txt": "Arma tu bolsa y pide por WhatsApp"}], "musica": "regueton"}
+{
+ "bpm": 124,
+ "semilla": 53081,
+ "musica": "funk",
+ "mesa": "saten_rosa",
+ "mesa2": "marmol",
+ "escenas": [
+  {
+   "t": "gancho",
+   "modo": "celular",
+   "foto": "r-mascara",
+   "txt": "Mira todo lo que cabe en $98.200",
+   "b": 4
+  },
+  {
+   "t": "producto",
+   "id": "at-lipoil",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "at-plumon",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "ak-base",
+   "b": 3
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "at-lipoil",
+    "at-plumon",
+    "ak-base"
+   ],
+   "pasos": [
+    "bolsa",
+    "enviar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "puerta",
+   "txt": "Corre, que tocaron",
+   "b": 5
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "¿Qué quieres que te llegue?"
+  }
+ ],
+ "campana": 1,
+ "firma": "producto:ak-base,at-lipoil,at-plumon"
+}

@@ -1,7 +1,9 @@
 {
- "bpm": 122,
- "semilla": 8218,
- "musica": "palmas",
+ "bpm": 106,
+ "semilla": 57530,
+ "musica": "cumbia",
+ "mesa": "lino",
+ "mesa2": "madera",
  "escenas": [
   {
    "t": "real",
@@ -35,7 +37,7 @@
      3
     ]
    ],
-   "txt": "Así se ve de cerca"
+   "txt": "Esta textura quiere vivir en tu tocador"
   },
   {
    "t": "real",
@@ -59,9 +61,32 @@
    "sale": 0.08
   },
   {
+   "t": "tienda",
+   "ids": [
+    "bl-glowpop"
+   ],
+   "pasos": [
+    "ficha",
+    "enviar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "puerta",
+   "txt": "Abre: llegó lo tuyo",
+   "b": 5
+  },
+  {
+   "t": "abre",
+   "txt": "Y por fin es tuyo",
+   "b": 5
+  },
+  {
    "t": "cierre",
    "b": 5,
-   "txt": "¿Lo sumas a tu bolsa?"
+   "txt": "Arma tu bolsa y pide por WhatsApp"
   }
- ]
+ ],
+ "campana": 1,
+ "firma": "real:bl-glowpop"
 }

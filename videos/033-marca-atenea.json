@@ -1,1 +1,59 @@
-{"bpm": 116, "semilla": 2448, "escenas": [{"t": "gancho", "foto": "f-rosado", "txt": "Combo Atenea por $80.750"}, {"t": "producto", "id": "at-lipoil", "b": 3}, {"t": "producto", "id": "at-lapiz", "b": 3}, {"t": "producto", "id": "at-polvo", "b": 3}, {"t": "total"}, {"t": "cierre", "txt": "¿Cuál ya probaste de la marca?"}], "musica": "palmas"}
+{
+ "bpm": 108,
+ "semilla": 17142,
+ "musica": "regueton",
+ "mesa": "lino_rosa",
+ "mesa2": "lino",
+ "escenas": [
+  {
+   "t": "gancho",
+   "modo": "celular",
+   "foto": "f-liner",
+   "txt": "Atenea en la puerta de tu casa",
+   "b": 4
+  },
+  {
+   "t": "producto",
+   "id": "at-lipoil",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "at-lapiz",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "at-polvo",
+   "b": 3
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "at-lipoil",
+    "at-lapiz",
+    "at-polvo"
+   ],
+   "pasos": [
+    "datos",
+    "enviar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "puerta",
+   "txt": "Lo pediste tú. Llegó a tu casa",
+   "b": 5
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "Tu maquillaje, en tu puerta"
+  }
+ ],
+ "campana": 1,
+ "firma": "producto:at-lapiz,at-lipoil,at-polvo"
+}

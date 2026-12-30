@@ -1,1 +1,87 @@
-{"bpm": 122, "semilla": 4423, "escenas": [{"t": "real", "tomas": [["r-mezcla", [0.6, 0.42, 0.6], [0.66, 0.42, 0.45], 2], ["r-polvos", [0.42, 0.3, 0.6], [0.36, 0.27, 0.45], 3]], "txt": "Textura primero, precio después"}, {"t": "real", "tomas": [["r-coral", [0.45, 0.3, 0.6], [0.55, 0.34, 0.48], 4]], "id": "at-ruborpolvo", "sale": 0.08}, {"t": "cierre", "b": 5, "txt": "Pídelo por WhatsApp desde la página"}], "musica": "regueton"}
+{
+ "bpm": 106,
+ "semilla": 30965,
+ "musica": "cumbia",
+ "mesa": "lino",
+ "mesa2": "madera",
+ "escenas": [
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-mezcla",
+     [
+      0.6,
+      0.42,
+      0.6
+     ],
+     [
+      0.66,
+      0.42,
+      0.45
+     ],
+     2
+    ],
+    [
+     "r-polvos",
+     [
+      0.42,
+      0.3,
+      0.6
+     ],
+     [
+      0.36,
+      0.27,
+      0.45
+     ],
+     3
+    ]
+   ],
+   "txt": "Casi lo puedes tocar"
+  },
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-coral",
+     [
+      0.45,
+      0.3,
+      0.6
+     ],
+     [
+      0.55,
+      0.34,
+      0.48
+     ],
+     4
+    ]
+   ],
+   "id": "at-ruborpolvo",
+   "sale": 0.08
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "at-ruborpolvo"
+   ],
+   "pasos": [
+    "ficha",
+    "enviar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "puerta",
+   "txt": "Abre: llegó lo tuyo",
+   "b": 6
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "Arma tu bolsa y pide por WhatsApp"
+  }
+ ],
+ "campana": 1,
+ "firma": "real:at-ruborpolvo"
+}

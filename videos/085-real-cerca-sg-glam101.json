@@ -1,1 +1,92 @@
-{"bpm": 118, "semilla": 1938, "escenas": [{"t": "real", "tomas": [["r-rojo", [0.45, 0.28, 0.9], [0.55, 0.62, 0.62], 2], ["r-mezcla", [0.3, 0.5, 0.55], [0.45, 0.72, 0.55], 3]], "txt": "Para verlo dos veces"}, {"t": "real", "tomas": [["r-trazos", [0.5, 0.62, 0.62], [0.56, 0.58, 0.45], 4]], "id": "sg-glam101", "sale": 0.08}, {"t": "cierre", "b": 5, "txt": "Pídelo por WhatsApp desde la página"}], "musica": "funk"}
+{
+ "bpm": 110,
+ "semilla": 13570,
+ "musica": "cumbia",
+ "mesa": "lino",
+ "mesa2": "madera",
+ "escenas": [
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-rojo",
+     [
+      0.45,
+      0.28,
+      0.9
+     ],
+     [
+      0.55,
+      0.62,
+      0.62
+     ],
+     2
+    ],
+    [
+     "r-mezcla",
+     [
+      0.3,
+      0.5,
+      0.55
+     ],
+     [
+      0.45,
+      0.72,
+      0.55
+     ],
+     3
+    ]
+   ],
+   "txt": "Así de cerca lo vas a tener"
+  },
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-trazos",
+     [
+      0.5,
+      0.62,
+      0.62
+     ],
+     [
+      0.56,
+      0.58,
+      0.45
+     ],
+     4
+    ]
+   ],
+   "id": "sg-glam101",
+   "sale": 0.08
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "sg-glam101"
+   ],
+   "pasos": [
+    "ficha",
+    "enviar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "puerta",
+   "txt": "Abre: llegó lo tuyo",
+   "b": 5
+  },
+  {
+   "t": "abre",
+   "txt": "Esa emoción de abrir la caja",
+   "b": 5
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "Arma tu bolsa y pide por WhatsApp"
+  }
+ ],
+ "campana": 1,
+ "firma": "real:sg-glam101"
+}

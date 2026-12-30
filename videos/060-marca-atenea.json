@@ -1,1 +1,59 @@
-{"bpm": 112, "semilla": 431, "escenas": [{"t": "gancho", "foto": "f-cara", "txt": "Para arrancar con Atenea"}, {"t": "producto", "id": "at-polvo", "b": 3}, {"t": "producto", "id": "at-pestana", "b": 3}, {"t": "producto", "id": "at-ruborpolvo", "b": 3}, {"t": "total"}, {"t": "cierre", "txt": "¿Cuál ya probaste de la marca?"}], "musica": "funk"}
+{
+ "bpm": 116,
+ "semilla": 3020,
+ "musica": "bossa",
+ "mesa": "madera_clara",
+ "mesa2": "saten_vino",
+ "escenas": [
+  {
+   "t": "gancho",
+   "modo": "celular",
+   "foto": "f-ojo",
+   "txt": "Un paquete Atenea por $69.850",
+   "b": 4
+  },
+  {
+   "t": "producto",
+   "id": "at-polvo",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "at-pestana",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "at-ruborpolvo",
+   "b": 3
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "at-polvo",
+    "at-pestana",
+    "at-ruborpolvo"
+   ],
+   "pasos": [
+    "datos",
+    "enviar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "puerta",
+   "txt": "Tu antojo tocó la puerta",
+   "b": 5
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "¿Lo sumas a tu bolsa?"
+  }
+ ],
+ "campana": 1,
+ "firma": "producto:at-pestana,at-polvo,at-ruborpolvo"
+}

@@ -1,1 +1,69 @@
-{"gancho":"¿Qué meterías en tu cosmetiquera con $100.000?","foto_gancho":"i-mascara-uso","ids":["sg-tinta","bl-corrector","bl-rizador","rr-tropico","tr-sun"],"cierre":"Cuéntanos cuál quieres y arma tu bolsa","semilla":3}
+{
+ "bpm": 108,
+ "semilla": 22,
+ "musica": "guitarra",
+ "mesa": "saten_vino",
+ "mesa2": "lino_rosa",
+ "escenas": [
+  {
+   "t": "gancho",
+   "modo": "revista",
+   "foto": "f-borla",
+   "txt": "Tu bolsa lista por $96.850",
+   "b": 4
+  },
+  {
+   "t": "producto",
+   "id": "sg-tinta",
+   "b": 2.5
+  },
+  {
+   "t": "producto",
+   "id": "bl-corrector",
+   "b": 2.5
+  },
+  {
+   "t": "producto",
+   "id": "bl-rizador",
+   "b": 2.5
+  },
+  {
+   "t": "producto",
+   "id": "rr-tropico",
+   "b": 2.5
+  },
+  {
+   "t": "producto",
+   "id": "tr-sun",
+   "b": 2.5
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "sg-tinta",
+    "bl-corrector",
+    "bl-rizador",
+    "rr-tropico"
+   ],
+   "pasos": [
+    "datos",
+    "enviar"
+   ],
+   "b": 2.5
+  },
+  {
+   "t": "puerta",
+   "txt": "Ding, dong. Es para ti",
+   "b": 5
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "Pídelo hoy desde tu celular"
+  }
+ ],
+ "campana": 1
+}

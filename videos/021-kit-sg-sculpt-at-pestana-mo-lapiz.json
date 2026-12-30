@@ -1,1 +1,59 @@
-{"bpm": 122, "semilla": 841, "escenas": [{"t": "gancho", "foto": "f-liner", "txt": "Kit de 3 por menos de $65.000"}, {"t": "producto", "id": "sg-sculpt", "b": 3}, {"t": "producto", "id": "at-pestana", "b": 3}, {"t": "producto", "id": "mo-lapiz", "b": 3}, {"t": "total"}, {"t": "cierre", "txt": "¿Qué le cambiarías al kit?"}], "musica": "regueton"}
+{
+ "bpm": 118,
+ "semilla": 5890,
+ "musica": "bossa",
+ "mesa": "madera_clara",
+ "mesa2": "saten_vino",
+ "escenas": [
+  {
+   "t": "gancho",
+   "modo": "celular",
+   "foto": "f-liner",
+   "txt": "Que te llegue todo junto por $64.600",
+   "b": 4
+  },
+  {
+   "t": "producto",
+   "id": "sg-sculpt",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "at-pestana",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "mo-lapiz",
+   "b": 3
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "sg-sculpt",
+    "at-pestana",
+    "mo-lapiz"
+   ],
+   "pasos": [
+    "datos",
+    "enviar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "puerta",
+   "txt": "Tu antojo tocó la puerta",
+   "b": 5
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "¿Lo sumas a tu bolsa?"
+  }
+ ],
+ "campana": 1,
+ "firma": "producto:at-pestana,mo-lapiz,sg-sculpt"
+}

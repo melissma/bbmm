@@ -1,1 +1,61 @@
-{"bpm": 120, "semilla": 679, "escenas": [{"t": "gancho", "foto": "f-artista", "txt": "Para la amiga que ama maquillarse"}, {"t": "producto", "id": "ak-serum", "b": 3}, {"t": "producto", "id": "at-rubor", "b": 3}, {"t": "total"}, {"t": "cierre", "txt": "¿A quién se lo regalas?"}], "musica": "palmas"}
+{
+ "bpm": 116,
+ "semilla": 4758,
+ "musica": "nocturno",
+ "mesa": "marmol",
+ "mesa2": "madera_clara",
+ "escenas": [
+  {
+   "t": "gancho",
+   "modo": "revista",
+   "foto": "r-labios",
+   "txt": "Un regalo que llega hasta su puerta",
+   "b": 4
+  },
+  {
+   "t": "producto",
+   "id": "ak-serum",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "at-rubor",
+   "b": 3
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "ak-serum",
+    "at-rubor"
+   ],
+   "pasos": [
+    "bolsa",
+    "enviar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "puerta",
+   "txt": "Y un día suena el timbre",
+   "b": 5,
+   "para": "ELLA",
+   "ciudad": "SU CASA"
+  },
+  {
+   "t": "abre",
+   "txt": "Hoy la sorpresa es para ti",
+   "b": 5,
+   "tarjeta": "Para ti, amiga"
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "¿A quién se lo mandas?"
+  }
+ ],
+ "campana": 1,
+ "firma": "producto:ak-serum,at-rubor"
+}

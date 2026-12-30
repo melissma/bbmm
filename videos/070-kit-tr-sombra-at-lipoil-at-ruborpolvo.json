@@ -1,1 +1,57 @@
-{"bpm": 120, "semilla": 6336, "escenas": [{"t": "gancho", "foto": "f-artista", "txt": "Tu cosmetiquera por menos de $80.000"}, {"t": "producto", "id": "tr-sombra", "b": 3}, {"t": "producto", "id": "at-lipoil", "b": 3}, {"t": "producto", "id": "at-ruborpolvo", "b": 3}, {"t": "total"}, {"t": "cierre", "txt": "Arma tu bolsa y pide por WhatsApp"}], "musica": "palmas"}
+{
+ "bpm": 112,
+ "semilla": 44357,
+ "musica": "nocturno",
+ "mesa": "marmol",
+ "mesa2": "madera_clara",
+ "escenas": [
+  {
+   "t": "puerta",
+   "txt": "Sin filas, sin trancón, sin salir",
+   "b": 5
+  },
+  {
+   "t": "producto",
+   "id": "tr-sombra",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "at-lipoil",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "at-ruborpolvo",
+   "b": 3
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "tr-sombra",
+    "at-lipoil",
+    "at-ruborpolvo"
+   ],
+   "pasos": [
+    "bolsa",
+    "enviar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "abre",
+   "txt": "Respira. Ábrelo despacio",
+   "b": 5
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "Entra, escoge y pide"
+  }
+ ],
+ "campana": 1,
+ "firma": "producto:at-lipoil,at-ruborpolvo,tr-sombra"
+}

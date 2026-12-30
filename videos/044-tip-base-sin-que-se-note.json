@@ -1,1 +1,51 @@
-{"bpm": 124, "semilla": 7276, "escenas": [{"t": "gancho", "foto": "f-cara", "txt": "Base sin que se note"}, {"t": "tip", "foto": "f-cara", "n": "1", "txt": "Prepara la piel", "sub": "Hidratante y unos minutos de espera.", "b": 4}, {"t": "tip", "foto": "i-base", "n": "2", "txt": "Del centro hacia afuera", "sub": "Pon menos producto en los bordes.", "b": 4}, {"t": "tip", "foto": "f-rosado", "n": "3", "txt": "Revisa el cuello", "sub": "Que no se marque la línea.", "b": 4}, {"t": "cierre", "txt": "Guárdalo para la próxima vez"}], "musica": "funk"}
+{
+ "bpm": 108,
+ "semilla": 50933,
+ "musica": "guitarra",
+ "mesa": "saten_vino",
+ "mesa2": "lino_rosa",
+ "escenas": [
+  {
+   "t": "gancho",
+   "modo": "celular",
+   "foto": "f-rizos",
+   "txt": "De la pantalla a tu puerta",
+   "b": 4
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "mo-glowrubor",
+    "bl-corrector"
+   ],
+   "pasos": [
+    "portada",
+    "probador",
+    "ficha",
+    "datos",
+    "enviar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "chat",
+   "ids": [
+    "mo-glowrubor",
+    "bl-corrector"
+   ],
+   "b": 5
+  },
+  {
+   "t": "puerta",
+   "txt": "Ding, dong. Es para ti",
+   "b": 5
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "Pídelo hoy desde tu celular"
+  }
+ ],
+ "campana": 1,
+ "firma": "x:[{\"b\": 4, \"foto\": \"f-cara\", \"n\": \"1\", \"sub\": \"Hidratante y unos minutos de espera.\", \"t\": \"tip\", \"txt\": \"Prepara la piel\"}, {\"b\": 4, \"foto\": \"i-base\", \"n\": \"2\", \"sub\": \"Pon menos producto en los bordes.\", \"t\": \"tip\", \"txt\": \"Del centro hacia afuera\"}, {\"b\": 4, \"foto\": \"f-rosado\", \"n\": \"3\", \"sub\": \"Que no se marque la línea.\", \"t\": \"tip\", \"txt\": \"Revisa el cuello\"}]"
+}

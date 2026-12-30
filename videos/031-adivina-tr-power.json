@@ -1,1 +1,43 @@
-{"bpm": 112, "semilla": 2620, "escenas": [{"t": "gancho", "foto": "i-lapiz-labio", "txt": "Tienes 3 segundos: ¿cuánto vale?"}, {"t": "adivina", "id": "tr-power"}, {"t": "cierre", "txt": "¿Le atinaste? Comenta qué precio pensaste"}], "musica": "regueton"}
+{
+ "bpm": 120,
+ "semilla": 18342,
+ "musica": "palmas",
+ "mesa": "madera",
+ "mesa2": "saten_rosa",
+ "escenas": [
+  {
+   "t": "emocion",
+   "foto": "f-ojo",
+   "txt": "Un antojo, un precio: ¿cuál?",
+   "b": 4
+  },
+  {
+   "t": "adivina",
+   "id": "tr-power",
+   "modo": "raspa"
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "tr-power"
+   ],
+   "pasos": [
+    "ficha",
+    "enviar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "puerta",
+   "txt": "Suena el timbre. Ya sabes qué es",
+   "b": 6
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "¿A qué ciudad te lo enviamos?"
+  }
+ ],
+ "campana": 1,
+ "firma": "adivina:tr-power"
+}

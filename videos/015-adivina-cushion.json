@@ -1,1 +1,44 @@
-{"bpm": 120, "semilla": 14, "escenas": [{"t": "gancho", "foto": "f-borla", "txt": "¿Cuánto vale esta base en estuche?"}, {"t": "adivina", "id": "bl-cushion"}, {"t": "cierre", "txt": "¿Le atinaste? Comenta qué precio pensaste"}], "musica": "nocturno"}
+{
+ "bpm": 122,
+ "semilla": 105,
+ "musica": "funk",
+ "mesa": "saten_rosa",
+ "mesa2": "marmol",
+ "escenas": [
+  {
+   "t": "gancho",
+   "modo": "revista",
+   "foto": "f-boca",
+   "txt": "¿Cuánto vale consentirte así?",
+   "b": 4
+  },
+  {
+   "t": "adivina",
+   "id": "bl-cushion",
+   "modo": "raspa"
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "bl-cushion"
+   ],
+   "pasos": [
+    "ficha",
+    "enviar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "puerta",
+   "txt": "Corre, que tocaron",
+   "b": 6
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "¿Qué quieres que te llegue?"
+  }
+ ],
+ "campana": 1,
+ "firma": "adivina:bl-cushion"
+}

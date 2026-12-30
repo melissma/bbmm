@@ -1,1 +1,128 @@
-{"bpm": 118, "semilla": 4659, "escenas": [{"t": "real", "tomas": [["r-mezcla", [0.6, 0.42, 0.6], [0.66, 0.42, 0.45], 3]], "txt": "Con $100.000 armas esto"}, {"t": "real", "tomas": [["r-polvos", [0.42, 0.3, 0.6], [0.36, 0.27, 0.45], 2], ["r-coral", [0.5, 0.42, 0.95], [0.5, 0.36, 0.6], 3]], "id": "mo-glowrubor", "suma": 1}, {"t": "real", "tomas": [["r-sombra", [0.62, 0.26, 0.52], [0.5, 0.24, 0.45], 2], ["r-sombra", [0.52, 0.32, 0.8], [0.55, 0.28, 0.52], 3]], "id": "sg-instafill", "suma": 1}, {"t": "real", "tomas": [["r-brocha", [0.55, 0.4, 0.95], [0.55, 0.36, 0.74], 2], ["r-mezcla", [0.6, 0.42, 0.62], [0.62, 0.44, 0.44], 3]], "id": "bl-filter", "suma": 1}, {"t": "total"}, {"t": "cierre", "b": 5, "txt": "¿Qué le cambiarías al kit?"}], "musica": "palmas"}
+{
+ "bpm": 112,
+ "semilla": 32619,
+ "musica": "regueton",
+ "mesa": "lino_rosa",
+ "mesa2": "lino",
+ "escenas": [
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-mezcla",
+     [
+      0.6,
+      0.42,
+      0.6
+     ],
+     [
+      0.66,
+      0.42,
+      0.45
+     ],
+     3
+    ]
+   ],
+   "txt": "Un paquete para ti por $98.500"
+  },
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-coral",
+     [
+      0.5,
+      0.42,
+      0.95
+     ],
+     [
+      0.5,
+      0.36,
+      0.6
+     ],
+     3
+    ]
+   ],
+   "id": "mo-glowrubor",
+   "suma": 1,
+   "sale": 0.1
+  },
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-sombra",
+     [
+      0.52,
+      0.32,
+      0.8
+     ],
+     [
+      0.55,
+      0.28,
+      0.52
+     ],
+     3
+    ]
+   ],
+   "id": "sg-instafill",
+   "suma": 1,
+   "sale": 0.1
+  },
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-mezcla",
+     [
+      0.6,
+      0.42,
+      0.62
+     ],
+     [
+      0.62,
+      0.44,
+      0.44
+     ],
+     3
+    ]
+   ],
+   "id": "bl-filter",
+   "suma": 1,
+   "sale": 0.1
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "mo-glowrubor",
+    "sg-instafill",
+    "bl-filter"
+   ],
+   "pasos": [
+    "bolsa",
+    "enviar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "ruta",
+   "b": 5,
+   "ciudades": [
+    "CARTAGENA",
+    "BUCARAMANGA",
+    "NEIVA",
+    "TU CIUDAD"
+   ]
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "Tu maquillaje, en tu puerta"
+  }
+ ],
+ "campana": 1,
+ "firma": "real:bl-filter,mo-glowrubor,sg-instafill"
+}

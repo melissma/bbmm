@@ -1,1 +1,49 @@
-{"bpm": 112, "semilla": 9666, "escenas": [{"t": "gancho", "foto": "f-rosado", "txt": "¿Cuánto crees que vale?"}, {"t": "adivina", "id": "at-gloss"}, {"t": "cierre", "txt": "¿Más caro o más barato de lo que creías?"}], "musica": "nocturno"}
+{
+ "bpm": 126,
+ "semilla": 67669,
+ "musica": "funk",
+ "mesa": "saten_rosa",
+ "mesa2": "marmol",
+ "escenas": [
+  {
+   "t": "gancho",
+   "modo": "revista",
+   "foto": "f-borla",
+   "txt": "Piensa un número. ¿Listo?",
+   "b": 4
+  },
+  {
+   "t": "adivina",
+   "id": "at-gloss",
+   "modo": "raspa"
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "at-gloss"
+   ],
+   "pasos": [
+    "ficha",
+    "enviar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "ruta",
+   "b": 5,
+   "ciudades": [
+    "MANIZALES",
+    "CÚCUTA",
+    "MONTERÍA",
+    "TU CIUDAD"
+   ]
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "¿Qué quieres que te llegue?"
+  }
+ ],
+ "campana": 1,
+ "firma": "adivina:at-gloss"
+}

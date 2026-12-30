@@ -13,6 +13,16 @@ Aquí se hacen los videos. No forma parte de la tienda publicada.
 
 ## Videos (uno por hora, de 8:00 a. m. a 9:00 p. m.)
 
+**CAMPAÑA DE LA TIENDA (30 de diciembre, pedida por Miguel Ángel; manda sobre lo demás de esta sección):** toda la publicidad va enfocada en la tienda, en lo fácil que es comprar y en la emoción de que llegue a la casa. Nada de diapositivas con fondo de color plano: todo tiene que parecer grabado.
+
+- `campana.py`: vuelve historia cada guion (emoción, producto con precio, la página real en el celular, timbre, caja, cierre) y escribe el texto. `fabrica.py` ya lo usa solo. Para sumar frases, agregarlas en `G`, `PUERTA`, `ABRE` y `CIERRE`.
+- `historia.py`: planos de la compra: `tienda`, `chat`, `ruta`, `puerta`, `abre`, `emocion`. `mesa.py`: fotos impresas, etiquetas de cartón, recibo, labial que se pinta, telas y maderas con luz de ventana.
+- `captura.js`: graba la página REAL con los productos de cada video (necesita la carpeta de la tienda; datos de entrega de ejemplo).
+- `musica.py`: siete estilos tocados con instrumentos grabados del banco TimGM6mb del computador, y sonidos de objetos (timbre, puerta, cinta, cartón, papel, teclas, labial). Volumen parejo a -14 LUFS.
+- Solo se promete lo que la página cumple: foto real y existencias por WhatsApp, valor del envío antes de pagar, pago por Nequi, respuesta si llega dañado. NUNCA días de entrega, envío gratis, descuentos ni opiniones de clientas inventadas. El empaque es ilustrativo y lleva la etiqueta.
+- Un video tarda cerca de 2 minutos; dos a la vez. Para revisar: `python3 viral.py videos/NNN.json x --cuadros /tmp/c` deja una tira en `/tmp/c/tira.jpg`; `--en 2:.5` saca un cuadro a tamaño real.
+- Si Miguel Ángel manda videos suyos (manos abriendo una caja, empacando un pedido, el timbre), usarlos primero: es lo único más real que esto.
+
 **Intercalados, pedido por Miguel Ángel: hora impar = textura real (`-real-` en el nombre), hora par = los de siempre.** Los de 3D dibujado los rechazó por poco realistas (29 de diciembre): no volver a hacerlos.
 
 - `real.py`: cámara de comercial sobre fotos macro reales (`fotos/r-*.jpg`): acercamiento, enfoque, profundidad y luz que recorre la textura. La escena en el guion se llama `real`. Además el brillo titila, flota polvo fino en las fotos de `POLVO` y en `r-brocha` el polvo vuela mientras la brocha queda quieta. Con una foto nueva de polvo, agregarla a `POLVO` con su color (azul, verde, rojo).

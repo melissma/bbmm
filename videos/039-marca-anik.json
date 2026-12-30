@@ -1,1 +1,58 @@
-{"bpm": 122, "semilla": 1454, "escenas": [{"t": "gancho", "foto": "f-boca", "txt": "Combo Ani-K por $86.250"}, {"t": "producto", "id": "ak-base", "b": 3}, {"t": "producto", "id": "ak-serum", "b": 3}, {"t": "producto", "id": "ak-gloss", "b": 3}, {"t": "total"}, {"t": "cierre", "txt": "¿Cuál ya probaste de la marca?"}], "musica": "regueton"}
+{
+ "bpm": 116,
+ "semilla": 10181,
+ "musica": "bossa",
+ "mesa": "madera_clara",
+ "mesa2": "saten_vino",
+ "escenas": [
+  {
+   "t": "emocion",
+   "foto": "f-cara",
+   "txt": "Pide Ani-K sin salir de la casa",
+   "b": 4
+  },
+  {
+   "t": "producto",
+   "id": "ak-base",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "ak-serum",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "ak-gloss",
+   "b": 3
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "ak-base",
+    "ak-serum",
+    "ak-gloss"
+   ],
+   "pasos": [
+    "bolsa",
+    "enviar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "puerta",
+   "txt": "Tu antojo tocó la puerta",
+   "b": 5
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "¿Lo sumas a tu bolsa?"
+  }
+ ],
+ "campana": 1,
+ "firma": "producto:ak-base,ak-gloss,ak-serum"
+}

@@ -1,1 +1,59 @@
-{"bpm": 112, "semilla": 671, "escenas": [{"t": "gancho", "foto": "f-carro", "txt": "¿Qué compras con $75.000? Mira"}, {"t": "producto", "id": "mo-juicy", "b": 3}, {"t": "producto", "id": "rr-blush", "b": 3}, {"t": "producto", "id": "rr-tropico", "b": 3}, {"t": "total"}, {"t": "cierre", "txt": "Arma tu bolsa y pide por WhatsApp"}], "musica": "regueton"}
+{
+ "bpm": 116,
+ "semilla": 4702,
+ "musica": "nocturno",
+ "mesa": "marmol",
+ "mesa2": "madera_clara",
+ "escenas": [
+  {
+   "t": "gancho",
+   "modo": "celular",
+   "foto": "f-rizos",
+   "txt": "3 antojos, una sola caja: $74.400",
+   "b": 4
+  },
+  {
+   "t": "producto",
+   "id": "mo-juicy",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "rr-blush",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "rr-tropico",
+   "b": 3
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "mo-juicy",
+    "rr-blush",
+    "rr-tropico"
+   ],
+   "pasos": [
+    "datos",
+    "enviar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "puerta",
+   "txt": "Y un día suena el timbre",
+   "b": 5
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "Entra, escoge y pide"
+  }
+ ],
+ "campana": 1,
+ "firma": "producto:mo-juicy,rr-blush,rr-tropico"
+}

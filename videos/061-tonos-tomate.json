@@ -1,1 +1,74 @@
-{"bpm": 118, "semilla": 3819, "escenas": [{"t": "gancho", "foto": "f-boca", "txt": "Rojos fríos o cálidos: escoge"}, {"t": "tonos", "tonos": [["Tomate", "#C93A26"], ["Escarlata", "#C41E2A"], ["Rubí", "#9B1238"], ["Borgoña", "#66142A"]]}, {"t": "cierre", "txt": "Comenta tu tono y pruébate más en la página"}], "musica": "palmas"}
+{
+ "bpm": 108,
+ "semilla": 26737,
+ "musica": "cumbia",
+ "mesa": "lino",
+ "mesa2": "madera",
+ "escenas": [
+  {
+   "t": "tienda",
+   "ids": [
+    "mo-cheeks"
+   ],
+   "pasos": [
+    "probador"
+   ],
+   "b": 5,
+   "num": null,
+   "txts": {
+    "probador": "Encuentra tu tono sin salir de la casa"
+   }
+  },
+  {
+   "t": "tonos",
+   "tonos": [
+    [
+     "Tomate",
+     "#C93A26"
+    ],
+    [
+     "Escarlata",
+     "#C41E2A"
+    ],
+    [
+     "Rubí",
+     "#9B1238"
+    ],
+    [
+     "Borgoña",
+     "#66142A"
+    ]
+   ],
+   "b": 2.5
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "mo-cheeks"
+   ],
+   "pasos": [
+    "ficha",
+    "enviar"
+   ],
+   "b": 3,
+   "num": null
+  },
+  {
+   "t": "puerta",
+   "txt": "Abre: llegó lo tuyo",
+   "b": 5
+  },
+  {
+   "t": "abre",
+   "txt": "Hoy la sorpresa es para ti",
+   "b": 5
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "Arma tu bolsa y pide por WhatsApp"
+  }
+ ],
+ "campana": 1,
+ "firma": "x:[{\"t\": \"tonos\", \"tonos\": [[\"Tomate\", \"#C93A26\"], [\"Escarlata\", \"#C41E2A\"], [\"Rubí\", \"#9B1238\"], [\"Borgoña\", \"#66142A\"]]}]"
+}

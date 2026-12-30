@@ -1,1 +1,64 @@
-{"bpm": 116, "semilla": 6518, "escenas": [{"t": "gancho", "foto": "f-liner", "txt": "Kit de 4 por menos de $115.000"}, {"t": "producto", "id": "sg-polvo", "b": 3}, {"t": "producto", "id": "at-cejas", "b": 3}, {"t": "producto", "id": "at-rubor", "b": 3}, {"t": "producto", "id": "ak-gloss", "b": 3}, {"t": "total"}, {"t": "cierre", "txt": "Guárdalo para tu próxima compra"}], "musica": "regueton"}
+{
+ "bpm": 120,
+ "semilla": 45629,
+ "musica": "bossa",
+ "mesa": "madera_clara",
+ "mesa2": "saten_vino",
+ "escenas": [
+  {
+   "t": "emocion",
+   "foto": "f-rizos",
+   "txt": "Así se ve consentirte con $114.750",
+   "b": 4
+  },
+  {
+   "t": "producto",
+   "id": "sg-polvo",
+   "b": 2.5
+  },
+  {
+   "t": "producto",
+   "id": "at-cejas",
+   "b": 2.5
+  },
+  {
+   "t": "producto",
+   "id": "at-rubor",
+   "b": 2.5
+  },
+  {
+   "t": "producto",
+   "id": "ak-gloss",
+   "b": 2.5
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "sg-polvo",
+    "at-cejas",
+    "at-rubor",
+    "ak-gloss"
+   ],
+   "pasos": [
+    "datos",
+    "enviar"
+   ],
+   "b": 2.5
+  },
+  {
+   "t": "puerta",
+   "txt": "Tu antojo tocó la puerta",
+   "b": 5
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "¿Lo sumas a tu bolsa?"
+  }
+ ],
+ "campana": 1,
+ "firma": "producto:ak-gloss,at-cejas,at-rubor,sg-polvo"
+}

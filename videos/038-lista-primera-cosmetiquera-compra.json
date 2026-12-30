@@ -1,1 +1,56 @@
-{"bpm": 120, "semilla": 5378, "escenas": [{"t": "gancho", "foto": "f-polvos", "txt": "Primera cosmetiquera: compra en este orden"}, {"t": "lista", "titulo": "Primera cosmetiquera: compra en este orden", "items": ["Bálsamo", "Corrector", "Pestañina", "Rubor", "Brillo o labial"]}, {"t": "cierre", "txt": "Guárdalo. ¿Qué le agregas?"}], "musica": "nocturno"}
+{
+ "bpm": 124,
+ "semilla": 37648,
+ "musica": "palmas",
+ "mesa": "madera",
+ "mesa2": "saten_rosa",
+ "escenas": [
+  {
+   "t": "puerta",
+   "txt": "Compra tranquila: así funciona",
+   "b": 5
+  },
+  {
+   "t": "lista",
+   "titulo": "Lo que no tienes que hacer",
+   "items": [
+    "Salir de la casa",
+    "Hacer filas",
+    "Cargar bolsas",
+    "Adivinar tu tono",
+    "Pagar sin confirmar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "mo-brorubor",
+    "ak-gloss"
+   ],
+   "pasos": [
+    "bolsa",
+    "enviar"
+   ],
+   "b": 3,
+   "num": null
+  },
+  {
+   "t": "ruta",
+   "b": 5,
+   "ciudades": [
+    "MANIZALES",
+    "CÚCUTA",
+    "MONTERÍA",
+    "TU CIUDAD"
+   ]
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "¿A qué ciudad te lo enviamos?"
+  }
+ ],
+ "campana": 1,
+ "firma": "x:[{\"items\": [\"Bálsamo\", \"Corrector\", \"Pestañina\", \"Rubor\", \"Brillo o labial\"], \"t\": \"lista\", \"titulo\": \"Primera cosmetiquera: compra en este orden\"}]"
+}

@@ -1,1 +1,59 @@
-{"bpm": 126, "semilla": 810, "escenas": [{"t": "gancho", "foto": "i-compacto", "txt": "Para arrancar con Ani-K"}, {"t": "producto", "id": "ak-serum", "b": 3}, {"t": "producto", "id": "ak-gloss", "b": 3}, {"t": "producto", "id": "ak-brocorrector", "b": 3}, {"t": "total"}, {"t": "cierre", "txt": "¿Cuál ya probaste de la marca?"}], "musica": "palmas"}
+{
+ "bpm": 108,
+ "semilla": 5671,
+ "musica": "guitarra",
+ "mesa": "saten_vino",
+ "mesa2": "lino_rosa",
+ "escenas": [
+  {
+   "t": "gancho",
+   "modo": "revista",
+   "foto": "r-labios",
+   "txt": "Ani-K en la puerta de tu casa",
+   "b": 4
+  },
+  {
+   "t": "producto",
+   "id": "ak-serum",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "ak-gloss",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "ak-brocorrector",
+   "b": 3
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "ak-serum",
+    "ak-gloss",
+    "ak-brocorrector"
+   ],
+   "pasos": [
+    "bolsa",
+    "enviar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "puerta",
+   "txt": "Ding, dong. Es para ti",
+   "b": 5
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "Pídelo hoy desde tu celular"
+  }
+ ],
+ "campana": 1,
+ "firma": "producto:ak-brocorrector,ak-gloss,ak-serum"
+}

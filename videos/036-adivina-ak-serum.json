@@ -1,1 +1,44 @@
-{"bpm": 116, "semilla": 7420, "escenas": [{"t": "gancho", "foto": "i-lapiz-labio", "txt": "¿Le atinas al precio?"}, {"t": "adivina", "id": "ak-serum"}, {"t": "cierre", "txt": "¿Le atinaste? Comenta qué precio pensaste"}], "musica": "funk"}
+{
+ "bpm": 114,
+ "semilla": 51945,
+ "musica": "nocturno",
+ "mesa": "marmol",
+ "mesa2": "madera_clara",
+ "escenas": [
+  {
+   "t": "gancho",
+   "modo": "revista",
+   "foto": "f-carro",
+   "txt": "¿Cuánto cuesta que te llegue esto?",
+   "b": 4
+  },
+  {
+   "t": "adivina",
+   "id": "ak-serum",
+   "modo": "raspa"
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "ak-serum"
+   ],
+   "pasos": [
+    "ficha",
+    "enviar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "abre",
+   "txt": "Respira. Ábrelo despacio",
+   "b": 6
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "Entra, escoge y pide"
+  }
+ ],
+ "campana": 1,
+ "firma": "adivina:ak-serum"
+}

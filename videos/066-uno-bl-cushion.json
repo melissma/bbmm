@@ -1,1 +1,56 @@
-{"bpm": 120, "semilla": 7141, "escenas": [{"t": "gancho", "foto": "f-borla", "txt": "Base cushion por $35.000"}, {"t": "producto", "id": "bl-cushion", "solo": 1, "b": 6}, {"t": "cierre", "txt": "¿Lo sumas a tu bolsa?"}], "musica": "nocturno"}
+{
+ "bpm": 120,
+ "semilla": 49989,
+ "musica": "palmas",
+ "mesa": "madera",
+ "mesa2": "saten_rosa",
+ "escenas": [
+  {
+   "t": "gancho",
+   "modo": "revista",
+   "foto": "f-boca",
+   "txt": "Regálate algo que te haga sonreír",
+   "b": 4
+  },
+  {
+   "t": "producto",
+   "id": "bl-cushion",
+   "b": 5,
+   "solo": 1
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "bl-cushion"
+   ],
+   "pasos": [
+    "ficha",
+    "datos",
+    "enviar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "ruta",
+   "b": 5,
+   "ciudades": [
+    "MANIZALES",
+    "CÚCUTA",
+    "MONTERÍA",
+    "TU CIUDAD"
+   ]
+  },
+  {
+   "t": "abre",
+   "txt": "Hoy la sorpresa es para ti",
+   "b": 5
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "¿A qué ciudad te lo enviamos?"
+  }
+ ],
+ "campana": 1,
+ "firma": "producto:bl-cushion"
+}

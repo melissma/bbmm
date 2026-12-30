@@ -86,3 +86,9 @@
 - Publicaciones del 29: 15 en Instagram y 4 de Arrebol en TikTok, sin fallas y sin comentarios. Cola de Instagram llena (10 de 10); no se programó nada nuevo a esta hora.
 - Fotos macro nuevas de Unsplash (6 por semana): pendientes, la red de la tarea no deja entrar.
 - La tarea no tiene permiso en el repositorio arrebol-maquillaje: solo pudo leerlo. Sin ese permiso no se puede hacer el respaldo del domingo 3 de enero.
+
+## 2026-12-30 (2:00 p. m., pedido por Miguel Ángel)
+- Pidió mejorar todos los videos antes de que salgan (más reales, mejor sonido, más creativos) y enfocar toda la publicidad en la tienda, lo fácil que es comprar, que llega a la casa y que transmita emoción.
+- Se rehicieron los guiones, los textos y los videos desde las 4:00 p. m. del 30. Planos nuevos: la página real en el celular, la guía que cambia de ciudad, el timbre con la puerta que se abre y la caja destapándose.
+- Música nueva con instrumentos grabados y sonidos de objetos.
+- Referencias: guía creativa de TikTok (la propuesta en los primeros 3 segundos y cierre con llamado), American Cinematographer (pocas imágenes que cuenten todo, luz con intención) y Shopify (la caja se destapa por capas).

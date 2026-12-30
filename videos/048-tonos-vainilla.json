@@ -1,1 +1,69 @@
-{"bpm": 124, "semilla": 4164, "escenas": [{"t": "gancho", "foto": "i-labio-brillo", "txt": "Del más claro al más oscuro"}, {"t": "tonos", "tonos": [["Vainilla", "#D9A08A"], ["Caramelo", "#B87455"], ["Avellana", "#8F5140"], ["Chocolate", "#5C2E22"]]}, {"t": "cierre", "txt": "Comenta tu tono y pruébate más en la página"}], "musica": "funk"}
+{
+ "bpm": 112,
+ "semilla": 29153,
+ "musica": "nocturno",
+ "mesa": "marmol",
+ "mesa2": "madera_clara",
+ "escenas": [
+  {
+   "t": "tienda",
+   "ids": [
+    "mo-cheeks"
+   ],
+   "pasos": [
+    "probador"
+   ],
+   "b": 5,
+   "num": null,
+   "txts": {
+    "probador": "Tócalo en la pantalla, míralo puesto"
+   }
+  },
+  {
+   "t": "tonos",
+   "tonos": [
+    [
+     "Vainilla",
+     "#D9A08A"
+    ],
+    [
+     "Caramelo",
+     "#B87455"
+    ],
+    [
+     "Avellana",
+     "#8F5140"
+    ],
+    [
+     "Chocolate",
+     "#5C2E22"
+    ]
+   ],
+   "b": 2.5
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "mo-cheeks"
+   ],
+   "pasos": [
+    "ficha",
+    "enviar"
+   ],
+   "b": 3,
+   "num": null
+  },
+  {
+   "t": "abre",
+   "txt": "Y por fin es tuyo",
+   "b": 6
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "Entra, escoge y pide"
+  }
+ ],
+ "campana": 1,
+ "firma": "x:[{\"t\": \"tonos\", \"tonos\": [[\"Vainilla\", \"#D9A08A\"], [\"Caramelo\", \"#B87455\"], [\"Avellana\", \"#8F5140\"], [\"Chocolate\", \"#5C2E22\"]]}]"
+}

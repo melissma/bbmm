@@ -1,1 +1,58 @@
-{"bpm": 122, "semilla": 6688, "escenas": [{"t": "gancho", "foto": "f-borla", "txt": "¿A o B? Edición rostro"}, {"t": "elige", "ids": ["at-corrector", "sg-polvo"]}, {"t": "elige", "ids": ["sg-fijador", "sg-sculpt"]}, {"t": "elige", "ids": ["ak-base", "bl-cushion"]}, {"t": "cierre", "txt": "Comenta tus tres letras"}], "musica": "palmas"}
+{
+ "bpm": 122,
+ "semilla": 46823,
+ "musica": "funk",
+ "mesa": "saten_rosa",
+ "mesa2": "marmol",
+ "escenas": [
+  {
+   "t": "gancho",
+   "modo": "celular",
+   "foto": "f-ojo",
+   "txt": "Solo cabe uno en la caja: ¿A o B?",
+   "b": 4
+  },
+  {
+   "t": "elige",
+   "ids": [
+    "at-corrector",
+    "sg-polvo"
+   ],
+   "b": 5
+  },
+  {
+   "t": "elige",
+   "ids": [
+    "sg-fijador",
+    "sg-sculpt"
+   ],
+   "b": 5
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "at-corrector",
+    "sg-polvo",
+    "sg-fijador",
+    "sg-sculpt"
+   ],
+   "pasos": [
+    "ficha",
+    "enviar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "puerta",
+   "txt": "Corre, que tocaron",
+   "b": 5
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "Comenta tus letras y arma tu bolsa"
+  }
+ ],
+ "campana": 1,
+ "firma": "elige:ak-base,at-corrector,bl-cushion,sg-fijador,sg-polvo,sg-sculpt"
+}

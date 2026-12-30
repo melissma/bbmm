@@ -1,1 +1,59 @@
-{"bpm": 122, "semilla": 1750, "escenas": [{"t": "gancho", "foto": "f-rizos", "txt": "Con $65.000 te alcanza para esto"}, {"t": "producto", "id": "rr-barra", "b": 3}, {"t": "producto", "id": "at-rubor", "b": 3}, {"t": "producto", "id": "at-lapiz", "b": 3}, {"t": "total"}, {"t": "cierre", "txt": "Guárdalo para tu próxima compra"}], "musica": "palmas"}
+{
+ "bpm": 108,
+ "semilla": 12256,
+ "musica": "regueton",
+ "mesa": "lino_rosa",
+ "mesa2": "lino",
+ "escenas": [
+  {
+   "t": "gancho",
+   "modo": "revista",
+   "foto": "f-artista",
+   "txt": "Abre la puerta: 3 productos por $62.600",
+   "b": 4
+  },
+  {
+   "t": "producto",
+   "id": "rr-barra",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "at-rubor",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "at-lapiz",
+   "b": 3
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "rr-barra",
+    "at-rubor",
+    "at-lapiz"
+   ],
+   "pasos": [
+    "bolsa",
+    "enviar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "puerta",
+   "txt": "Lo pediste tú. Llegó a tu casa",
+   "b": 5
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "Tu maquillaje, en tu puerta"
+  }
+ ],
+ "campana": 1,
+ "firma": "producto:at-lapiz,at-rubor,rr-barra"
+}

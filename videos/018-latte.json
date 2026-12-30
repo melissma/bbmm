@@ -1,1 +1,58 @@
-{"bpm": 114, "semilla": 17, "escenas": [{"t": "gancho", "foto": "f-ojo", "txt": "Look café con leche por menos de $60.000"}, {"t": "producto", "id": "at-bronzer"}, {"t": "producto", "id": "at-plumon"}, {"t": "producto", "id": "mo-lapiz"}, {"t": "total"}, {"t": "cierre", "txt": "Arma tu bolsa y pide por WhatsApp"}], "musica": "funk"}
+{
+ "bpm": 114,
+ "semilla": 124,
+ "musica": "nocturno",
+ "mesa": "marmol",
+ "mesa2": "madera_clara",
+ "escenas": [
+  {
+   "t": "emocion",
+   "foto": "f-liner",
+   "txt": "Así se ve consentirte con $54.200",
+   "b": 4
+  },
+  {
+   "t": "producto",
+   "id": "at-bronzer",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "at-plumon",
+   "b": 3
+  },
+  {
+   "t": "producto",
+   "id": "mo-lapiz",
+   "b": 3
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "tienda",
+   "ids": [
+    "at-bronzer",
+    "at-plumon",
+    "mo-lapiz"
+   ],
+   "pasos": [
+    "datos",
+    "enviar"
+   ],
+   "b": 3
+  },
+  {
+   "t": "puerta",
+   "txt": "Y un día suena el timbre",
+   "b": 5
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "Entra, escoge y pide"
+  }
+ ],
+ "campana": 1,
+ "firma": "producto:at-bronzer,at-plumon,mo-lapiz"
+}

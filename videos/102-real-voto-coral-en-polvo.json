@@ -1,7 +1,9 @@
 {
- "bpm": 108,
- "semilla": 4735,
- "musica": "regueton",
+ "bpm": 106,
+ "semilla": 33146,
+ "musica": "guitarra",
+ "mesa": "saten_vino",
+ "mesa2": "lino_rosa",
  "escenas": [
   {
    "t": "real",
@@ -21,7 +23,7 @@
      3
     ]
    ],
-   "txt": "¿Qué rubor te pones hoy?"
+   "txt": "¿Cuál le hace falta a tu tocador?"
   },
   {
    "t": "real",
@@ -38,7 +40,7 @@
       0.36,
       0.62
      ],
-     4
+     3
     ]
    ],
    "num": "1",
@@ -60,7 +62,7 @@
       0.27,
       0.44
      ],
-     4
+     3
     ]
    ],
    "num": "2",
@@ -82,7 +84,7 @@
       0.58,
       0.5
      ],
-     4
+     3
     ]
    ],
    "num": "3",
@@ -90,9 +92,28 @@
    "sale": 0.04
   },
   {
+   "t": "tienda",
+   "ids": [
+    "rr-cherry",
+    "mo-glowrubor"
+   ],
+   "pasos": [
+    "portada"
+   ],
+   "b": 4,
+   "num": null
+  },
+  {
+   "t": "abre",
+   "txt": "El mejor momento: destaparlo",
+   "b": 6
+  },
+  {
    "t": "cierre",
    "b": 5,
    "txt": "Comenta 1, 2 o 3"
   }
- ]
+ ],
+ "campana": 1,
+ "firma": "x:[{\"nom\": \"Coral en polvo\", \"num\": \"1\", \"sale\": 0.04, \"t\": \"real\", \"tomas\": [[\"r-coral\", [0.5, 0.42, 0.95], [0.5, 0.36, 0.62], 4]]}, {\"nom\": \"Rosado partido\", \"num\": \"2\", \"sale\": 0.04, \"t\": \"real\", \"tomas\": [[\"r-polvos\", [0.42, 0.3, 0.62], [0.38, 0.27, 0.44], 4]]}, {\"nom\": \"Durazno\", \"num\": \"3\", \"sale\": 0.04, \"t\": \"real\", \"tomas\": [[\"r-mezcla\", [0.65, 0.5, 0.7], [0.7, 0.58, 0.5], 4]]}]"
 }
