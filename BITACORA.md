@@ -70,3 +70,8 @@
 ## 2026-12-29 (7:45 p. m., pedido por Miguel Ángel)
 - Pidió sumar proveedores de Medellín sin quitar los que ya estaban. Quedaron en la hoja privada, con sus precios. Aquí no se escriben sus nombres.
 - Productos nuevos, todos disponibles en Medellín: Dixy Fix grande 80 ml $45.000, Dixy Fix Jumbo 200 ml $79.000, Grip Primer $40.000 y Brow Set $39.500 (Montoc); Radiante, delineador $22.000 (Ani-K).
+
+## 2026-12-29 (8:50 p. m., pedido por Miguel Ángel)
+- El pedido ahora trae celular, barrio, dirección con detalle, tono con número o referencia y segunda opción de tono.
+- 38 productos con tonos reales; 12 siguen por completar (lista en el README).
+- El panel tiene la pestaña Pedidos: separa el mensaje para el surtidor y para el domiciliario.

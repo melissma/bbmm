@@ -5,7 +5,7 @@ Deja una línea por producto y pone man:1. Después: node revisar.js <tienda>. N
 import glob,json,os,re,sys
 from PIL import Image,ImageOps
 A=os.path.dirname(os.path.abspath(__file__));F=A+'/catalogo.json';F=os.environ.get('CATALOGO',F);t=open(F,encoding='utf8').read();ok=0
-VAL={'id','a','v','s','k','w','z','b','n','c','p','x','d','f','il','ag','off','man','t'}
+VAL={'id','a','v','s','k','w','z','b','n','c','p','x','d','f','il','ag','off','man','t','r','o'}
 for c in json.load(open(sys.argv[1],encoding='utf8')):
     try:
         p={k:v for k,v in json.loads(c['producto']).items() if k in VAL};i=p['id'];assert re.fullmatch(r'[a-z0-9-]{3,40}',i),'id raro'
