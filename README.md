@@ -20,6 +20,7 @@ Aquí se hacen los videos. No forma parte de la tienda publicada.
 - `captura.js`: graba la página REAL con los productos de cada video (necesita la carpeta de la tienda; datos de entrega de ejemplo).
 - `musica.py`: siete estilos tocados con instrumentos grabados del banco TimGM6mb del computador, y sonidos de objetos (timbre, puerta, cinta, cartón, papel, teclas, labial). Volumen parejo a -14 LUFS.
 - Solo se promete lo que la página cumple: foto real y existencias por WhatsApp, valor del envío antes de pagar, pago por Nequi, respuesta si llega dañado. NUNCA días de entrega, envío gratis, descuentos ni opiniones de clientas inventadas. El empaque es ilustrativo y lleva la etiqueta.
+- El panel: si `publish_files` dice que pesan demasiado juntos, subirlos en dos tandas (menos de 64 MB) y `estado.json` en la última.
 - Un video tarda cerca de 2 minutos; dos a la vez. Para revisar: `python3 viral.py videos/NNN.json x --cuadros /tmp/c` deja una tira en `/tmp/c/tira.jpg`; `--en 2:.5` saca un cuadro a tamaño real.
 - Si Miguel Ángel manda videos suyos (manos abriendo una caja, empacando un pedido, el timbre), usarlos primero: es lo único más real que esto.
 
