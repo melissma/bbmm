@@ -30,6 +30,7 @@ def _sale_cartel(fr,o,t,t0=.05):
     if u>0:sobre(fr,o,dict(esc=1+.30*np.exp(-u*15),a=min(1,u*14),alt=2.4+3*np.exp(-u*10)))
     return fr
 TXT={'portada':'Entra a la tienda','probador':'Pruébate el tono en pantalla','ficha':'Elige el tuyo','bolsa':'Revisa tu bolsa','datos':'Dinos a dónde va','enviar':'Toca enviar. Eso es todo'}
+TXTS={'portada':['Entra a la tienda','Abre la página','Mira con calma'],'probador':['Pruébate el tono en pantalla','Tócalo y míralo puesto','Tu tono, antes de pedirlo'],'ficha':['Elige el tuyo','Escoge tu tono','Ese es. Agrégalo'],'bolsa':['Revisa tu bolsa','Todo en tu bolsa','Tu bolsa, lista'],'datos':['Dinos a dónde va','Tu dirección, una sola vez','¿A dónde lo enviamos?'],'enviar':['Toca enviar. Eso es todo','Un toque y ya quedó','Listo. Así de fácil','Envías y nosotros seguimos']}
 def _mesacel(sem):
     k=('cel',sem)
     if k not in _ms:m=MS.Mesa(1700,2700,SUP2,SEM+sem);m.lu=.42;m.fija(Obj(MS.atrezo('labial',220),1390,2140,17,1),1,1.2);m.fija(Obj(MS.atrezo('polvo' if SEM%2 else 'brochas',640),240,480,-20,1),.45);_ms[k]=m
@@ -38,7 +39,7 @@ def tienda(s):
     ids=s['ids'];d,R=captura(ids);cap=os.path.dirname(d);m=_mesacel(3);cx,cy=850,1330;num=s.get('num',1);bs=s.get('b',3)
     PY=lambda y:cy-880+26+BARRA+y*ZC-6
     for j,ps in enumerate(s['pasos']):
-        b=(bs[j] if isinstance(bs,list) else bs);n=b*B;ca=_cartel((s.get('txts') or {}).get(ps,TXT[ps]),num+j if num else None,sem=j);tq=[];im=[];cor=None
+        b=(bs[j] if isinstance(bs,list) else bs);n=b*B;ca=_cartel((s.get('txts') or {}).get(ps,TXTS[ps][(SEM+j)%len(TXTS[ps])]),num+j if num else None,sem=j);tq=[];im=[];cor=None
         if ps=='portada':P0=jp(cap+'/portada.jpg');k=P0.shape[1]/412;vh=int(772*k);cam=lambda u:(cx,cy-40+40*u,.90+.10*u,-3+3*u)
         elif ps=='probador':im=[jp(f'{cap}/probador{i}.jpg') for i in range(5)];Q=json.load(open(cap+'/probador.json'));N=min(5,max(3,int(b*1.0)));im=im[:N];tq=[(n*(i/N)+(.02 if i else -.2),Q[i][0],Q[i][1]) for i in range(N)];cam=lambda u:(cx-10,PY(290),1.16+.22*u,4-3*u)
         elif ps=='ficha':
@@ -47,7 +48,7 @@ def tienda(s):
             cam=lambda u:(cx+15*u,PY(330+110*u),1.05+.38*u,-4+5*u)
         elif ps=='bolsa':im=[jp(d+'/conbolsa.jpg'),jp(d+'/bolsa.jpg')];r=R['bolsa'];tq=[(n*.28,r[0],r[1])];cam=lambda u:(cx+60*(1-u),PY(180+190*u),1.42-.27*u,3-4*u)
         elif ps=='datos':im=[jp(f'{d}/datos{i}.jpg') for i in range(6)];cam=lambda u:(cx-20+30*u,PY(210+70*u),1.30+.12*u,-5+4*u)
-        else:im=[jp(d+'/enviar.jpg')];r=R['enviar'];tq=[(n*.52,r[0],r[1])];cam=lambda u,r=r:(cx,PY(r[1]-150+40*u),1.55+.42*u,6-5*u)
+        else:im=[jp(d+'/enviar.jpg')];r=R['enviar'];tq=[(n*.52,r[0],r[1])];cam=lambda u,r=r:(cx+(0,60,-50)[SEM%3]*(1-u),PY(r[1]-150+40*u),(1.55+.42*u,2.05-.38*u,1.30+.60*u)[SEM%3],(6-5*u,-6+4*u,2-3*u)[SEM%3])
         br=_barra((im[0] if im else P0).shape[1])
         for a,_,_ in tq:
             if a>0:fx(a,'toque',1.)
@@ -102,12 +103,12 @@ def ruta(s):
         i=max([0]+[j for j,x in enumerate(st) if t>=x]);x=t-st[i];u=t/n;f=m.cuadro(t,(745+30*u+sacude(t,st[i],5 if i else 0),1010-10*u,1.38+.22*suave(u),5-6*u),[(ob[i],{})],foco=1.8);f=_velo(f);return ilue(pon(f,t))
     E.append((n,q))
 def puerta(s):
-    n=s.get('b',6)*B;m=MS.Mesa(1500,2400,'madera',SEM+6);m.fija(Obj(MS.tapete(txt=s.get('tapete','HOLA')),750,1240,1.2,1),1,1.1);m.fija(Obj(MS.paquete(800,600,s.get('ciudad','TU CASA'),s.get('para','TI'),SEM%9+1),750,1330,-5+SEM%7,1),1,4.2);pon=_texto(s.get('txt','¡Llegó!'));fx(.02,'timbre',1.);ab=.80;fx(ab-.12,'puerta',1);fx(ab+.55,'aire',.6)
+    n=s.get('b',6)*B;m=MS.Mesa(1500,2400,('madera','marmol','madera_clara')[SEM%3],SEM+6);m.fija(Obj(MS.tapete(txt=s.get('tapete',('HOLA','BIENVENIDA','HOLA, HOLA','LLEGASTE')[SEM%4]),c=((146,106,68),(98,84,78),(168,132,92),(134,84,72))[SEM%4]),750,1240,1.2,1),1,1.1);m.fija(Obj(MS.paquete(*((800,600),(700,640),(860,540))[SEM%3],s.get('ciudad','TU CASA'),s.get('para','TI'),SEM%9+1),750,1330,-5+SEM%7,1),1,4.2);pon=_texto(s.get('txt','¡Llegó!'));fx(.02,'timbre',1.);ab=.80;fx(ab-.12,'puerta',1);fx(ab+.55,'aire',.6)
     pri=not E
     def luz(t):
         a=ease((t-ab)/1.0)
         def L(F):  # la puerta se abre: una cuña de luz crece desde un lado
-            d=(MS.xx-(-260))*np.float32(.93)-(MS.yy-900)*np.float32(.22);b=1500*a+20;k=1/(1+np.exp((d-b)/np.float32(46+60*a)));k=k*(1+.25*np.exp(-((d-b+60)/90)**2));l=(.34 if pri else .20)+(.78 if pri else .92)*k;return F*cv2.merge((l*1.05,l*.985,l*.88))
+            d=((MS.xx if SEM%2 else W-MS.xx)+260)*np.float32(.93)-(MS.yy-900)*np.float32(.22);b=1500*a+20;k=1/(1+np.exp((d-b)/np.float32(46+60*a)));k=k*(1+.25*np.exp(-((d-b+60)/90)**2));l=(.34 if pri else .20)+(.78 if pri else .92)*k;return F*cv2.merge((l*1.05,l*.985,l*.88))
         return L
     def q(t):
         u=t/n;f=m.cuadro(t,(750+10*u,1210+70*suave(u),.86+.20*suave((t-ab*.6)/(n-ab*.6)),-2.4+3*u),luz=luz(t));f=_velo(f,f=.5);return ilue(pon(f,t,1.,ab+.1))

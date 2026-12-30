@@ -226,10 +226,10 @@ def paquete(w=820,h=620,ciudad='TU CASA',para='TI',sem=1):
     """caja de cartón cerrada vista desde arriba, con cinta, guía y el trazo de Arrebol"""
     al=74;I=np.zeros((h+al,w,4),np.uint8);c=carton(w,h+al,sem).astype(np.float32);c[h:]*=.62;y,x=np.mgrid[0:h+al,0:w].astype(np.float32);b=np.minimum(np.minimum(x,w-x),np.minimum(y,np.abs(h-y)));c*=(1-.16*np.exp(-b/5))[...,None];c[h-3:h+2]*=1.16;c[h//2-2:h//2+2]*=.55
     I[...,:3]=np.clip(c,0,255);I[...,3]=255;p=Image.fromarray(I);ci=Image.new('RGBA',(w,104),(214,176,120,150));p.alpha_composite(ci,(0,h//2-52));g=np.asarray(p).astype(np.float32).copy();yy_=np.arange(h//2-52,h//2+52);g[yy_,:,:3]+=(18*np.exp(-((yy_-h//2+22)/9.)**2))[:,None,None];p=Image.fromarray(np.clip(g,0,255).astype(np.uint8));gu=guia(ciudad,para,sem=sem).rotate(1.6,expand=True,resample=Image.BICUBIC);p.alpha_composite(gu,(w-gu.width-42,h//2-gu.height//2-70));t=trazo(None,300);ImageDraw.Draw(t).text((t.width/2-6,t.height/2-3),'Arrebol',font=lora(58),fill='white',anchor='mm');p.alpha_composite(t.rotate(-4,expand=True,resample=Image.BICUBIC),(36,h-t.height-58));return p
-def tapete(w=1180,h=1000,sem=1,txt='HOLA'):
+def tapete(w=1180,h=1000,sem=1,txt='HOLA',c=(146,106,68)):
     r=np.random.default_rng(sem);n=np.zeros((h,w),np.float32)
     for a in(-35,20,75):k=np.zeros((15,15),np.float32);cv2.line(k,(int(7-7*cos(a/57.3)),int(7-7*sin(a/57.3))),(int(7+7*cos(a/57.3)),int(7+7*sin(a/57.3))),1.);n=np.maximum(n,cv2.filter2D((r.random((h,w))>.93).astype(np.float32),-1,k/3)*r.uniform(.8,1))
-    n=np.clip(n,0,1.3);c=np.float32([146,106,68])*(.50+.62*n)[...,None];m=Image.new('L',(w,h),0);ImageDraw.Draw(m).text((w/2,h*.165),txt,font=inter(150,'ExtraBold'),fill=255,anchor='mm');d=ImageDraw.Draw(m);d.rounded_rectangle((44,44,w-44,h-44),24,outline=255,width=12);m=cv2.GaussianBlur(np.asarray(m).astype(np.float32)/255,(0,0),2.4)[...,None];c=c*(1-m*.72);a=np.full((h,w),255,np.uint8);e=(r.random(w)*9).astype(int)
+    n=np.clip(n,0,1.3);co=np.float32(c);c=co*(.50+.62*n)[...,None];m=Image.new('L',(w,h),0);ImageDraw.Draw(m).text((w/2,h*.165),txt,font=ajusta(txt,150,w-190,1,lambda z:inter(z,'ExtraBold')),fill=255,anchor='mm');d=ImageDraw.Draw(m);d.rounded_rectangle((44,44,w-44,h-44),24,outline=255,width=12);m=cv2.GaussianBlur(np.asarray(m).astype(np.float32)/255,(0,0),2.4)[...,None];c=c*(1-m*.72);a=np.full((h,w),255,np.uint8);e=(r.random(w)*9).astype(int)
     for x in range(w):a[:e[x],x]=0;a[h-e[-x]-1:,x]=0
     return Image.fromarray(np.dstack((np.clip(c,0,255).astype(np.uint8),a)))
 def seda(w,h,sem=1,c=(240,196,196)):
