@@ -179,6 +179,14 @@
    "p": 76500
   },
   {
+   "id": "ant-herencia-r",
+   "b": "Aguardiente Antioqueño",
+   "n": "Nuestra Herencia Rojo",
+   "x": "750 ml",
+   "c": "aguardiente",
+   "p": 75900
+  },
+  {
    "id": "med-3",
    "b": "Ron Medellín",
    "n": "3 años",
@@ -505,6 +513,22 @@
    "x": "750 ml",
    "c": "vino",
    "p": 74900
+  },
+  {
+   "id": "chenet-rose",
+   "b": "JP. Chenet",
+   "n": "Ice Rosé espumoso",
+   "x": "750 ml",
+   "c": "vino",
+   "p": 74900
+  },
+  {
+   "id": "rothberg-rose",
+   "b": "Barón de Rothberg",
+   "n": "Espumoso rosé",
+   "x": "750 ml",
+   "c": "vino",
+   "p": 41900
   },
   {
    "id": "moras",
