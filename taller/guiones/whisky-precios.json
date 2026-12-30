@@ -1,0 +1,86 @@
+{
+ "bpm": 96,
+ "musica": "nocturno",
+ "semilla": 3,
+ "escenas": [
+  {
+   "tomas": [
+    [
+     "whisky-marmol",
+     [
+      0.5,
+      0.45,
+      0.8
+     ],
+     [
+      0.49,
+      0.44,
+      0.62
+     ],
+     4
+    ]
+   ],
+   "txt": "Tres whiskys, tres presupuestos"
+  },
+  {
+   "tomas": [
+    [
+     "whisky-hielo",
+     [
+      0.35,
+      0.35,
+      0.6
+     ],
+     [
+      0.55,
+      0.4,
+      0.72
+     ],
+     4
+    ]
+   ],
+   "id": "bw"
+  },
+  {
+   "tomas": [
+    [
+     "whisky-marmol",
+     [
+      0.48,
+      0.55,
+      0.42
+     ],
+     [
+      0.5,
+      0.58,
+      0.56
+     ],
+     4
+    ]
+   ],
+   "id": "jd-7"
+  },
+  {
+   "tomas": [
+    [
+     "ron-copa",
+     [
+      0.5,
+      0.56,
+      0.6
+     ],
+     [
+      0.49,
+      0.55,
+      0.48
+     ],
+     4
+    ]
+   ],
+   "id": "old-parr"
+  },
+  {
+   "cierre": "¿Cuál llevas tú?"
+  }
+ ]
+}

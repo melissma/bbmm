@@ -1,0 +1,88 @@
+{
+ "bpm": 116,
+ "musica": "funk",
+ "semilla": 4,
+ "escenas": [
+  {
+   "tomas": [
+    [
+     "espumoso",
+     [
+      0.7,
+      0.74,
+      0.5
+     ],
+     [
+      0.7,
+      0.66,
+      0.58
+     ],
+     4
+    ]
+   ],
+   "txt": "El brindis del 31 ya tiene precio"
+  },
+  {
+   "tomas": [
+    [
+     "espumoso",
+     [
+      0.74,
+      0.55,
+      0.48
+     ],
+     [
+      0.7,
+      0.45,
+      0.6
+     ],
+     5
+    ]
+   ],
+   "id": "chenet",
+   "cant": 2
+  },
+  {
+   "tomas": [
+    [
+     "espumoso",
+     [
+      0.72,
+      0.72,
+      0.5
+     ],
+     [
+      0.72,
+      0.6,
+      0.55
+     ],
+     4
+    ]
+   ],
+   "id": "hielo",
+   "suma": 1
+  },
+  {
+   "tomas": [
+    [
+     "espumoso",
+     [
+      0.68,
+      0.4,
+      0.62
+     ],
+     [
+      0.6,
+      0.5,
+      0.9
+     ],
+     5
+    ]
+   ],
+   "total": "Dos botellas y hielo"
+  },
+  {
+   "cierre": "Pide con tiempo para el 31"
+  }
+ ]
+}

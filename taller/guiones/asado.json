@@ -1,0 +1,107 @@
+{
+ "bpm": 104,
+ "musica": "palmas",
+ "semilla": 6,
+ "escenas": [
+  {
+   "tomas": [
+    [
+     "cerveza-espuma",
+     [
+      0.5,
+      0.5,
+      0.95
+     ],
+     [
+      0.52,
+      0.38,
+      0.6
+     ],
+     4
+    ]
+   ],
+   "txt": "La bebida del asado, sumada"
+  },
+  {
+   "tomas": [
+    [
+     "vino-ola",
+     [
+      0.42,
+      0.42,
+      0.5
+     ],
+     [
+      0.5,
+      0.5,
+      0.72
+     ],
+     5
+    ]
+   ],
+   "id": "moras"
+  },
+  {
+   "tomas": [
+    [
+     "cerveza-macro",
+     [
+      0.5,
+      0.35,
+      0.6
+     ],
+     [
+      0.45,
+      0.55,
+      0.75
+     ],
+     5
+    ]
+   ],
+   "id": "corona6",
+   "suma": 1
+  },
+  {
+   "tomas": [
+    [
+     "limon",
+     [
+      0.45,
+      0.72,
+      0.55
+     ],
+     [
+      0.5,
+      0.62,
+      0.68
+     ],
+     4
+    ]
+   ],
+   "id": "hielo",
+   "suma": 1
+  },
+  {
+   "tomas": [
+    [
+     "cerveza-espuma",
+     [
+      0.55,
+      0.32,
+      0.5
+     ],
+     [
+      0.5,
+      0.45,
+      0.85
+     ],
+     6
+    ]
+   ],
+   "total": "Vino, seis cervezas y hielo"
+  },
+  {
+   "cierre": "Tú pones la carne, nosotros el resto"
+  }
+ ]
+}

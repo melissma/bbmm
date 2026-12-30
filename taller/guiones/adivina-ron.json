@@ -1,0 +1,77 @@
+{
+ "bpm": 100,
+ "musica": "regueton",
+ "semilla": 5,
+ "escenas": [
+  {
+   "tomas": [
+    [
+     "ron-copa",
+     [
+      0.5,
+      0.45,
+      0.8
+     ],
+     [
+      0.5,
+      0.42,
+      0.6
+     ],
+     4
+    ]
+   ],
+   "txt": "Adivina el precio de este ron"
+  },
+  {
+   "tomas": [
+    [
+     "ron-copa",
+     [
+      0.47,
+      0.55,
+      0.42
+     ],
+     [
+      0.52,
+      0.57,
+      0.56
+     ],
+     3
+    ],
+    [
+     "whisky-hielo",
+     [
+      0.4,
+      0.6,
+      0.55
+     ],
+     [
+      0.6,
+      0.55,
+      0.75
+     ],
+     3
+    ],
+    [
+     "ron-copa",
+     [
+      0.5,
+      0.55,
+      0.62
+     ],
+     [
+      0.5,
+      0.5,
+      0.95
+     ],
+     5
+    ]
+   ],
+   "id": "med-8",
+   "cuenta": 1
+  },
+  {
+   "cierre": "¿Le atinaste? Cuéntanos en los comentarios"
+  }
+ ]
+}
