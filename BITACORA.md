@@ -65,3 +65,4 @@
 - Misma cantidad de videos en TikTok que en Instagram, hasta donde deja Buffer (13 de Arrebol al día). Sube poco a poco mientras salen las publicaciones que Rematador ya tenía adelantadas.
 - No quiso contador de visitas en la página. Su panel ahora muestra los surtidores y el conteo por red.
 - 6:45 p. m.: el TikTok queda solo para Arrebol, con 14 videos al día. Las 8 publicaciones programadas de Rematador pasaron a borrador.
+- 7:18 p. m.: Miguel Ángel cambió el TikTok a "Arrebol", usuario arrebol__tui. Sigue conectado: el video de las 7:10 p. m. salió bien. Pidió dejar guardados los 8 borradores de Rematador.
