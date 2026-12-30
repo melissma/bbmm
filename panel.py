@@ -14,7 +14,7 @@ b64=lambda b:base64.b64encode(b).decode();guarda=lambda n,o:json.dump(o,open(f'{
 fs={f for p in C['productos'] for f in p['f'][:1]}|{f[:-4] for f in os.listdir(T+'/img') if f.startswith('i-')}|{f[:-4] for f in os.listdir(A+'/img') if f.endswith('.jpg')};mi={}
 for f in sorted(fs):
     r=f'{A}/img/{f}.jpg' if f.startswith('n-') else f'{T}/img/{f}.jpg'
-    if os.path.exists(r):im=Image.open(r).convert('RGB');im.thumbnail((160,200));o=BytesIO();im.save(o,'JPEG',quality=76);mi[f]=b64(o.getvalue())
+    if os.path.exists(r):im=Image.open(r).convert('RGB');im.thumbnail((128,160));o=BytesIO();im.save(o,'JPEG',quality=62,optimize=True);mi[f]=b64(o.getvalue())
 guarda('minis.json',mi)
 R=lambda v:f'{A}/videos/{v}.mp4'
 nu=[x['video'] for x in K if os.path.exists(R(x['video'])) and M.get(x['video'],[0,0,0])[2]!=os.path.getsize(R(x['video']))]

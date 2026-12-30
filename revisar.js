@@ -6,10 +6,10 @@ if(new Set(ids).size!==ids.length)m.push('ids repetidos');if(P.length<60)m.push(
 for(const p of P){
   for(const k of ['id','b','n','c','d','x'])if(!p[k])m.push(`${p.id}: falta ${k}`);
   if(!Number.isInteger(p.p)||(!p.z&&!p.ag&&(p.p<3000||p.p>600000)))m.push(`${p.id}: precio raro ${p.p}`);
-  if(!['labios','rostro','mejillas','ojos','brochas','calendarios'].includes(p.c))m.push(`${p.id}: categoría ${p.c}`);
+  if(!['labios','rostro','mejillas','ojos','brochas','calendarios','piel','cabello','cuerpo'].includes(p.c))m.push(`${p.id}: categoría ${p.c}`);
   if(!p.f?.length)m.push(`${p.id}: sin foto`);if(!Array.isArray(p.t)||!p.t.length)m.push(`${p.id}: sin tonos (t)`);
   for(const f of p.f||[])if(!hay(f))m.push(`${p.id}: no existe la foto ${f} o pesa más de 200 KB`);
-  if((p.f||[]).some(f=>/^[in]-/.test(f))&&!p.il)m.push(`${p.id}: falta il: 1`);
+  if((p.f||[]).some(f=>/^(i-|n-(brochas?|paleta|paleta35)$)/.test(f))&&!p.il)m.push(`${p.id}: falta il: 1`);
   if(/[<>]/.test(p.b+p.n+p.d+p.x))m.push(`${p.id}: tiene < o >`);
 }
 const u={};P.filter(p=>!p.off).forEach(p=>{const k=(p.b+'|'+p.n).toLowerCase();if(u[k])m.push(`${p.id}: repetido con ${u[k]}`);u[k]=p.id});

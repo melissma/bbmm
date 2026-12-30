@@ -6,7 +6,7 @@ Lee catalogo.json (nunca usa agotados), revisa videos/*.json para no repetir la 
 las fechas cada hora de 8:00 a 21:00 de Bogotá, después de lo último del calendario. Después: python3 render.py"""
 import unicodedata,json,glob,random,re,sys,os,datetime as D
 A=os.path.dirname(os.path.abspath(__file__));N=int(sys.argv[1]);probar='--probar' in sys.argv
-C=json.load(open(A+'/catalogo.json',encoding='utf8'))['productos'];P=[p for p in C if not p.get('ag') and not p.get('off') and p['p']]
+C=json.load(open(A+'/catalogo.json',encoding='utf8'))['productos'];CV=('labios','mejillas','rostro','ojos','brochas');P=[p for p in C if not p.get('ag') and not p.get('off') and p['p'] and p['c'] in CV]
 de={p['id']:p for p in P};plata=lambda n:'$'+f'{n:,}'.replace(',','.');nom=lambda p:p['n'].split(',')[0];tipo=lambda p:(p['n'].split(',')+[''])[1].strip() or nom(p)
 usados=set();num=0;ganchos=[]
 for f in sorted(glob.glob(A+'/videos/[0-9]*.json')):

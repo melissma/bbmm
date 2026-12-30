@@ -98,3 +98,8 @@
 - 45 productos nuevos: 9 de labios, 11 de ojos, 13 de rostro, 6 de mejillas y 6 de brochas. Van 168, 132 disponibles.
 - Round Stick (Montoc) entró: su precio quedó claro en ese catálogo. Grip Primer ahora deja escoger entre ácido hialurónico y niacinamida 5 %.
 - Quedaron por fuera a propósito: cuidado de la piel, cabello, cuerpo, marcas que la tienda aún no maneja y ofertas de fin de mes.
+
+## 2026-12-30 (noche)
+- Catálogo: 375 productos nuevos (piel, cabello, cuerpo, maquillaje y accesorios) y 72 fotos cambiadas por la real. Quedan 507 disponibles de 57 marcas; 60 siguen con foto ilustrativa.
+- `marco.py`: marco de Arrebol para las fotos reales. `revisar.js` acepta las categorías nuevas y las fotos reales sin `il`.
+- Tienda publicada de nuevo (15 créditos): categorías nuevas, 48 productos por tanda y respaldo de fotos.

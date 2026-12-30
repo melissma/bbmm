@@ -6,7 +6,12 @@ Aquí se hacen los videos. No forma parte de la tienda publicada.
 
 - `catalogo.json`: la lista de productos y looks que muestra la tienda. Al subirlo a la rama `taller` la página cambia sola en unos 5 minutos, **sin gastar créditos de Netlify**. Nunca escribir aquí costos, ganancias ni surtidores: es público.
 - `"man":1` en un producto: Miguel Ángel lo cambió a mano. La tarea diaria NO le cambia precio, foto, textos ni agotado; si el precio público del surtidor quedó distinto o la ganancia muy baja, solo lo avisa en el reporte. Si la historia de git muestra un cambio hecho por él sin `man`, también se respeta: se le pone `man:1`, se actualiza la hoja y se rehacen los videos con ese producto.
-- `img/n-*.jpg`: fotos de productos nuevos (640x800, menos de 200 KB, licencia libre). Las `i-*` viejas viven en la tienda. Todas llevan `il: 1`.
+- `img/n-ID.jpg` (y `n-ID-2`, `n-ID-3`...): fotos REALES del producto con el marco de Arrebol (640x800, menos de 200 KB). Miguel Ángel pidió usarlas (30 de diciembre). Van SIN `il`. Si un producto pasa a tener foto real, se le quita `il`.
+- `marco.py`: pone el marco (`TIENDA=<tienda> python3 marco.py foto.jpg img/n-ID.jpg`). Toda foto real nueva pasa por ahí. Recortar antes los avisos de agotado y los textos publicitarios del fondo; nunca retocar, recolorear ni inventar el producto. Preferir encuadres sin caras.
+- Fotos ilustrativas que siguen (llevan `il: 1`): las `i-*` de la tienda y `n-brocha`, `n-brochas`, `n-paleta`, `n-paleta35`. Son para marcas de las que no hay foto real, como SHEGLAM. Si después aparece la foto real, cambiarla.
+- En `t`, el cuarto dato es la foto de ese tono: `["Chic","","",4]` muestra `f[4]` al escogerlo.
+- Categorías: labios, mejillas, rostro, ojos, brochas (Accesorios), piel, cabello, cuerpo y calendarios. Los videos solo usan maquillaje y accesorios.
+- La tienda guarda una copia de `img/n-*.jpg` por si GitHub no responde. Al agregar fotos nuevas, copiarlas a la tienda los domingos junto con `sincroniza.js`.
 - `node revisar.js /ruta/a/la/tienda`: tiene que decir BIEN antes de subir.
 - `node sincroniza.js /ruta/a/la/tienda`: copia el catálogo a `productos.js` (el respaldo). Solo los domingos: subir la tienda gasta 15 créditos.
 - `exporta.js`: camino contrario; no se usa a diario.
@@ -64,6 +69,7 @@ Artefacto "Panel de Arrebol", slug `54e0018d-b735-4fd1-9241-adb37ace6a6f`: conte
 - El mensaje de WhatsApp llega listo para reenviarlo al surtidor: productos y datos de entrega, sin precios, pago, saludo ni textos legales. No cambiar el título `ENTREGAR A` ni los nombres de los datos: la pestaña Pedidos del panel los lee y saca de ahí cuánto cobrar.
 
 ## Productos del catálogo de Medellín (28 de diciembre de 2026)
+- El 30 de diciembre entraron otros 375 con la misma regla: 57 marcas disponibles en total, más piel, cabello y cuerpo. Se dejaron por fuera los agotados, las ofertas del mes, los de personajes de películas o series, y lo que no es belleza.
 - 45 productos entraron con precio de venta = costo x 1,4 (múltiplos de 500), solo con los tonos que estaban disponibles ese día. Sus costos y los tonos agotados están en la hoja privada, columnas L a O.
 - En la revisión diaria se comparan con la página del surtidor que diga la columna L de la hoja, no con la del surtidor principal. Si no aparecen en la del principal, eso NO es agotado.
 - Los productos con nota "En oferta" en la hoja tienen costo de oferta del mes: al empezar enero, volver a mirar el costo.
