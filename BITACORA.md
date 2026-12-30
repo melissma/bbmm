@@ -92,3 +92,9 @@
 - Se rehicieron los guiones, los textos y los videos desde las 4:00 p. m. del 30. Planos nuevos: la página real en el celular, la guía que cambia de ciudad, el timbre con la puerta que se abre y la caja destapándose.
 - Música nueva con instrumentos grabados y sonidos de objetos.
 - Referencias: guía creativa de TikTok (la propuesta en los primeros 3 segundos y cierre con llamado), American Cinematographer (pocas imágenes que cuenten todo, luz con intención) y Shopify (la caja se destapa por capas).
+
+## 2026-12-30 (2:00 p. m., catálogo enviado por Miguel Ángel)
+- Catálogo de Medellín del 28 de diciembre leído completo (653 páginas). Los costos que ya estaban en la hoja coinciden; se agregaron 5 que faltaban.
+- 45 productos nuevos: 9 de labios, 11 de ojos, 13 de rostro, 6 de mejillas y 6 de brochas. Van 168, 132 disponibles.
+- Round Stick (Montoc) entró: su precio quedó claro en ese catálogo. Grip Primer ahora deja escoger entre ácido hialurónico y niacinamida 5 %.
+- Quedaron por fuera a propósito: cuidado de la piel, cabello, cuerpo, marcas que la tienda aún no maneja y ofertas de fin de mes.

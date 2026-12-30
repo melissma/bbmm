@@ -59,5 +59,11 @@ Artefacto "Panel de Arrebol", slug `54e0018d-b735-4fd1-9241-adb37ace6a6f`: conte
 ## Tonos, referencias y pedidos
 - Los tonos reales están en `tonos.py`: referencia del fabricante, lista de tonos con su número y nombre de la opción (por ejemplo, Aroma).
 - Cada producto nuevo entra con sus tonos reales y, si la marca la publica, su referencia (`r`). Se sacan de la página de la marca o de una tienda que la venda. Nunca inventar un tono, un número ni una referencia.
-- Faltan por completar: sg-tinta, sg-dazzler, mo-balm, mo-glow, og-gloss, bl-cushion, bl-gloss, lu-rubor, sg-instafill, og-aurum, bl-filter, mo-primer, bl-glowpop, rr-duokiss, mo-beach, rr-liner. Mientras tanto dicen "Tono a elegir por WhatsApp" y la clienta lo escribe.
+- Faltan por completar: sg-tinta, sg-dazzler, mo-balm, mo-glow, og-gloss, bl-cushion, bl-gloss, lu-rubor, sg-instafill, og-aurum, bl-filter, bl-glowpop, rr-duokiss, mo-beach, rr-liner, mo-round. Mientras tanto dicen "Tono a elegir por WhatsApp" y la clienta lo escribe.
 - El mensaje de WhatsApp llega listo para reenviarlo al surtidor: productos y datos de entrega, sin precios, pago, saludo ni textos legales. No cambiar el título `ENTREGAR A` ni los nombres de los datos: la pestaña Pedidos del panel los lee y saca de ahí cuánto cobrar.
+
+## Productos del catálogo de Medellín (28 de diciembre de 2026)
+- 45 productos entraron con precio de venta = costo x 1,4 (múltiplos de 500), solo con los tonos que estaban disponibles ese día. Sus costos y los tonos agotados están en la hoja privada, columnas L a O.
+- En la revisión diaria se comparan con la página del surtidor que diga la columna L de la hoja, no con la del surtidor principal. Si no aparecen en la del principal, eso NO es agotado.
+- Los productos con nota "En oferta" en la hoja tienen costo de oferta del mes: al empezar enero, volver a mirar el costo.
+- Fotos nuevas: `n-paleta.jpg` (Unsplash, zeliang xiao, THqdExpC5eE) y `n-paleta35.jpg` (Unsplash, Laura Chouette, yxcCgzSB_iI).
