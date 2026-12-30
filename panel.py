@@ -30,5 +30,5 @@ for i in range(0,len(H),4):
     n=f'v-{s}-{i//4:02}.json';guarda(n,{v:m for v,_,m in H[i:i+4]})
     for v,_,_ in H[i:i+4]:M[v]=[n,f'p-{s}.json',os.path.getsize(R(v))]
 json.dump(M,open(A+'/panel.json','w'),indent=0)
-guarda('estado.json',{'fecha':ah.isoformat(timespec='minutes'),'productos':[{k:p[k] for k in p if k in('id','a','v','s','k','w','b','n','c','p','x','d','f','il','ag','off','man','t','z')} for p in C['productos']],'videos':[{**x,**({'l':M[x['video']][0],'q':M[x['video']][1]} if x['video'] in M else {})} for x in K],'fotos':sorted(f for f in mi if f[:2] in('i-','n-'))})
+guarda('estado.json',{'fecha':ah.isoformat(timespec='minutes'),'productos':[{k:p[k] for k in p if k in('id','a','v','s','k','w','b','n','c','p','x','d','f','il','ag','off','man','t','z','r','o')} for p in C['productos']],'videos':[{**x,**({'l':M[x['video']][0],'q':M[x['video']][1]} if x['video'] in M else {})} for x in K],'fotos':sorted(f for f in mi if f[:2] in('i-','n-'))})
 print(len(K),'videos,',len(H),'nuevos;',len(mi),'fotos. Subir:',' '.join(sorted(os.listdir(D))))
