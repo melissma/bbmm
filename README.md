@@ -8,3 +8,6 @@ Tienda de licores a domicilio en Medellín. Solo mayores de 18 años. Sin conexi
 ## Fotos (Unsplash, licencia libre, código de cada foto)
 whisky-hielo bmtSB0q10FA, whisky-cubo _AqEYlX0e9o, whisky-marmol TSkUCyCuVH4, ron-copa hopjk8Iq6wk, whisky-tallado UqUgkS_4rvE, gin-lima nQMdkTVrnlk, limon lgSbiibLxhM, tonica JhWDWwMAt_U, anis MYLElrR1w7I, copas 6QPxdU3wzTo, vino-ola MXMs8q2OjeA, vino-chorro IhOamKjNWwI, cerveza-espuma NfjfNQV47OU, cerveza-macro vsx22PmcrgU, cerveza-vaso Qy2KMPRV3X4, espumoso uxvVbyD-nzo (recortada sin la marca), coctel 7hHRTw_-1SY, hielo oKC6s0f_IkM.
 Letras Bitter y DM Sans, licencia libre OFL.
+## Panel
+`panel/index.html` es la página del panel privado (sus datos no están aquí). `taller/publica.py` pasa los cambios del panel a `catalogo.json`.
+En el panel, `cambiado` igual a `2026-12-29T20:00:00Z` es la carga inicial: no cuenta como un cambio hecho por Miguel Ángel.
