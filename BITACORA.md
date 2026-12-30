@@ -86,3 +86,9 @@
 - Publicaciones del 29: 15 en Instagram y 4 de Arrebol en TikTok, sin fallas y sin comentarios. Cola de Instagram llena (10 de 10); no se programó nada nuevo a esta hora.
 - Fotos macro nuevas de Unsplash (6 por semana): pendientes, la red de la tarea no deja entrar.
 - La tarea no tiene permiso en el repositorio arrebol-maquillaje: solo pudo leerlo. Sin ese permiso no se puede hacer el respaldo del domingo 3 de enero.
+
+## 2026-12-30 (2:00 p. m., catálogo enviado por Miguel Ángel)
+- Catálogo de Medellín del 28 de diciembre leído completo (653 páginas). Los costos que ya estaban en la hoja coinciden; se agregaron 5 que faltaban.
+- 45 productos nuevos: 9 de labios, 11 de ojos, 13 de rostro, 6 de mejillas y 6 de brochas. Van 168, 132 disponibles.
+- Round Stick (Montoc) entró: su precio quedó claro en ese catálogo. Grip Primer ahora deja escoger entre ácido hialurónico y niacinamida 5 %.
+- Quedaron por fuera a propósito: cuidado de la piel, cabello, cuerpo, marcas que la tienda aún no maneja y ofertas de fin de mes.
