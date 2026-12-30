@@ -75,3 +75,14 @@
 - El pedido ahora trae celular, barrio, dirección con detalle, tono con número o referencia y segunda opción de tono.
 - 35 productos con lista de tonos reales y 2 surtidos; 12 siguen por completar (lista en el README).
 - El panel tiene la pestaña Pedidos: separa el mensaje para el surtidor y para el domiciliario.
+
+## 2026-12-30 (tarea diaria)
+- Precios: comparados 73 de los 79 productos disponibles; ninguno cambió y ninguno salió Agotado. Faltaron at-corrector, at-polvo, mo-primer, mo-browset, bl-crush y bl-animalitos: mirarlos primero mañana.
+- Productos agregados (8): Nectar rubor en crema (Bloomshell) $18.000, Pink Glow Pop rubor (Bloomshell) $27.000, Duo Kiss labial dúo (Ruby Rose) $26.900, Hello Beach bronzer (Montoc) $17.000, Freeze Babes gel de cejas (Ani-K) $20.250, Liner Crush plumón (Ruby Rose) $19.900, Mini kit de 3 brochas (Atenea) $21.000, Daphne esponja (Atenea) $17.200. Van 123, 87 disponibles. Falta mirar cuáles se consiguen en Medellín: hoy no hubo navegador en la nube.
+- Para leer páginas: abrir las categorías directo no funciona; buscar primero con WebSearch dentro del sitio y abrir las direcciones que entregue, escritas igual. Así abrieron labios, ojos, base, aplicadores-y-brochas, beauty-blender, bronzer, rubor y las marcas sheglam, bloomshell, trendy, og, ruby-rose y montoc. Las grandes llegan cortadas en 48 productos. La de primer trae una copia de octubre: no usarla. Las fichas solo abren si salen en el buscador.
+- Descartado: Round Stick Blush (Montoc), porque el listado y la ficha muestran precios distintos.
+- Videos nuevos, textura real: 096 a 102 (2 de enero, horas impares). Se rehicieron 098 y 101 antes de subirlos porque la foto no correspondía al producto.
+- fabrica.py: 3 votaciones y 5 ganchos nuevos; los lápices de labios ya no salen con foto de labial en barra, ni el polvo suelto con rubor; con --real o --foto llena primero las horas libres, sin dejar huecos.
+- Publicaciones del 29: 15 en Instagram y 4 de Arrebol en TikTok, sin fallas y sin comentarios. Cola de Instagram llena (10 de 10); no se programó nada nuevo a esta hora.
+- Fotos macro nuevas de Unsplash (6 por semana): pendientes, la red de la tarea no deja entrar.
+- La tarea no tiene permiso en el repositorio arrebol-maquillaje: solo pudo leerlo. Sin ese permiso no se puede hacer el respaldo del domingo 3 de enero.

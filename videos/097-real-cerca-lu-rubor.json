@@ -1,0 +1,67 @@
+{
+ "bpm": 116,
+ "semilla": 6382,
+ "musica": "nocturno",
+ "escenas": [
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-mezcla",
+     [
+      0.6,
+      0.42,
+      0.6
+     ],
+     [
+      0.66,
+      0.42,
+      0.45
+     ],
+     2
+    ],
+    [
+     "r-coral",
+     [
+      0.45,
+      0.3,
+      0.6
+     ],
+     [
+      0.55,
+      0.34,
+      0.48
+     ],
+     3
+    ]
+   ],
+   "txt": "Pausa aquí un segundo"
+  },
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-polvos",
+     [
+      0.42,
+      0.3,
+      0.6
+     ],
+     [
+      0.36,
+      0.27,
+      0.45
+     ],
+     4
+    ]
+   ],
+   "id": "lu-rubor",
+   "sale": 0.08
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "¿Lo sumas a tu bolsa?"
+  }
+ ]
+}

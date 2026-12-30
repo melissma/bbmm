@@ -87,14 +87,15 @@ TM=dict(
  ojos=[['r-mascara',[.62,.38,.75],[.66,.36,.5]],['r-sombra',[.5,.42,.9],[.5,.42,.52]],['r-mascara',[.5,.44,.6],[.6,.38,.55]]],
  sombra=[['r-sombra',[.5,.42,.92],[.52,.42,.5]],['r-polvos',[.35,.55,.62],[.3,.6,.46]],['r-polvos',[.7,.4,.6],[.75,.43,.45]],['r-polvos',[.6,.7,.62],[.66,.74,.46]]],
  brillo=[['r-morado',[.75,.24,.6],[.78,.2,.42]],['r-mezcla',[.5,.3,.7],[.48,.26,.5]],['r-polvos',[.32,.55,.6],[.28,.6,.45]],['r-sombra',[.5,.42,.7],[.5,.44,.46]]],
- polvo=[['r-brocha',[.55,.4,.95],[.55,.36,.74]],['r-polvos',[.42,.3,.72],[.38,.27,.46]],['r-mezcla',[.6,.42,.62],[.62,.44,.44]],['r-polvos',[.35,.55,.6],[.3,.6,.46]]],
+ lapiz=[['r-trazos',[.5,.62,.62],[.56,.58,.45]],['r-trazos',[.45,.4,.6],[.5,.45,.46]],['r-trazos',[.5,.52,.7],[.45,.5,.48]]],
+ polvo=[['r-brocha',[.55,.4,.95],[.55,.36,.74]],['r-polvos',[.42,.3,.72],[.38,.27,.46]],['r-polvos',[.35,.55,.6],[.3,.6,.46]]],
  ceja=[['r-sombra',[.52,.32,.8],[.55,.28,.52]],['r-sombra',[.62,.26,.52],[.5,.24,.45]]],
  brocha=[['r-brocha',[.55,.4,.95],[.55,.36,.74]],['r-brochas',[.4,.4,.8],[.3,.34,.55]],['r-coral',[.5,.42,.9],[.5,.38,.6]],['r-sombra',[.4,.5,.85],[.32,.5,.52]],['r-polvos',[.6,.7,.7],[.65,.74,.48]],['r-sombra',[.5,.42,.6],[.5,.43,.45]]])
 def tr(p):
     """textura real que corresponde al tipo de producto, o None"""
     n=p['n'].lower()
-    if re.search('postizas|encrespador|papeletas|llavero|borla|fijador de maquillaje|bb cream|base|foundation|cushion|corrector|contorno|bronzer|traslúcido|translúcido|hidratante|bálsamo',n):return None
-    for k,r in [('ceja','ceja'),('pestañina','pestana'),('labial|lápiz de labios|delineador de labios|labial y','labial'),('plumón|carbón','ojos'),('sombra','sombra'),('iluminador','brillo'),('rubor','rubor' ),('brocha|pinceles','brocha'),('polvo','polvo'),('brillo|aceite|sérum|tinta|glitter','gloss')]:
+    if re.search('postizas|encrespador|papeletas|llavero|borla|fijador de maquillaje|bb cream|base|foundation|cushion|corrector|contorno|bronzer|traslúcido|translúcido|hidratante|bálsamo|rubor en crema|rubor en gelatina|esponja',n):return None
+    for k,r in [('ceja','ceja'),('pestañina','pestana'),('^lápiz de labios|, lápiz de labios|delineador de labios','lapiz'),('labial','labial'),('plumón|carbón','ojos'),('sombra','sombra'),('iluminador','brillo'),('rubor','rubor' ),('brocha|pinceles','brocha'),('polvo','polvo'),('brillo|aceite|sérum|tinta|glitter','gloss')]:
         if re.search(k,n):return 'brocha' if re.search('brocha|pinceles',n) else r
 PR=[p for p in P if tr(p)]
 _uf=[]
@@ -125,6 +126,7 @@ def r_marca():
 TURNO3=[r_cerca,r_kit,r_voto,r_adivina,r_cerca,r_marca,r_adivina]
 cal=json.load(open(A+'/videos/calendario.json',encoding='utf8'));Z=D.timezone(D.timedelta(hours=-5))
 if '--desde' in sys.argv:t=D.datetime.fromisoformat(sys.argv[sys.argv.index('--desde')+1]).replace(tzinfo=Z)-D.timedelta(hours=1)
+elif '--real' in sys.argv or '--foto' in sys.argv:t=D.datetime.now(Z)+D.timedelta(hours=6)  # llena primero las horas libres de su tipo, sin dejar huecos
 else:t=max([D.datetime.fromisoformat(c['cuando']) for c in cal]+[D.datetime.now(Z)])
 ocup={c['cuando'][:13] for c in cal};nuevos=[];i=sum('-real-' not in c['video'] for c in cal);i3=sum('-real-' in c['video'] for c in cal);fallos=0
 solo='real' if '--real' in sys.argv else 'foto' if '--foto' in sys.argv else ''
