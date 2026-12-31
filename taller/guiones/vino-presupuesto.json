@@ -1,0 +1,13 @@
+{
+ "bpm": 88,
+ "musica": "nocturno",
+ "semilla": 14,
+ "escenas": [
+  {"tomas": [["vino-chorro-oscuro", [0.5, 0.5, 0.92], [0.5, 0.45, 0.66], 4]], "txt": "¿Qué vino alcanza con $55.000?"},
+  {"tomas": [["vino-ola", [0.42, 0.42, 0.5], [0.52, 0.48, 0.66], 4]], "id": "sangria"},
+  {"tomas": [["espumoso", [0.7, 0.55, 0.5], [0.7, 0.45, 0.62], 4]], "id": "rothberg-rose"},
+  {"tomas": [["vino-chorro-oscuro", [0.5, 0.6, 0.5], [0.5, 0.5, 0.64], 4]], "id": "gato"},
+  {"tomas": [["vino-ola", [0.55, 0.55, 0.85], [0.5, 0.45, 0.6], 5]], "id": "moras"},
+  {"cierre": "¿Con cuál acompañas la cena?"}
+ ]
+}
