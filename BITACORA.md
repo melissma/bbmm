@@ -103,3 +103,15 @@
 - Catálogo: 375 productos nuevos (piel, cabello, cuerpo, maquillaje y accesorios) y 72 fotos cambiadas por la real. Quedan 507 disponibles de 57 marcas; 60 siguen con foto ilustrativa.
 - `marco.py`: marco de Arrebol para las fotos reales. `revisar.js` acepta las categorías nuevas y las fotos reales sin `il`.
 - Tienda publicada de nuevo (15 créditos): categorías nuevas, 48 productos por tanda y respaldo de fotos.
+
+## 2026-12-31 (tarea diaria)
+- Precios: comparados 51 de 87 productos del surtidor principal; ninguno cambió y ninguno salió Agotado. Sin cambios en catalogo.json.
+- Faltaron, mirarlos primero mañana: sg-tinta, sg-bloom, sg-jam, sg-polvo, sg-cejas, sg-pestan, bl-corrector, bl-llavero, bl-rizador, bl-papeletas, rr-cherry, tr-sun, tr-sombra, at-bronzer, mo-juicy, mo-cheeks, mo-balm, mo-lapiz, ak-gloss, bl-pocket, rr-lipoil, mo-soft, mo-dixy, tr-magic, ak-eternal, sg-instafill, bl-filter, bl-animalitos, mo-dixy80, mo-dixy200, mo-primer, mo-browset, bl-nectar, rr-duokiss, mo-beach, rr-liner. Las copias de corrector (25 de octubre) y fijador (5 de octubre) son viejas: no usarlas. La del corrector y las de los fijadores muestran el mismo precio que tenemos, pero no cuentan.
+- Para leer: abrir solo direcciones que entregue WebSearch en esa misma sesión; las escritas de memoria quedan esperando un permiso que nadie responde. Hoy abrieron base, rubor, ojos, pestanina, aplicadores-y-brochas, gloss, brillo, contorno, kit-labios y marca/atenea.
+- Los 420 productos del catálogo de Medellín no se compararon (tocaba hoy, jueves): no hubo navegador en la nube. Mirarlos en la próxima sesión que lo tenga; en enero hay que volver a mirar los que estaban en oferta.
+- Productos nuevos: 0. La página tiene 543 (507 disponibles) y el tope de la tarea es 300. No se agrega más hasta que Miguel Ángel suba el tope.
+- Looks revisados: los 4 primeros tienen todo disponible y lo que dicen del precio es cierto. Los otros 3 son solo de productos agotados.
+- Videos nuevos: 0. Todos graban la página real y la tarea no tiene el repositorio arrebol-maquillaje (no existe add_repo en esta sesión). Listos sin programar: 16 de textura real (hasta el 2 de enero a las 21:00) y 48 de siempre (hasta el 7 de enero a las 14:00). Precios y disponibles de sus productos: bien.
+- Sin ese repositorio tampoco se puede hacer el respaldo del domingo 3 de enero.
+- Publicaciones del 30: 14 en Instagram y 14 en TikTok, sin fallas. Hay 1 comentario nuevo en TikTok, en el video del rubor en polvo 1st Scene de las 5:10 p. m. Colas del 31 llenas: Instagram de 8:00 a 17:00 y TikTok de 8:10 a 17:10. No se programó nada nuevo a esta hora.
+- Fotos macro nuevas de Unsplash (6 por semana): siguen pendientes, la red de la tarea no deja entrar.
