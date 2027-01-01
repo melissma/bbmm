@@ -115,3 +115,15 @@
 - Sin ese repositorio tampoco se puede hacer el respaldo del domingo 3 de enero.
 - Publicaciones del 30: 14 en Instagram y 14 en TikTok, sin fallas. Hay 1 comentario nuevo en TikTok, en el video del rubor en polvo 1st Scene de las 5:10 p. m. Colas del 31 llenas: Instagram de 8:00 a 17:00 y TikTok de 8:10 a 17:10. No se programó nada nuevo a esta hora.
 - Fotos macro nuevas de Unsplash (6 por semana): siguen pendientes, la red de la tarea no deja entrar.
+
+## 2027-01-01 (tarea diaria)
+- Precios: comparados 22 productos con copias del 31 de diciembre y del 1 de enero; ninguno cambió y ninguno salió Agotado. Sin cambios en catalogo.json. Fueron bl-corrector, bl-llavero, bl-rizador, bl-pocket, bl-filter, bl-nectar, bl-lipoil, bl-gloss, bl-base, bl-cushion, bl-lapiz, bl-borla, bl-jelly, bl-glowpop, at-ruborpolvo, at-rubor, rr-blush, mo-glowrubor, lu-rubor, og-combo, sg-dazzler y sg-glam101.
+- La página de precios no respondió en casi todo lo demás ("robots.txt could not be read"), ni en un segundo intento. Solo abrieron rubor, kit-labios y marca/bloomshell.
+- Faltan, mirarlos primero mañana: sg-tinta, sg-bloom, sg-jam, sg-polvo, sg-cejas, sg-pestan, sg-instafill, bl-papeletas, bl-animalitos, rr-cherry, rr-lipoil, rr-duokiss, rr-liner, tr-sun, tr-sombra, tr-magic, at-bronzer, mo-juicy, mo-cheeks, mo-balm, mo-lapiz, mo-soft, mo-dixy, mo-dixy80, mo-dixy200, mo-primer, mo-browset, mo-beach, ak-gloss y ak-eternal.
+- El catálogo de Medellín sigue sin compararse (tocaba el jueves): no hubo navegador en la nube. Desde hoy hay que volver a mirar los que estaban en oferta en diciembre.
+- Productos nuevos: 0. La página tiene 543 (507 disponibles) y el tope de la tarea es 300.
+- Videos nuevos: 0. La sesión no tiene add_repo, así que faltan los archivos de arrebol-maquillaje, que fabrica y graba la página. Sin programar quedan 9 de textura real (hasta el 2 de enero a las 21:00) y 41 de siempre (hasta el 7 de enero a las 14:00). Las horas impares quedan vacías desde el 3 de enero a las 9:00.
+- Revisados los videos del calendario: todos tienen su .mp4, sus productos están disponibles y los precios y totales de los textos coinciden con el catálogo.
+- Publicaciones del 31: 14 en Instagram y 14 en TikTok, sin fallas ni comentarios nuevos. Colas del 1 de enero llenas: Instagram de 8:00 a 17:00 y TikTok de 8:10 a 17:10. No había cupos a esta hora.
+- Sin el repositorio de la tienda tampoco se puede hacer el respaldo del domingo 3 de enero.
+- Fotos macro nuevas de Unsplash (6 por semana): siguen pendientes, la red de la tarea no deja entrar.
