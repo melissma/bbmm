@@ -1,0 +1,6 @@
+{"bpm": 108, "musica": "palmas", "semilla": 21, "escenas": [
+ {"tomas": [["limon", [0.5, 0.5, 0.95], [0.5, 0.42, 0.68], 4]], "txt": "¿Tequila blanco o reposado?"},
+ {"tomas": [["limon", [0.52, 0.25, 0.5], [0.45, 0.5, 0.6], 5]], "id": "jim-b"},
+ {"tomas": [["copas", [0.34, 0.42, 0.5], [0.42, 0.44, 0.66], 3], ["hielo", [0.45, 0.4, 0.55], [0.5, 0.5, 0.75], 3], ["copas", [0.4, 0.45, 0.62], [0.45, 0.45, 0.92], 5]], "id": "jim-r", "cuenta": 1},
+ {"cierre": "Hay $3.000 de diferencia. ¿Cuál prefieres?"}
+]}
