@@ -251,6 +251,14 @@
    "p": 49900
   },
   {
+   "id": "cal-rb",
+   "b": "Ron Viejo de Caldas",
+   "n": "Roble Blanco",
+   "x": "750 ml",
+   "c": "ron",
+   "p": 52900
+  },
+  {
    "id": "cal-8",
    "b": "Ron Viejo de Caldas",
    "n": "Carta de Oro 8 años",
@@ -379,12 +387,21 @@
    "p": 89900
   },
   {
+   "id": "gord-350",
+   "b": "Gordon's",
+   "n": "London Dry, media",
+   "x": "350 ml",
+   "c": "ginebra",
+   "p": 52900
+  },
+  {
    "id": "gord-p",
    "b": "Gordon's",
    "n": "Pink",
    "x": "700 ml",
    "c": "ginebra",
-   "p": 125900
+   "p": 125900,
+   "ag": 1
   },
   {
    "id": "bosque",
@@ -409,6 +426,14 @@
    "x": "700 ml",
    "c": "ginebra",
    "p": 174900
+  },
+  {
+   "id": "tanq-375",
+   "b": "Tanqueray",
+   "n": "London Dry, media",
+   "x": "375 ml",
+   "c": "ginebra",
+   "p": 97900
   },
   {
    "id": "beef",
