@@ -1,0 +1,119 @@
+{
+ "bpm": 106,
+ "semilla": 38214,
+ "musica": "guitarra",
+ "mesa": "saten_vino",
+ "mesa2": "lino_rosa",
+ "escenas": [
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-mascara",
+     [
+      0.68,
+      0.36,
+      0.6
+     ],
+     [
+      0.5,
+      0.46,
+      0.5
+     ],
+     3
+    ]
+   ],
+   "txt": "La caja Ani-K que quieres destapar"
+  },
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-mascara",
+     [
+      0.55,
+      0.42,
+      0.92
+     ],
+     [
+      0.52,
+      0.42,
+      0.55
+     ],
+     3
+    ]
+   ],
+   "id": "ak-flash",
+   "suma": 1,
+   "sale": 0.1
+  },
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-sombra",
+     [
+      0.52,
+      0.32,
+      0.8
+     ],
+     [
+      0.55,
+      0.28,
+      0.52
+     ],
+     3
+    ]
+   ],
+   "id": "ak-freeze",
+   "suma": 1,
+   "sale": 0.1
+  },
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-morado",
+     [
+      0.7,
+      0.42,
+      0.72
+     ],
+     [
+      0.72,
+      0.42,
+      0.5
+     ],
+     3
+    ]
+   ],
+   "id": "ak-gloss",
+   "suma": 1,
+   "sale": 0.1
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "chat",
+   "ids": [
+    "ak-flash",
+    "ak-freeze",
+    "ak-gloss"
+   ],
+   "b": 5
+  },
+  {
+   "t": "abre",
+   "txt": "Respira. Ábrelo despacio",
+   "b": 6
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "Pídelo hoy desde tu celular"
+  }
+ ],
+ "campana": 1,
+ "firma": "real:ak-freeze,ak-flash,ak-gloss"
+}

@@ -1,0 +1,107 @@
+{
+ "bpm": 114,
+ "semilla": 5899,
+ "musica": "nocturno",
+ "mesa": "marmol",
+ "mesa2": "madera_clara",
+ "escenas": [
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-brocha",
+     [
+      0.55,
+      0.4,
+      0.95
+     ],
+     [
+      0.55,
+      0.36,
+      0.76
+     ],
+     3
+    ]
+   ],
+   "txt": "¿Cuál te maquilla más rápido?"
+  },
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-brocha",
+     [
+      0.55,
+      0.4,
+      0.95
+     ],
+     [
+      0.55,
+      0.36,
+      0.76
+     ],
+     3
+    ]
+   ],
+   "num": "1",
+   "nom": "Brocha",
+   "sale": 0.04
+  },
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-morado",
+     [
+      0.7,
+      0.42,
+      0.72
+     ],
+     [
+      0.72,
+      0.42,
+      0.52
+     ],
+     3
+    ]
+   ],
+   "num": "2",
+   "nom": "Brillo",
+   "sale": 0.04
+  },
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-mascara",
+     [
+      0.55,
+      0.42,
+      0.9
+     ],
+     [
+      0.52,
+      0.42,
+      0.58
+     ],
+     3
+    ]
+   ],
+   "num": "3",
+   "nom": "Pestañina",
+   "sale": 0.04
+  },
+  {
+   "t": "abre",
+   "txt": "Hoy la sorpresa es para ti",
+   "b": 6
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "Comenta 1, 2 o 3"
+  }
+ ],
+ "campana": 1,
+ "firma": "x:[{\"nom\": \"Brocha\", \"num\": \"1\", \"sale\": 0.04, \"t\": \"real\", \"tomas\": [[\"r-brocha\", [0.55, 0.4, 0.95], [0.55, 0.36, 0.76], 4]]}, {\"nom\": \"Brillo\", \"num\": \"2\", \"sale\": 0.04, \"t\": \"real\", \"tomas\": [[\"r-morado\", [0.7, 0.42, 0.72], [0.72, 0.42, 0.52], 4]]}, {\"nom\": \"Pestañina\", \"num\": \"3\", \"sale\": 0.04, \"t\": \"real\", \"tomas\": [[\"r-mascara\", [0.55, 0.42, 0.9], [0.52, 0.42, 0.58], 4]]}]"
+}

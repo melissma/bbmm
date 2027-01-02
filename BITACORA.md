@@ -127,3 +127,16 @@
 - Publicaciones del 31: 14 en Instagram y 14 en TikTok, sin fallas ni comentarios nuevos. Colas del 1 de enero llenas: Instagram de 8:00 a 17:00 y TikTok de 8:10 a 17:10. No había cupos a esta hora.
 - Sin el repositorio de la tienda tampoco se puede hacer el respaldo del domingo 3 de enero.
 - Fotos macro nuevas de Unsplash (6 por semana): siguen pendientes, la red de la tarea no deja entrar.
+
+## 2027-01-02 (tarea diaria)
+- Precios: no se pudo comparar ninguno. La página de precios no respondió ("robots.txt could not be read") en 3 intentos con direcciones distintas. Sin cambios en catalogo.json y ningún producto marcado Agotado.
+- Faltan, mirarlos primero mañana: los mismos 30 de la lista del 1 de enero.
+- El catálogo de Medellín sigue sin compararse desde el 28 de diciembre: no hubo navegador en la nube. Urge mirar los que estaban en oferta en diciembre.
+- Productos nuevos: 0. La página tiene 543 (507 disponibles) y el tope de la tarea es 300.
+- Videos nuevos de textura real: 14, del 103 al 116, para el 3 y 4 de enero en horas impares. Se hicieron sin la grabación de la página: en su lugar va el chat de ejemplo (ver `sin_pagina.py` y `utileria/`). El trazo de labial se recortó de r-trazos (Ashley Piszek, Unsplash). Revisados uno por uno: textos, fotos, precios y totales.
+- Se cambiaron 8 productos antes de dibujar porque la foto no correspondía o el nombre se repetía. fabrica.py ya no pone rubor líquido, limpiadores, depilador, organizador ni sérum de pestañas en textura real.
+- Sin programar: 16 de textura real (hasta el 4 de enero a las 21:00) y 34 de siempre (hasta el 7 de enero a las 14:00).
+- Publicaciones del 1 de enero: 14 en Instagram y 14 en TikTok, sin fallas ni comentarios nuevos. Colas del 2 de enero llenas: Instagram de 8:00 a 17:00 y TikTok de 8:10 a 17:10. No había cupos a esta hora.
+- Vistas por video en TikTok según Buffer (puede ir un día atrasado): 94 el 29 de diciembre, 26 el 30, 2 el 31 y 11 el 1 de enero (casi todas de un solo video). Mirarlo bien el lunes.
+- El repositorio de la tienda sigue sin estar en la tarea (no hay add_repo). Al empezar se clonó por su dirección pública, pero se borró sin usarlo porque no está autorizado en la sesión.
+- Fotos macro nuevas de Unsplash (6 por semana): siguen pendientes, la red de la tarea no deja entrar.

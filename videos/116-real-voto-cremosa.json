@@ -1,0 +1,112 @@
+{
+ "bpm": 116,
+ "semilla": 17176,
+ "musica": "nocturno",
+ "mesa": "marmol",
+ "mesa2": "madera_clara",
+ "escenas": [
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-trazos",
+     [
+      0.5,
+      0.6,
+      0.6
+     ],
+     [
+      0.55,
+      0.56,
+      0.45
+     ],
+     3
+    ]
+   ],
+   "txt": "¿Cuál textura te tienta más?"
+  },
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-trazos",
+     [
+      0.5,
+      0.6,
+      0.6
+     ],
+     [
+      0.55,
+      0.56,
+      0.45
+     ],
+     3
+    ]
+   ],
+   "num": "1",
+   "nom": "Cremosa",
+   "sale": 0.04
+  },
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-polvos",
+     [
+      0.42,
+      0.3,
+      0.62
+     ],
+     [
+      0.38,
+      0.27,
+      0.45
+     ],
+     3
+    ]
+   ],
+   "num": "2",
+   "nom": "Polvo",
+   "sale": 0.04
+  },
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-mezcla",
+     [
+      0.5,
+      0.3,
+      0.7
+     ],
+     [
+      0.48,
+      0.26,
+      0.5
+     ],
+     3
+    ]
+   ],
+   "num": "3",
+   "nom": "Con brillo",
+   "sale": 0.04
+  },
+  {
+   "t": "ruta",
+   "b": 5,
+   "ciudades": [
+    "BOGOTÁ",
+    "CALI",
+    "PASTO",
+    "TU CIUDAD"
+   ]
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "Comenta 1, 2 o 3"
+  }
+ ],
+ "campana": 1,
+ "firma": "x:[{\"nom\": \"Cremosa\", \"num\": \"1\", \"sale\": 0.04, \"t\": \"real\", \"tomas\": [[\"r-trazos\", [0.5, 0.6, 0.6], [0.55, 0.56, 0.45], 4]]}, {\"nom\": \"Polvo\", \"num\": \"2\", \"sale\": 0.04, \"t\": \"real\", \"tomas\": [[\"r-polvos\", [0.42, 0.3, 0.62], [0.38, 0.27, 0.45], 4]]}, {\"nom\": \"Con brillo\", \"num\": \"3\", \"sale\": 0.04, \"t\": \"real\", \"tomas\": [[\"r-mezcla\", [0.5, 0.3, 0.7], [0.48, 0.26, 0.5], 4]]}]"
+}

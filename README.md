@@ -27,6 +27,7 @@ Aquí se hacen los videos. No forma parte de la tienda publicada.
 - Solo se promete lo que la página cumple: foto real y existencias por WhatsApp, valor del envío antes de pagar, pago por Nequi, respuesta si llega dañado. NUNCA días de entrega, envío gratis, descuentos ni opiniones de clientas inventadas. El empaque es ilustrativo y lleva la etiqueta.
 - El panel: si `publish_files` dice que pesan demasiado juntos, subirlos en dos tandas (menos de 64 MB) y `estado.json` en la última.
 - Un video tarda cerca de 2 minutos; dos a la vez. Para revisar: `python3 viral.py videos/NNN.json x --cuadros /tmp/c` deja una tira en `/tmp/c/tira.jpg`; `--en 2:.5` saca un cuadro a tamaño real.
+- Si la tarea no tiene la carpeta de la tienda: `python3 fabrica.py 7 --real && python3 sin_pagina.py && TIENDA=$PWD/utileria python3 render.py`. Cambia la grabación de la página por el chat de ejemplo. Revisar después los guiones: que cada foto corresponda al producto y que el gancho tenga sentido con las opciones.
 - Si Miguel Ángel manda videos suyos (manos abriendo una caja, empacando un pedido, el timbre), usarlos primero: es lo único más real que esto.
 
 **Intercalados, pedido por Miguel Ángel: hora impar = textura real (`-real-` en el nombre), hora par = los de siempre.** Los de 3D dibujado los rechazó por poco realistas (29 de diciembre): no volver a hacerlos.

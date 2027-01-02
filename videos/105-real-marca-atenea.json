@@ -1,0 +1,119 @@
+{
+ "bpm": 104,
+ "semilla": 22310,
+ "musica": "guitarra",
+ "mesa": "saten_vino",
+ "mesa2": "lino_rosa",
+ "escenas": [
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-brocha",
+     [
+      0.55,
+      0.4,
+      0.95
+     ],
+     [
+      0.55,
+      0.36,
+      0.74
+     ],
+     3
+    ]
+   ],
+   "txt": "Atenea en la puerta de tu casa"
+  },
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-brocha",
+     [
+      0.55,
+      0.4,
+      0.95
+     ],
+     [
+      0.55,
+      0.36,
+      0.74
+     ],
+     3
+    ]
+   ],
+   "id": "at-polvo",
+   "suma": 1,
+   "sale": 0.1
+  },
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-sombra",
+     [
+      0.62,
+      0.26,
+      0.52
+     ],
+     [
+      0.5,
+      0.24,
+      0.45
+     ],
+     3
+    ]
+   ],
+   "id": "at-native",
+   "suma": 1,
+   "sale": 0.1
+  },
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-amarillo",
+     [
+      0.68,
+      0.2,
+      0.55
+     ],
+     [
+      0.72,
+      0.13,
+      0.42
+     ],
+     3
+    ]
+   ],
+   "id": "at-lipoil",
+   "suma": 1,
+   "sale": 0.1
+  },
+  {
+   "t": "total"
+  },
+  {
+   "t": "chat",
+   "ids": [
+    "at-polvo",
+    "at-native",
+    "at-lipoil"
+   ],
+   "b": 5
+  },
+  {
+   "t": "puerta",
+   "txt": "Ding, dong. Es para ti",
+   "b": 6
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "Pídelo hoy desde tu celular"
+  }
+ ],
+ "campana": 1,
+ "firma": "real:at-lipoil,at-native,at-polvo"
+}

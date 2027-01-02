@@ -1,0 +1,93 @@
+{
+ "bpm": 120,
+ "semilla": 5477,
+ "musica": "bossa",
+ "mesa": "madera_clara",
+ "mesa2": "saten_vino",
+ "escenas": [
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-mezcla",
+     [
+      0.75,
+      0.72,
+      0.5
+     ],
+     [
+      0.62,
+      0.45,
+      0.55
+     ],
+     3
+    ],
+    [
+     "r-coral",
+     [
+      0.5,
+      0.42,
+      0.95
+     ],
+     [
+      0.5,
+      0.36,
+      0.6
+     ],
+     3
+    ]
+   ],
+   "txt": "Lo que ves aquí te puede llegar a la casa"
+  },
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-polvos",
+     [
+      0.42,
+      0.3,
+      0.6
+     ],
+     [
+      0.36,
+      0.27,
+      0.45
+     ],
+     4
+    ]
+   ],
+   "id": "at-glam",
+   "sale": 0.08
+  },
+  {
+   "t": "chat",
+   "ids": [
+    "at-glam"
+   ],
+   "b": 5
+  },
+  {
+   "t": "ruta",
+   "b": 5,
+   "ciudades": [
+    "MANIZALES",
+    "CÚCUTA",
+    "MONTERÍA",
+    "TU CIUDAD"
+   ]
+  },
+  {
+   "t": "abre",
+   "txt": "Respira. Ábrelo despacio",
+   "b": 5
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "¿Lo sumas a tu bolsa?"
+  }
+ ],
+ "campana": 1,
+ "firma": "real:at-glam"
+}

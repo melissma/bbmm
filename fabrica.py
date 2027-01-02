@@ -95,7 +95,7 @@ TM=dict(
 def tr(p):
     """textura real que corresponde al tipo de producto, o None"""
     n=p['n'].lower()
-    if re.search('postizas|encrespador|papeletas|llavero|borla|fijador de maquillaje|bb cream|base|foundation|cushion|corrector|contorno|bronzer|traslúcido|translúcido|hidratante|bálsamo|rubor en crema|rubor en gelatina|esponja',n):return None
+    if re.search('rubor líquido|limpia|shampoo|jabón|organizador|depilador|(sérum|suero).*pestañas|postizas|encrespador|papeletas|llavero|borla|fijador de maquillaje|bb cream|base|foundation|cushion|corrector|contorno|bronzer|traslúcido|translúcido|hidratante|bálsamo|rubor en crema|rubor en gelatina|esponja',n):return None
     for k,r in [('ceja','ceja'),('pestañina','pestana'),('^lápiz de labios|, lápiz de labios|delineador de labios','lapiz'),('labial','labial'),('plumón|carbón','ojos'),('sombra','sombra'),('iluminador','brillo'),('rubor','rubor' ),('brocha|pinceles','brocha'),('polvo','polvo'),('brillo|aceite|sérum|tinta|glitter','gloss')]:
         if re.search(k,n):return 'brocha' if re.search('brocha|pinceles',n) else r
 PR=[p for p in P if tr(p)]

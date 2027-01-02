@@ -1,0 +1,93 @@
+{
+ "bpm": 122,
+ "semilla": 12404,
+ "musica": "funk",
+ "mesa": "saten_rosa",
+ "mesa2": "marmol",
+ "escenas": [
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-brocha",
+     [
+      0.55,
+      0.4,
+      0.95
+     ],
+     [
+      0.55,
+      0.36,
+      0.74
+     ],
+     2
+    ],
+    [
+     "r-polvos",
+     [
+      0.42,
+      0.3,
+      0.72
+     ],
+     [
+      0.38,
+      0.27,
+      0.46
+     ],
+     3
+    ]
+   ],
+   "txt": "Casi lo puedes tocar"
+  },
+  {
+   "t": "real",
+   "tomas": [
+    [
+     "r-polvos",
+     [
+      0.35,
+      0.55,
+      0.6
+     ],
+     [
+      0.3,
+      0.6,
+      0.46
+     ],
+     4
+    ]
+   ],
+   "id": "lu-banana",
+   "sale": 0.08
+  },
+  {
+   "t": "chat",
+   "ids": [
+    "lu-banana"
+   ],
+   "b": 5
+  },
+  {
+   "t": "ruta",
+   "b": 5,
+   "ciudades": [
+    "MANIZALES",
+    "CÚCUTA",
+    "MONTERÍA",
+    "TU CIUDAD"
+   ]
+  },
+  {
+   "t": "abre",
+   "txt": "Y por fin es tuyo",
+   "b": 5
+  },
+  {
+   "t": "cierre",
+   "b": 5,
+   "txt": "¿Qué quieres que te llegue?"
+  }
+ ],
+ "campana": 1,
+ "firma": "real:lu-banana"
+}
